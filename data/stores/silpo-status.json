@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-11-29T14:22:43.424491+00:00",
+  "checkedAt": "2026-11-29T23:12:19.646814+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1397,
+  "count": 1364,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,28 +11,28 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 203,
-      "productRowsRead": 3687,
-      "uniqueProducts": 3343,
-      "verifiedDiscounts": 1397,
-      "offersWithPack": 1397,
-      "offersWithNormalizedUnitPrice": 1397,
+      "productRowsRead": 3697,
+      "uniqueProducts": 3349,
+      "verifiedDiscounts": 1364,
+      "offersWithPack": 1364,
+      "offersWithNormalizedUnitPrice": 1364,
       "unitPriceBasisCounts": {
-        "кг": 822,
-        "л": 542,
-        "шт": 33
+        "кг": 739,
+        "л": 595,
+        "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          576
+          575
         ],
         [
           "0,75л",
-          205
+          209
         ],
         [
           "0,5л",
-          166
+          167
         ],
         [
           "0,7л",
@@ -44,7 +44,7 @@
         ],
         [
           "1л",
-          113
+          111
         ],
         [
           "500г",
@@ -52,22 +52,22 @@
         ],
         [
           "85г",
-          87
+          88
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1872
+        "promo": 1879
       },
       "specialPriceStructureCounts": {
-        "list": 3359,
-        "nonempty-list": 328
+        "list": 3365,
+        "nonempty-list": 332
       },
       "displayPriceDiffersFromRawCount": 409,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 116,
+      "discountRowsWithDisplayPriceMismatch": 132,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 116
+        "10.0": 132
       },
       "potentialConditionsSamples": [
         {
@@ -103,25 +103,26 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Spomlek «Радамер» 45%",
-          "price": 449.0,
-          "displayPrice": 44.9,
-          "oldPrice": 649.0,
-          "displayOldPrice": 64.9,
+          "name": "Сир Garcia Baquero Іберіко 45% з коров'ячого, козячого та овечого моло",
+          "price": 1349.0,
+          "displayPrice": 134.9,
+          "oldPrice": 1549.0,
+          "displayOldPrice": 154.9,
           "specialPriceKeys": []
         },
         {
-          "name": "Куряче філе з вершковим сиром та зеленню в беконі",
-          "price": 303.28,
-          "displayPrice": 30.33,
-          "oldPrice": 383.9,
-          "displayOldPrice": 38.39,
+          "name": "Сир Garcia Baquero Reserva 45% з коров'ячого, козячого та овечого моло",
+          "price": 1449.0,
+          "displayPrice": 144.9,
+          "oldPrice": 1649.0,
+          "displayOldPrice": 164.9,
           "specialPriceKeys": []
         }
       ],
       "paginatedTerms": 158,
-      "truncatedTerms": 11,
+      "truncatedTerms": 12,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -139,9 +140,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1397,
-      "uniqueIds": 1397,
-      "comparableUnits": 1397,
+      "count": 1364,
+      "uniqueIds": 1364,
+      "comparableUnits": 1364,
       "errors": []
     }
   }
