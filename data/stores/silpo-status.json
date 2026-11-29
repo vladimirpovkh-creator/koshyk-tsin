@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-11-28T18:59:58.963905+00:00",
+  "checkedAt": "2026-11-29T14:22:43.424491+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1388,
+  "count": 1397,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,29 +10,29 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 200,
-      "productRowsRead": 3648,
-      "uniqueProducts": 3314,
-      "verifiedDiscounts": 1388,
-      "offersWithPack": 1388,
-      "offersWithNormalizedUnitPrice": 1388,
+      "requests": 203,
+      "productRowsRead": 3687,
+      "uniqueProducts": 3343,
+      "verifiedDiscounts": 1397,
+      "offersWithPack": 1397,
+      "offersWithNormalizedUnitPrice": 1397,
       "unitPriceBasisCounts": {
-        "кг": 834,
-        "л": 521,
+        "кг": 822,
+        "л": 542,
         "шт": 33
       },
       "ratioSamples": [
         [
           "100г",
-          569
+          576
         ],
         [
           "0,75л",
-          174
+          205
         ],
         [
           "0,5л",
-          170
+          166
         ],
         [
           "0,7л",
@@ -44,30 +44,30 @@
         ],
         [
           "1л",
-          112
+          113
         ],
         [
           "500г",
-          91
+          92
         ],
         [
           "85г",
-          86
+          87
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1853
+        "promo": 1872
       },
       "specialPriceStructureCounts": {
-        "list": 3318,
-        "nonempty-list": 330
+        "list": 3359,
+        "nonempty-list": 328
       },
-      "displayPriceDiffersFromRawCount": 399,
+      "displayPriceDiffersFromRawCount": 409,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 112,
+      "discountRowsWithDisplayPriceMismatch": 116,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 112
+        "10.0": 116
       },
       "potentialConditionsSamples": [
         {
@@ -87,19 +87,19 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Les Chateaux de France «Брі» 60% з коров'ячого молока",
-          "price": 829.0,
-          "displayPrice": 82.9,
-          "oldPrice": 999.0,
-          "displayOldPrice": 99.9,
-          "specialPriceKeys": []
-        },
-        {
           "name": "Сир Gran Moravia 32% з коров'ячого молока",
           "price": 1149.0,
           "displayPrice": 114.9,
           "oldPrice": 1299.0,
           "displayOldPrice": 129.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Les Chateaux de France «Брі» 60% з коров'ячого молока",
+          "price": 829.0,
+          "displayPrice": 82.9,
+          "oldPrice": 999.0,
+          "displayOldPrice": 99.9,
           "specialPriceKeys": []
         },
         {
@@ -119,9 +119,10 @@
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 155,
-      "truncatedTerms": 9,
+      "paginatedTerms": 158,
+      "truncatedTerms": 11,
       "truncatedTermNames": [
+        "вода",
         "йогурт",
         "кава",
         "молоко",
@@ -130,16 +131,17 @@
         "сир",
         "сік",
         "цукерки",
-        "чай"
+        "чай",
+        "шоколад"
       ],
       "maxPagesPerTerm": 7,
       "rejectedSearchTerms": 0,
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1388,
-      "uniqueIds": 1388,
-      "comparableUnits": 1388,
+      "count": 1397,
+      "uniqueIds": 1397,
+      "comparableUnits": 1397,
       "errors": []
     }
   }
