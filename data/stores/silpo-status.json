@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-11-29T23:12:19.646814+00:00",
+  "checkedAt": "2026-11-30T17:04:22.193360+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1364,
+  "count": 1371,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,29 +10,29 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 203,
-      "productRowsRead": 3697,
-      "uniqueProducts": 3349,
-      "verifiedDiscounts": 1364,
-      "offersWithPack": 1364,
-      "offersWithNormalizedUnitPrice": 1364,
+      "requests": 202,
+      "productRowsRead": 3687,
+      "uniqueProducts": 3347,
+      "verifiedDiscounts": 1371,
+      "offersWithPack": 1371,
+      "offersWithNormalizedUnitPrice": 1371,
       "unitPriceBasisCounts": {
-        "кг": 739,
-        "л": 595,
+        "кг": 748,
+        "л": 593,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          575
+          581
         ],
         [
           "0,75л",
-          209
+          204
         ],
         [
           "0,5л",
-          167
+          165
         ],
         [
           "0,7л",
@@ -40,29 +40,29 @@
         ],
         [
           "300г",
-          122
+          124
         ],
         [
           "1л",
-          111
+          110
         ],
         [
           "500г",
           92
         ],
         [
-          "85г",
-          88
+          "180г",
+          87
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1879
+        "promo": 1981
       },
       "specialPriceStructureCounts": {
-        "list": 3365,
-        "nonempty-list": 332
+        "list": 3235,
+        "nonempty-list": 452
       },
-      "displayPriceDiffersFromRawCount": 409,
+      "displayPriceDiffersFromRawCount": 412,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
       "discountRowsWithDisplayPriceMismatch": 132,
@@ -79,19 +79,19 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Цукерки Konti «Джек» з молоком і вершками",
-          "price": 334.0,
-          "displayPrice": 33.4,
-          "oldPrice": 349.0,
-          "displayOldPrice": 34.9,
-          "specialPriceKeys": []
-        },
-        {
           "name": "Сир Gran Moravia 32% з коров'ячого молока",
           "price": 1149.0,
           "displayPrice": 114.9,
           "oldPrice": 1299.0,
           "displayOldPrice": 129.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Цукерки Konti «Джек» з молоком і вершками",
+          "price": 334.0,
+          "displayPrice": 33.4,
+          "oldPrice": 349.0,
+          "displayOldPrice": 34.9,
           "specialPriceKeys": []
         },
         {
@@ -119,10 +119,9 @@
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 158,
-      "truncatedTerms": 12,
+      "paginatedTerms": 157,
+      "truncatedTerms": 11,
       "truncatedTermNames": [
-        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -140,9 +139,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1364,
-      "uniqueIds": 1364,
-      "comparableUnits": 1364,
+      "count": 1371,
+      "uniqueIds": 1371,
+      "comparableUnits": 1371,
       "errors": []
     }
   }
