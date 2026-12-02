@@ -1,11 +1,11 @@
 {
   "store": "metro",
-  "checkedAt": "2026-12-01T07:46:47.376718+00:00",
+  "checkedAt": "2026-12-02T09:07:45.127087+00:00",
   "source": "https://www.metro.ua/propositions",
-  "count": 17,
+  "count": 1108,
   "status": "partial_verified",
   "error": "",
-  "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established; Anomalous offer count drop: 1014 -> 17; review completeness",
+  "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
   "diagnostics": {
     "pagination": {
       "officialSources": [
@@ -26,13 +26,19 @@
           "httpStatus": 200,
           "hasExpectedStore": true,
           "pagesVisited": 421,
-          "categoryPages": 395,
-          "listPages": 25,
-          "discoveredPages": 456,
-          "unvisitedPages": 36,
-          "failedPages": 0,
-          "failedPageSamples": [],
-          "verifiedOffers": 17,
+          "categoryPages": 396,
+          "listPages": 23,
+          "discoveredPages": 454,
+          "unvisitedPages": 34,
+          "failedPages": 1,
+          "failedPageSamples": [
+            {
+              "url": "https://shop.metro.ua/shop/category/%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D1%87%D1%96-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D1%96-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/%D0%B4%D0%BB%D1%8F-%D0%BF%D1%80%D0%B8%D0%B1%D0%B8%D1%80%D0%B0%D0%BD%D0%BD%D1%8F/%D1%88%D0%BA%D1%80%D0%B5%D0%B1%D0%BA%D0%B8",
+              "status": 200,
+              "error": "store or public cards missing"
+            }
+          ],
+          "verifiedOffers": 1108,
           "conflictingOfferIds": 0,
           "listingPagesComplete": false
         },
@@ -41,7 +47,7 @@
           "skipped": "shop.metro.ua returned verified promotions"
         }
       ],
-      "offersParsed": 17,
+      "offersParsed": 1108,
       "conflictingPriceIds": 0,
       "fullCatalog": false,
       "scope": "Official Shop retail promotions only; bounded category coverage"
