@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-02T09:07:43.649421+00:00",
+  "checkedAt": "2026-12-03T13:33:58.587540+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1241,
+  "count": 1444,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,116 +10,117 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 202,
-      "productRowsRead": 3684,
-      "uniqueProducts": 3345,
-      "verifiedDiscounts": 1241,
-      "offersWithPack": 1241,
-      "offersWithNormalizedUnitPrice": 1241,
+      "requests": 203,
+      "productRowsRead": 3704,
+      "uniqueProducts": 3359,
+      "verifiedDiscounts": 1444,
+      "offersWithPack": 1444,
+      "offersWithNormalizedUnitPrice": 1444,
       "unitPriceBasisCounts": {
-        "кг": 686,
-        "л": 526,
-        "шт": 29
+        "кг": 753,
+        "л": 663,
+        "шт": 28
       },
       "ratioSamples": [
         [
           "100г",
-          568
+          591
         ],
         [
           "0,75л",
-          208
+          212
         ],
         [
           "0,5л",
-          169
+          166
         ],
         [
           "0,7л",
-          150
+          151
         ],
         [
           "300г",
-          124
+          123
         ],
         [
           "1л",
-          112
+          111
         ],
         [
           "500г",
-          91
+          92
         ],
         [
           "180г",
-          87
+          85
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1754
+        "promo": 1939
       },
       "specialPriceStructureCounts": {
-        "list": 3361,
-        "nonempty-list": 323
+        "list": 3412,
+        "nonempty-list": 292
       },
-      "displayPriceDiffersFromRawCount": 402,
+      "displayPriceDiffersFromRawCount": 418,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 112,
+      "discountRowsWithDisplayPriceMismatch": 144,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 112
+        "10.0": 143,
+        "9.99": 1
       },
       "potentialConditionsSamples": [
         {
           "name": "Сир «Брі Діжон» 60% з коров'ячого молока",
-          "price": 649.0,
-          "displayPrice": 64.9,
-          "oldPrice": 899.0,
-          "displayOldPrice": 89.9,
+          "price": 599.0,
+          "displayPrice": 59.9,
+          "oldPrice": 999.0,
+          "displayOldPrice": 99.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир «Пирятин» «Король сирів» зі смаком пряженого молока 50%",
+          "price": 299.0,
+          "displayPrice": 29.9,
+          "oldPrice": 599.0,
+          "displayOldPrice": 59.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Едам 40% з коров'ячого молока блок",
+          "price": 359.0,
+          "displayPrice": 35.9,
+          "oldPrice": 489.0,
+          "displayOldPrice": 48.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
+          "price": 839.0,
+          "displayPrice": 83.9,
+          "oldPrice": 1199.0,
+          "displayOldPrice": 119.9,
           "specialPriceKeys": []
         },
         {
           "name": "Цукерки Konti «Джек» з молоком і вершками",
-          "price": 334.0,
-          "displayPrice": 33.4,
-          "oldPrice": 349.0,
-          "displayOldPrice": 34.9,
+          "price": 269.0,
+          "displayPrice": 26.9,
+          "oldPrice": 369.0,
+          "displayOldPrice": 36.9,
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Auricchio «Рікота Салата» 56% з овечого молока",
-          "price": 724.0,
-          "displayPrice": 72.4,
-          "oldPrice": 874.0,
-          "displayOldPrice": 87.4,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Garcia Baquero Reserva 45% з коров'ячого, козячого та овечого моло",
-          "price": 1449.0,
-          "displayPrice": 144.9,
-          "oldPrice": 1649.0,
-          "displayOldPrice": 164.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
-          "price": 1990.0,
-          "displayPrice": 199.0,
-          "oldPrice": 2599.0,
-          "displayOldPrice": 259.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Spomlek «Радамер» 45%",
-          "price": 449.0,
-          "displayPrice": 44.9,
-          "oldPrice": 649.0,
-          "displayOldPrice": 64.9,
+          "name": "Сир Gran Moravia 32% з коров'ячого молока",
+          "price": 1049.0,
+          "displayPrice": 104.9,
+          "oldPrice": 1399.0,
+          "displayOldPrice": 139.9,
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 157,
+      "paginatedTerms": 158,
       "truncatedTerms": 12,
       "truncatedTermNames": [
         "вино",
@@ -140,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1241,
-      "uniqueIds": 1241,
-      "comparableUnits": 1241,
+      "count": 1444,
+      "uniqueIds": 1444,
+      "comparableUnits": 1444,
       "errors": []
     }
   }
