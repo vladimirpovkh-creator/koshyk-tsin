@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-06T14:30:01.991535+00:00",
+  "checkedAt": "2026-12-06T23:26:20.413860+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1414,
+  "count": 1421,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,13 +11,13 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 200,
-      "productRowsRead": 3657,
-      "uniqueProducts": 3318,
-      "verifiedDiscounts": 1414,
-      "offersWithPack": 1414,
-      "offersWithNormalizedUnitPrice": 1414,
+      "productRowsRead": 3659,
+      "uniqueProducts": 3320,
+      "verifiedDiscounts": 1421,
+      "offersWithPack": 1421,
+      "offersWithNormalizedUnitPrice": 1421,
       "unitPriceBasisCounts": {
-        "кг": 744,
+        "кг": 751,
         "л": 642,
         "шт": 28
       },
@@ -28,7 +28,7 @@
         ],
         [
           "0,75л",
-          178
+          179
         ],
         [
           "0,5л",
@@ -40,11 +40,11 @@
         ],
         [
           "300г",
-          123
+          124
         ],
         [
           "1л",
-          109
+          110
         ],
         [
           "500г",
@@ -60,10 +60,10 @@
         "set": 69
       },
       "specialPriceStructureCounts": {
-        "list": 3361,
-        "nonempty-list": 296
+        "list": 3365,
+        "nonempty-list": 294
       },
-      "displayPriceDiffersFromRawCount": 411,
+      "displayPriceDiffersFromRawCount": 409,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
       "discountRowsWithDisplayPriceMismatch": 143,
@@ -140,9 +140,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1414,
-      "uniqueIds": 1414,
-      "comparableUnits": 1414,
+      "count": 1421,
+      "uniqueIds": 1421,
+      "comparableUnits": 1421,
       "errors": []
     }
   }
