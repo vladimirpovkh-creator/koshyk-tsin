@@ -1,8 +1,8 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-05T23:18:36.855636+00:00",
+  "checkedAt": "2026-12-06T14:30:33.852681+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 196,
+  "count": 205,
   "status": "partial_verified",
   "error": "",
   "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -11,48 +11,48 @@
       "pagesChecked": [
         {
           "page": 1,
-          "htmlLength": 810693,
+          "htmlLength": 811025,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 2,
-          "htmlLength": 808509,
+          "htmlLength": 808648,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 3,
-          "htmlLength": 810709,
+          "htmlLength": 809892,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 4,
-          "htmlLength": 810902,
+          "htmlLength": 811991,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 5,
-          "htmlLength": 807077,
+          "htmlLength": 807049,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 6,
-          "htmlLength": 640359,
-          "cards": 16,
-          "newOffers": 16
+          "htmlLength": 722446,
+          "cards": 25,
+          "newOffers": 25
         },
         {
           "page": 7,
-          "htmlLength": 640359,
-          "cards": 16,
+          "htmlLength": 722446,
+          "cards": 25,
           "newOffers": 0
         }
       ],
-      "acceptedOffers": 196,
+      "acceptedOffers": 205,
       "stopReason": "Empty or repeated ATB page",
       "fullCatalog": false,
       "promoEconomy": {
@@ -115,7 +115,7 @@
           },
           {
             "category": "422",
-            "cards": 1,
+            "cards": 4,
             "newOffers": 0
           },
           {
@@ -145,12 +145,17 @@
           },
           {
             "category": "336",
-            "cards": 1,
+            "cards": 2,
             "newOffers": 0
           },
           {
             "category": "567",
             "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "349",
+            "cards": 3,
             "newOffers": 0
           },
           {
@@ -165,7 +170,7 @@
           },
           {
             "category": "627",
-            "cards": 3,
+            "cards": 4,
             "newOffers": 0
           },
           {
@@ -235,7 +240,7 @@
           },
           {
             "category": "631",
-            "cards": 4,
+            "cards": 3,
             "newOffers": 0
           },
           {
@@ -260,7 +265,7 @@
           },
           {
             "category": "593",
-            "cards": 2,
+            "cards": 4,
             "newOffers": 0
           },
           {
@@ -340,7 +345,7 @@
           },
           {
             "category": "321",
-            "cards": 9,
+            "cards": 7,
             "newOffers": 0
           },
           {
@@ -350,16 +355,11 @@
           },
           {
             "category": "575",
-            "cards": 4,
-            "newOffers": 0
-          },
-          {
-            "category": "345",
-            "cards": 3,
+            "cards": 5,
             "newOffers": 0
           }
         ],
-        "discoveredCategories": 61,
+        "discoveredCategories": 62,
         "addedOffers": 0,
         "stopReason": "category request cap reached",
         "available": true,

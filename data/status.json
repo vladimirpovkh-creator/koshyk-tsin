@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T23:30:47.907932+00:00",
-  "total": 2794,
+  "generatedAt": "2026-12-06T14:43:02.239964+00:00",
+  "total": 5507,
   "sources": {
     "metro": {
       "store": "metro",
-      "checkedAt": "2026-12-05T23:18:08.215334+00:00",
+      "checkedAt": "2026-12-06T14:30:02.908426+00:00",
       "source": "https://www.metro.ua/propositions",
-      "count": 1088,
+      "count": 1062,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -36,7 +36,7 @@
               "unvisitedPages": 37,
               "failedPages": 0,
               "failedPageSamples": [],
-              "verifiedOffers": 1088,
+              "verifiedOffers": 1062,
               "conflictingOfferIds": 0,
               "listingPagesComplete": false
             },
@@ -45,7 +45,7 @@
               "skipped": "shop.metro.ua returned verified promotions"
             }
           ],
-          "offersParsed": 1088,
+          "offersParsed": 1062,
           "conflictingPriceIds": 0,
           "fullCatalog": false,
           "scope": "Official Shop retail promotions only; bounded category coverage"
@@ -1223,9 +1223,9 @@
     },
     "novus_official": {
       "store": "novus_official",
-      "checkedAt": "2026-12-05T23:18:30.622361+00:00",
+      "checkedAt": "2026-12-06T14:30:09.237946+00:00",
       "source": "https://novus.ua/",
-      "count": 95,
+      "count": 94,
       "status": "partial_verified",
       "error": "",
       "warning": "Official promotional cards checked; complete coverage not established",
@@ -1233,72 +1233,92 @@
     },
     "fora": {
       "store": "fora",
-      "checkedAt": "2026-12-05T23:18:07.838671+00:00",
+      "checkedAt": "2026-12-06T14:30:08.070406+00:00",
       "source": "https://fora.ua/all-offers",
-      "count": 0,
-      "status": "no_data",
+      "count": 2732,
+      "status": "partial_verified",
       "error": "",
-      "warning": "",
+      "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
       "diagnostics": {
-        "finalUrl": "https://fora.ua/all-offers?from=51&to=60",
-        "title": "Планові технічні роботи | Фора",
-        "bodyLength": 223,
-        "priceMentions": 0,
-        "productNodes": 0,
-        "sample": "фора\nШАНОВНИЙ ГОСТЕ\nВЕДУТЬСЯ\nПЛАНОВІ ТЕХНІЧНІ РОБОТИ\n Перепрошуємо за незручності\nта дякуємо за розуміння!\n© 2024 ТОВ «Фора». Усі права захищено.\nПідтримка\nПитання та відповіді\nУмови використання\nПолітика конфіденційності\nf",
         "pagination": {
-          "publishablePartial": false,
+          "publishablePartial": true,
           "windowsChecked": [
             {
               "from": 1,
               "to": 30,
-              "cards": 0,
-              "newOffers": 0,
+              "cards": 896,
+              "newOffers": 896,
               "recoveredBySmallerWindows": false,
-              "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
+              "error": ""
             },
             {
               "from": 31,
               "to": 60,
+              "cards": 897,
+              "newOffers": 897,
+              "recoveredBySmallerWindows": false,
+              "error": ""
+            },
+            {
+              "from": 61,
+              "to": 90,
+              "cards": 898,
+              "newOffers": 898,
+              "recoveredBySmallerWindows": false,
+              "error": ""
+            },
+            {
+              "from": 91,
+              "to": 120,
+              "cards": 41,
+              "newOffers": 41,
+              "recoveredBySmallerWindows": false,
+              "error": ""
+            },
+            {
+              "from": 121,
+              "to": 150,
+              "cards": 0,
+              "newOffers": 0,
+              "recoveredBySmallerWindows": false,
+              "error": "No verified product cards"
+            },
+            {
+              "from": 151,
+              "to": 180,
               "cards": 0,
               "newOffers": 0,
               "recoveredBySmallerWindows": false,
               "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
             }
           ],
-          "acceptedOffers": 0,
+          "acceptedOffers": 2732,
           "stopReason": "two consecutive empty or repeated page windows",
           "maxPageLimit": 300,
           "hasUnresolvedFailures": true,
           "unresolvedWindows": [
             {
-              "from": 1,
-              "to": 30,
-              "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
+              "from": 121,
+              "to": 150,
+              "error": "No verified product cards"
             },
             {
-              "from": 31,
-              "to": 60,
+              "from": 151,
+              "to": 180,
               "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
             }
           ],
           "listingPagesComplete": false,
           "scope": "bounded public offer listing; terminal windows may be unavailable",
           "fullCatalog": false
-        },
-        "cardSamples": {
-          "totalLinks": 8,
-          "productLinks": 0,
-          "productLinksWithPercent": 0,
-          "samples": []
         }
       }
     },
     "silpo": {
       "store": "silpo",
-      "checkedAt": "2026-12-05T23:18:41.214726+00:00",
+      "checkedAt": "2026-12-06T14:30:01.991535+00:00",
       "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-      "count": 1415,
+      "count": 1414,
       "status": "partial_verified",
       "error": "",
       "warning": "Bounded search windows; full promotional catalog not established",
@@ -1307,20 +1327,20 @@
           "termsChecked": 45,
           "termsWithResults": 45,
           "requests": 200,
-          "productRowsRead": 3650,
-          "uniqueProducts": 3311,
-          "verifiedDiscounts": 1415,
-          "offersWithPack": 1415,
-          "offersWithNormalizedUnitPrice": 1415,
+          "productRowsRead": 3657,
+          "uniqueProducts": 3318,
+          "verifiedDiscounts": 1414,
+          "offersWithPack": 1414,
+          "offersWithNormalizedUnitPrice": 1414,
           "unitPriceBasisCounts": {
             "кг": 744,
-            "л": 643,
+            "л": 642,
             "шт": 28
           },
           "ratioSamples": [
             [
               "100г",
-              577
+              575
             ],
             [
               "0,75л",
@@ -1328,7 +1348,7 @@
             ],
             [
               "0,5л",
-              168
+              169
             ],
             [
               "0,7л",
@@ -1340,7 +1360,7 @@
             ],
             [
               "1л",
-              110
+              109
             ],
             [
               "500г",
@@ -1352,12 +1372,12 @@
             ]
           ],
           "promotionTypeCounts": {
-            "promo": 1901,
-            "set": 68
+            "promo": 1906,
+            "set": 69
           },
           "specialPriceStructureCounts": {
-            "list": 3357,
-            "nonempty-list": 293
+            "list": 3361,
+            "nonempty-list": 296
           },
           "displayPriceDiffersFromRawCount": 411,
           "discountRowsWithSpecialPrices": 0,
@@ -1436,18 +1456,18 @@
           "coverage": "bounded search windows, NOT full catalog"
         },
         "catalogQuality": {
-          "count": 1415,
-          "uniqueIds": 1415,
-          "comparableUnits": 1415,
+          "count": 1414,
+          "uniqueIds": 1414,
+          "comparableUnits": 1414,
           "errors": []
         }
       }
     },
     "atb": {
       "store": "atb",
-      "checkedAt": "2026-12-05T23:18:36.855636+00:00",
+      "checkedAt": "2026-12-06T14:30:33.852681+00:00",
       "source": "https://www.atbmarket.com/catalog/economy",
-      "count": 196,
+      "count": 205,
       "status": "partial_verified",
       "error": "",
       "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -1456,48 +1476,48 @@
           "pagesChecked": [
             {
               "page": 1,
-              "htmlLength": 810693,
+              "htmlLength": 811025,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 2,
-              "htmlLength": 808509,
+              "htmlLength": 808648,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 3,
-              "htmlLength": 810709,
+              "htmlLength": 809892,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 4,
-              "htmlLength": 810902,
+              "htmlLength": 811991,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 5,
-              "htmlLength": 807077,
+              "htmlLength": 807049,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 6,
-              "htmlLength": 640359,
-              "cards": 16,
-              "newOffers": 16
+              "htmlLength": 722446,
+              "cards": 25,
+              "newOffers": 25
             },
             {
               "page": 7,
-              "htmlLength": 640359,
-              "cards": 16,
+              "htmlLength": 722446,
+              "cards": 25,
               "newOffers": 0
             }
           ],
-          "acceptedOffers": 196,
+          "acceptedOffers": 205,
           "stopReason": "Empty or repeated ATB page",
           "fullCatalog": false,
           "promoEconomy": {
@@ -1560,7 +1580,7 @@
               },
               {
                 "category": "422",
-                "cards": 1,
+                "cards": 4,
                 "newOffers": 0
               },
               {
@@ -1590,12 +1610,17 @@
               },
               {
                 "category": "336",
-                "cards": 1,
+                "cards": 2,
                 "newOffers": 0
               },
               {
                 "category": "567",
                 "cards": 4,
+                "newOffers": 0
+              },
+              {
+                "category": "349",
+                "cards": 3,
                 "newOffers": 0
               },
               {
@@ -1610,7 +1635,7 @@
               },
               {
                 "category": "627",
-                "cards": 3,
+                "cards": 4,
                 "newOffers": 0
               },
               {
@@ -1680,7 +1705,7 @@
               },
               {
                 "category": "631",
-                "cards": 4,
+                "cards": 3,
                 "newOffers": 0
               },
               {
@@ -1705,7 +1730,7 @@
               },
               {
                 "category": "593",
-                "cards": 2,
+                "cards": 4,
                 "newOffers": 0
               },
               {
@@ -1785,7 +1810,7 @@
               },
               {
                 "category": "321",
-                "cards": 9,
+                "cards": 7,
                 "newOffers": 0
               },
               {
@@ -1795,16 +1820,11 @@
               },
               {
                 "category": "575",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "345",
-                "cards": 3,
+                "cards": 5,
                 "newOffers": 0
               }
             ],
-            "discoveredCategories": 61,
+            "discoveredCategories": 62,
             "addedOffers": 0,
             "stopReason": "category request cap reached",
             "available": true,
