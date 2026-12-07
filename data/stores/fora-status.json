@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-06T23:26:43.649898+00:00",
+  "checkedAt": "2026-12-07T17:12:02.752423+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 2727,
+  "count": 2710,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -37,8 +37,8 @@
         {
           "from": 91,
           "to": 120,
-          "cards": 36,
-          "newOffers": 36,
+          "cards": 19,
+          "newOffers": 19,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -59,7 +59,7 @@
           "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
         }
       ],
-      "acceptedOffers": 2727,
+      "acceptedOffers": 2710,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
