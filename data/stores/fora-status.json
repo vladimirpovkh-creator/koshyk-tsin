@@ -1,14 +1,20 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-07T17:12:02.752423+00:00",
+  "checkedAt": "2026-12-08T05:43:21.507296+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 2710,
-  "status": "partial_verified",
-  "error": "",
-  "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
+  "count": 0,
+  "status": "error",
+  "error": "Fora incomplete catalog rejected: two consecutive empty or repeated page windows",
+  "warning": "",
   "diagnostics": {
+    "finalUrl": "https://fora.ua/all-offers?from=171&to=180",
+    "title": "Сторінка 180 | Акції – купити в інтернет-магазині Фора, ціни на замовлення онлайн з доставкою по Києву та Україні",
+    "bodyLength": 16916,
+    "priceMentions": 1,
+    "productNodes": 6,
+    "sample": "Безкоштовна доставка від 1 499 грнЗамовити\nКАТАЛОГ\nПІЦА ТА КУЛІНАРІЯ\nВСЕ У ПІЦА ТА КУЛІНАРІЯ\nПІЦА\nКУЛІНАРІЯ\nГРИЛЬ\nСАЛАТИ\nФРУКТИ, ОВОЧІ ТА СОЛІННЯ\nВСЕ У ФРУКТИ, ОВОЧІ ТА СОЛІННЯ\nОВОЧІ\nВСЕ У ОВОЧІ\nГАРБУЗ\nГОРОХ СВІЖИЙ\nКАБАЧОК\nКАПУСТА\nКОРЕНЕПЛОДИ\nКУКУРУДЗА СВІЖА\nОГІРКИ\nПЕРЕЦЬ\nПОМІДОРИ\nСПАРЖА\nЦИБУЛЯ, ЧАСНИК\nФРУКТИ\nВСЕ У ФРУКТИ\nБАНАН\nВИНОГРАД\nГРУША\nКАВУН",
     "pagination": {
-      "publishablePartial": true,
+      "publishablePartial": false,
       "windowsChecked": [
         {
           "from": 1,
@@ -29,16 +35,16 @@
         {
           "from": 61,
           "to": 90,
-          "cards": 899,
-          "newOffers": 899,
+          "cards": 898,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 91,
           "to": 120,
-          "cards": 19,
-          "newOffers": 19,
+          "cards": 142,
+          "newOffers": 142,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -59,7 +65,7 @@
           "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
         }
       ],
-      "acceptedOffers": 2710,
+      "acceptedOffers": 1934,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
@@ -78,6 +84,12 @@
       "listingPagesComplete": false,
       "scope": "bounded public offer listing; terminal windows may be unavailable",
       "fullCatalog": false
+    },
+    "cardSamples": {
+      "totalLinks": 884,
+      "productLinks": 0,
+      "productLinksWithPercent": 0,
+      "samples": []
     }
   }
 }
