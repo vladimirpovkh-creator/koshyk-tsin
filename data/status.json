@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T05:53:14.604878+00:00",
-  "total": 5538,
+  "generatedAt": "2026-12-08T22:43:08.112036+00:00",
+  "total": 5449,
   "sources": {
     "metro": {
       "store": "metro",
-      "checkedAt": "2026-12-08T05:43:02.399447+00:00",
+      "checkedAt": "2026-12-08T22:27:44.807667+00:00",
       "source": "https://www.metro.ua/propositions",
-      "count": 1167,
+      "count": 1128,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -30,13 +30,24 @@
               "httpStatus": 200,
               "hasExpectedStore": true,
               "pagesVisited": 421,
-              "categoryPages": 394,
+              "categoryPages": 392,
               "listPages": 26,
-              "discoveredPages": 457,
-              "unvisitedPages": 37,
-              "failedPages": 0,
-              "failedPageSamples": [],
-              "verifiedOffers": 1167,
+              "discoveredPages": 455,
+              "unvisitedPages": 35,
+              "failedPages": 2,
+              "failedPageSamples": [
+                {
+                  "url": "https://shop.metro.ua/shop/category/%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8/%D1%80%D0%B8%D0%B1%D0%B0-%D1%82%D0%B0-%D0%BC%D0%BE%D1%80%D0%B5%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8/%D1%80%D0%B8%D0%B1%D0%BD%D1%96-%D0%B4%D0%B5%D0%BB%D1%96%D0%BA%D0%B0%D1%82%D0%B5%D1%81%D0%B8/%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B8-%D0%B7-%D0%BC%D0%BE%D1%80%D0%B5%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D1%96%D0%B2",
+                  "status": 200,
+                  "error": "store or public cards missing"
+                },
+                {
+                  "url": "https://shop.metro.ua/shop/category/%D0%BD%D0%B5%D0%BF%D1%80%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%BB%D1%8C%D1%87%D1%96-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D1%8C%D0%BA%D1%96-%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B8-%D0%BE%D0%B4%D0%BD%D0%BE%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE-%D0%B2%D0%B8%D0%BA%D0%BE%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%8F/%D1%81%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D1%82%D0%B8%D0%BD%D0%B8",
+                  "status": 200,
+                  "error": "store or public cards missing"
+                }
+              ],
+              "verifiedOffers": 1128,
               "conflictingOfferIds": 0,
               "listingPagesComplete": false
             },
@@ -45,7 +56,7 @@
               "skipped": "shop.metro.ua returned verified promotions"
             }
           ],
-          "offersParsed": 1167,
+          "offersParsed": 1128,
           "conflictingPriceIds": 0,
           "fullCatalog": false,
           "scope": "Official Shop retail promotions only; bounded category coverage"
@@ -1223,9 +1234,9 @@
     },
     "novus_official": {
       "store": "novus_official",
-      "checkedAt": "2026-12-08T05:42:36.099520+00:00",
+      "checkedAt": "2026-12-08T22:28:10.088345+00:00",
       "source": "https://novus.ua/",
-      "count": 70,
+      "count": 82,
       "status": "partial_verified",
       "error": "",
       "warning": "Official promotional cards checked; complete coverage not established",
@@ -1233,21 +1244,15 @@
     },
     "fora": {
       "store": "fora",
-      "checkedAt": "2026-12-08T05:43:21.507296+00:00",
+      "checkedAt": "2026-12-08T22:27:33.420655+00:00",
       "source": "https://fora.ua/all-offers",
-      "count": 2710,
-      "status": "cached_previous",
-      "error": "Fora incomplete catalog rejected: two consecutive empty or repeated page windows",
-      "warning": "Last verified catalog retained; prices not freshly checked",
+      "count": 2840,
+      "status": "partial_verified",
+      "error": "",
+      "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
       "diagnostics": {
-        "finalUrl": "https://fora.ua/all-offers?from=171&to=180",
-        "title": "Сторінка 180 | Акції – купити в інтернет-магазині Фора, ціни на замовлення онлайн з доставкою по Києву та Україні",
-        "bodyLength": 16916,
-        "priceMentions": 1,
-        "productNodes": 6,
-        "sample": "Безкоштовна доставка від 1 499 грнЗамовити\nКАТАЛОГ\nПІЦА ТА КУЛІНАРІЯ\nВСЕ У ПІЦА ТА КУЛІНАРІЯ\nПІЦА\nКУЛІНАРІЯ\nГРИЛЬ\nСАЛАТИ\nФРУКТИ, ОВОЧІ ТА СОЛІННЯ\nВСЕ У ФРУКТИ, ОВОЧІ ТА СОЛІННЯ\nОВОЧІ\nВСЕ У ОВОЧІ\nГАРБУЗ\nГОРОХ СВІЖИЙ\nКАБАЧОК\nКАПУСТА\nКОРЕНЕПЛОДИ\nКУКУРУДЗА СВІЖА\nОГІРКИ\nПЕРЕЦЬ\nПОМІДОРИ\nСПАРЖА\nЦИБУЛЯ, ЧАСНИК\nФРУКТИ\nВСЕ У ФРУКТИ\nБАНАН\nВИНОГРАД\nГРУША\nКАВУН",
         "pagination": {
-          "publishablePartial": false,
+          "publishablePartial": true,
           "windowsChecked": [
             {
               "from": 1,
@@ -1260,8 +1265,8 @@
             {
               "from": 31,
               "to": 60,
-              "cards": 895,
-              "newOffers": 895,
+              "cards": 896,
+              "newOffers": 896,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -1269,15 +1274,15 @@
               "from": 61,
               "to": 90,
               "cards": 898,
-              "newOffers": 0,
+              "newOffers": 898,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
             {
               "from": 91,
               "to": 120,
-              "cards": 142,
-              "newOffers": 142,
+              "cards": 149,
+              "newOffers": 149,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -1298,7 +1303,7 @@
               "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
             }
           ],
-          "acceptedOffers": 1934,
+          "acceptedOffers": 2840,
           "stopReason": "two consecutive empty or repeated page windows",
           "maxPageLimit": 300,
           "hasUnresolvedFailures": true,
@@ -1317,21 +1322,14 @@
           "listingPagesComplete": false,
           "scope": "bounded public offer listing; terminal windows may be unavailable",
           "fullCatalog": false
-        },
-        "cardSamples": {
-          "totalLinks": 884,
-          "productLinks": 0,
-          "productLinksWithPercent": 0,
-          "samples": []
         }
-      },
-      "lastCheckedAt": "2026-12-08T05:43:21.507296+00:00"
+      }
     },
     "silpo": {
       "store": "silpo",
-      "checkedAt": "2026-12-08T05:43:14.029848+00:00",
+      "checkedAt": "2026-12-08T22:28:08.646306+00:00",
       "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-      "count": 1384,
+      "count": 1399,
       "status": "partial_verified",
       "error": "",
       "warning": "Bounded search windows; full promotional catalog not established",
@@ -1340,24 +1338,24 @@
           "termsChecked": 45,
           "termsWithResults": 45,
           "requests": 202,
-          "productRowsRead": 3674,
-          "uniqueProducts": 3329,
-          "verifiedDiscounts": 1384,
-          "offersWithPack": 1384,
-          "offersWithNormalizedUnitPrice": 1384,
+          "productRowsRead": 3686,
+          "uniqueProducts": 3337,
+          "verifiedDiscounts": 1399,
+          "offersWithPack": 1399,
+          "offersWithNormalizedUnitPrice": 1399,
           "unitPriceBasisCounts": {
-            "кг": 735,
-            "л": 621,
+            "кг": 746,
+            "л": 625,
             "шт": 28
           },
           "ratioSamples": [
             [
               "100г",
-              585
+              589
             ],
             [
               "0,75л",
-              188
+              190
             ],
             [
               "0,5л",
@@ -1369,7 +1367,7 @@
             ],
             [
               "300г",
-              123
+              124
             ],
             [
               "1л",
@@ -1385,19 +1383,19 @@
             ]
           ],
           "promotionTypeCounts": {
-            "promo": 1907,
-            "set": 83
+            "promo": 1908,
+            "set": 84
           },
           "specialPriceStructureCounts": {
-            "list": 3354,
+            "list": 3366,
             "nonempty-list": 320
           },
-          "displayPriceDiffersFromRawCount": 415,
+          "displayPriceDiffersFromRawCount": 420,
           "discountRowsWithSpecialPrices": 0,
           "rejectedSpecialPriceRows": 0,
-          "discountRowsWithDisplayPriceMismatch": 144,
+          "discountRowsWithDisplayPriceMismatch": 148,
           "discountRawToDisplayedPriceFactors": {
-            "10.0": 143,
+            "10.0": 147,
             "10.01": 1
           },
           "potentialConditionsSamples": [
@@ -1469,380 +1467,187 @@
           "coverage": "bounded search windows, NOT full catalog"
         },
         "catalogQuality": {
-          "count": 1384,
-          "uniqueIds": 1384,
-          "comparableUnits": 1384,
+          "count": 1399,
+          "uniqueIds": 1399,
+          "comparableUnits": 1399,
           "errors": []
         }
       }
     },
     "atb": {
       "store": "atb",
-      "checkedAt": "2026-12-08T05:43:01.961367+00:00",
+      "checkedAt": "2026-12-08T22:28:10.969844+00:00",
       "source": "https://www.atbmarket.com/catalog/economy",
-      "count": 207,
-      "status": "partial_verified",
-      "error": "",
-      "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
+      "count": 0,
+      "status": "error",
+      "error": "ATB Economy page yielded no verified current product cards",
+      "warning": "",
       "diagnostics": {
+        "finalUrl": "https://www.atbmarket.com/catalog/economy",
+        "title": "Акція \"Економія\" в АТБкупити товари за найнижчими цінами ★ АТБ-маркет",
+        "bodyLength": 3754,
+        "priceMentions": 36,
+        "productNodes": 516,
+        "sample": "К основному содержимому\nПідтвердіть потрібний спосіб доставки\nКаталог товарів\nАкції\nГазета\nОбрати спосіб доставки\nМій кабінет\nГоловна\nЕкономія\nАкція \"Економія\" в АТБ\nЦіна\nОк\nПропозиції\nакція\n(224)\nвласна марка атб\n(71)\nз карткою атб\n(41)\nзроблено в україні\n(11)\nПопулярні\n-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90\n-34%\n",
+        "publicHtmlError": "ATB public HTML had no individually verified current Economy cards",
         "publicHtmlStats": {
           "pagesChecked": [
             {
               "page": 1,
-              "htmlLength": 811213,
-              "cards": 36,
-              "newOffers": 36
-            },
-            {
-              "page": 2,
-              "htmlLength": 808513,
-              "cards": 36,
-              "newOffers": 36
-            },
-            {
-              "page": 3,
-              "htmlLength": 809552,
-              "cards": 36,
-              "newOffers": 36
-            },
-            {
-              "page": 4,
-              "htmlLength": 812133,
-              "cards": 36,
-              "newOffers": 36
-            },
-            {
-              "page": 5,
-              "htmlLength": 806368,
-              "cards": 36,
-              "newOffers": 36
-            },
-            {
-              "page": 6,
-              "htmlLength": 731093,
-              "cards": 27,
-              "newOffers": 27
-            },
-            {
-              "page": 7,
-              "htmlLength": 731093,
-              "cards": 27,
+              "htmlLength": 818787,
+              "cards": 0,
               "newOffers": 0
             }
           ],
-          "acceptedOffers": 207,
-          "stopReason": "Empty or repeated ATB page",
-          "fullCatalog": false,
-          "promoEconomy": {
-            "source": "https://www.atbmarket.com/promo/economy",
-            "categoriesChecked": [
+          "acceptedOffers": 0,
+          "rejectionProbe": {
+            "counts": {
+              "anchors": 36,
+              "namedAnchors": 36,
+              "containersWithBadge": 8,
+              "containersWithDate": 0,
+              "containersWithMoney": 4,
+              "containersWithOneProduct": 8
+            },
+            "examples": [
               {
-                "category": "327",
-                "cards": 7,
-                "newOffers": 0
+                "urlPath": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
+                "name": "Купити Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ у АТБ Market",
+                "ancestors": [
+                  {
+                    "tag": "div",
+                    "chars": 25,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": false,
+                    "sample": "-35% 2 Тільки самовивіз i"
+                  },
+                  {
+                    "tag": "article",
+                    "chars": 184,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": true,
+                    "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -35% 2 Тільки самовивіз i Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ 58.00 грн /шт 89.90"
+                  }
+                ]
               },
               {
-                "category": "601",
-                "cards": 2,
-                "newOffers": 0
+                "urlPath": "/product/pivo-044-l-seth-rileys-garage-hardcore-pomegranate-fizz-8-skpl",
+                "name": "Купити Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл у АТБ Market",
+                "ancestors": [
+                  {
+                    "tag": "div",
+                    "chars": 25,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": false,
+                    "sample": "-34% 2 Тільки самовивіз i"
+                  },
+                  {
+                    "tag": "article",
+                    "chars": 204,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": true,
+                    "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл 37.80 грн /шт 57.40"
+                  }
+                ]
               },
               {
-                "category": "350",
-                "cards": 1,
-                "newOffers": 0
+                "urlPath": "/product/pivo-05-l-cepnigivske-bile",
+                "name": "Купити Пивo 0,5 л Чepнігівськe Білe  у АТБ Market",
+                "ancestors": [
+                  {
+                    "tag": "div",
+                    "chars": 25,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": false,
+                    "sample": "-34% 2 Тільки самовивіз i"
+                  },
+                  {
+                    "tag": "article",
+                    "chars": 164,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": true,
+                    "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пивo 0,5 л Чepнігівськe Білe 30.00 грн /шт 45.50"
+                  }
+                ]
               },
               {
-                "category": "356",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "338",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "320",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "623",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "311",
-                "cards": 6,
-                "newOffers": 0
-              },
-              {
-                "category": "296",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "446",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "335",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "422",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "364",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "313",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "615",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "589",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "336",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "567",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "349",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "286",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "474",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "627",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "406",
-                "cards": 0,
-                "newOffers": 0
-              },
-              {
-                "category": "607",
-                "cards": 6,
-                "newOffers": 0
-              },
-              {
-                "category": "344",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "431",
-                "cards": 5,
-                "newOffers": 0
-              },
-              {
-                "category": "414",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "619",
-                "cards": 5,
-                "newOffers": 0
-              },
-              {
-                "category": "579",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "595",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "334",
-                "cards": 7,
-                "newOffers": 0
-              },
-              {
-                "category": "457",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "307",
-                "cards": 8,
-                "newOffers": 0
-              },
-              {
-                "category": "625",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "451",
-                "cards": 0,
-                "newOffers": 0
-              },
-              {
-                "category": "631",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "413",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "310",
-                "cards": 11,
-                "newOffers": 0
-              },
-              {
-                "category": "374",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "314",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "440",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "593",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "423",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "379",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "439",
-                "cards": 7,
-                "newOffers": 0
-              },
-              {
-                "category": "433",
-                "cards": 6,
-                "newOffers": 0
-              },
-              {
-                "category": "613",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "329",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "573",
-                "cards": 5,
-                "newOffers": 0
-              },
-              {
-                "category": "324",
-                "cards": 6,
-                "newOffers": 0
-              },
-              {
-                "category": "377",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "365",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "378",
-                "cards": 3,
-                "newOffers": 0
-              },
-              {
-                "category": "300",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "430",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
-                "category": "420",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "351",
-                "cards": 0,
-                "newOffers": 0
-              },
-              {
-                "category": "288",
-                "cards": 2,
-                "newOffers": 0
-              },
-              {
-                "category": "321",
-                "cards": 9,
-                "newOffers": 0
-              },
-              {
-                "category": "318",
-                "cards": 10,
-                "newOffers": 0
+                "urlPath": "/product/pivo-09-l-cepnigivske-bile-pet",
+                "name": "Купити Пивo 0,9 л Чepнігівськe Білe ПЕТ у АТБ Market",
+                "ancestors": [
+                  {
+                    "tag": "div",
+                    "chars": 25,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": false,
+                    "sample": "-34% 2 Тільки самовивіз i"
+                  },
+                  {
+                    "tag": "article",
+                    "chars": 168,
+                    "products": 1,
+                    "badge": true,
+                    "date": false,
+                    "money": true,
+                    "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пивo 0,9 л Чepнігівськe Білe ПЕТ 47.00 грн /шт 71.50"
+                  }
+                ]
               }
-            ],
-            "discoveredCategories": 63,
-            "addedOffers": 0,
-            "stopReason": "category request cap reached",
-            "available": true,
-            "landingOffers": 36
+            ]
           }
+        },
+        "atbEconomyCardProbe": {
+          "productAnchors": 72,
+          "discountMentions": 36,
+          "sampleProducts": [
+            {
+              "href": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
+              "name": "Купити Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ у АТБ Market",
+              "context": "-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90"
+            },
+            {
+              "href": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
+              "name": "Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ",
+              "context": "-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90"
+            },
+            {
+              "href": "/product/pivo-044-l-seth-rileys-garage-hardcore-pomegranate-fizz-8-skpl",
+              "name": "Купити Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл у АТБ Market",
+              "context": "-34%\nПиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл\n37.80 грн/шт\n57.40"
+            }
+          ]
+        },
+        "publicCatalogProbe": {
+          "mode": "anonymous-bounded-check",
+          "results": [
+            {
+              "source": "https://www.atbmarket.com/catalog/economy",
+              "reachable": false,
+              "httpStatus": 200,
+              "contentType": "text/html; charset=UTF-8",
+              "error": "Response exceeds limited diagnostic size"
+            },
+            {
+              "source": "https://www.atbmarket.com/promo/economy",
+              "reachable": false,
+              "httpStatus": 200,
+              "contentType": "text/html; charset=UTF-8",
+              "error": "Response exceeds limited diagnostic size"
+            }
+          ]
         }
       }
     }
