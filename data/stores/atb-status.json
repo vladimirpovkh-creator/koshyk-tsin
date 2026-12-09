@@ -1,177 +1,376 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-08T22:28:10.969844+00:00",
+  "checkedAt": "2026-12-09T19:05:17.120543+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 0,
-  "status": "error",
-  "error": "ATB Economy page yielded no verified current product cards",
-  "warning": "",
+  "count": 221,
+  "status": "partial_verified",
+  "error": "",
+  "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
   "diagnostics": {
-    "finalUrl": "https://www.atbmarket.com/catalog/economy",
-    "title": "Акція \"Економія\" в АТБкупити товари за найнижчими цінами ★ АТБ-маркет",
-    "bodyLength": 3754,
-    "priceMentions": 36,
-    "productNodes": 516,
-    "sample": "К основному содержимому\nПідтвердіть потрібний спосіб доставки\nКаталог товарів\nАкції\nГазета\nОбрати спосіб доставки\nМій кабінет\nГоловна\nЕкономія\nАкція \"Економія\" в АТБ\nЦіна\nОк\nПропозиції\nакція\n(224)\nвласна марка атб\n(71)\nз карткою атб\n(41)\nзроблено в україні\n(11)\nПопулярні\n-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90\n-34%\n",
-    "publicHtmlError": "ATB public HTML had no individually verified current Economy cards",
     "publicHtmlStats": {
       "pagesChecked": [
         {
           "page": 1,
-          "htmlLength": 818787,
-          "cards": 0,
+          "htmlLength": 811743,
+          "cards": 36,
+          "newOffers": 36
+        },
+        {
+          "page": 2,
+          "htmlLength": 811802,
+          "cards": 35,
+          "newOffers": 35
+        },
+        {
+          "page": 3,
+          "htmlLength": 812558,
+          "cards": 36,
+          "newOffers": 36
+        },
+        {
+          "page": 4,
+          "htmlLength": 812567,
+          "cards": 36,
+          "newOffers": 36
+        },
+        {
+          "page": 5,
+          "htmlLength": 812304,
+          "cards": 36,
+          "newOffers": 36
+        },
+        {
+          "page": 6,
+          "htmlLength": 808488,
+          "cards": 36,
+          "newOffers": 36
+        },
+        {
+          "page": 7,
+          "htmlLength": 557149,
+          "cards": 6,
+          "newOffers": 6
+        },
+        {
+          "page": 8,
+          "htmlLength": 557149,
+          "cards": 6,
           "newOffers": 0
         }
       ],
-      "acceptedOffers": 0,
-      "rejectionProbe": {
-        "counts": {
-          "anchors": 36,
-          "namedAnchors": 36,
-          "containersWithBadge": 8,
-          "containersWithDate": 0,
-          "containersWithMoney": 4,
-          "containersWithOneProduct": 8
-        },
-        "examples": [
+      "acceptedOffers": 221,
+      "stopReason": "Empty or repeated ATB page",
+      "fullCatalog": false,
+      "promoEconomy": {
+        "source": "https://www.atbmarket.com/promo/economy",
+        "categoriesChecked": [
           {
-            "urlPath": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
-            "name": "Купити Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ у АТБ Market",
-            "ancestors": [
-              {
-                "tag": "div",
-                "chars": 25,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": false,
-                "sample": "-35% 2 Тільки самовивіз i"
-              },
-              {
-                "tag": "article",
-                "chars": 184,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": true,
-                "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -35% 2 Тільки самовивіз i Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ 58.00 грн /шт 89.90"
-              }
-            ]
+            "category": "350",
+            "cards": 4,
+            "newOffers": 0
           },
           {
-            "urlPath": "/product/pivo-044-l-seth-rileys-garage-hardcore-pomegranate-fizz-8-skpl",
-            "name": "Купити Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл у АТБ Market",
-            "ancestors": [
-              {
-                "tag": "div",
-                "chars": 25,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": false,
-                "sample": "-34% 2 Тільки самовивіз i"
-              },
-              {
-                "tag": "article",
-                "chars": 204,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": true,
-                "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл 37.80 грн /шт 57.40"
-              }
-            ]
+            "category": "356",
+            "cards": 5,
+            "newOffers": 0
           },
           {
-            "urlPath": "/product/pivo-05-l-cepnigivske-bile",
-            "name": "Купити Пивo 0,5 л Чepнігівськe Білe  у АТБ Market",
-            "ancestors": [
-              {
-                "tag": "div",
-                "chars": 25,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": false,
-                "sample": "-34% 2 Тільки самовивіз i"
-              },
-              {
-                "tag": "article",
-                "chars": 164,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": true,
-                "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пивo 0,5 л Чepнігівськe Білe 30.00 грн /шт 45.50"
-              }
-            ]
+            "category": "338",
+            "cards": 8,
+            "newOffers": 0
           },
           {
-            "urlPath": "/product/pivo-09-l-cepnigivske-bile-pet",
-            "name": "Купити Пивo 0,9 л Чepнігівськe Білe ПЕТ у АТБ Market",
-            "ancestors": [
-              {
-                "tag": "div",
-                "chars": 25,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": false,
-                "sample": "-34% 2 Тільки самовивіз i"
-              },
-              {
-                "tag": "article",
-                "chars": 168,
-                "products": 1,
-                "badge": true,
-                "date": false,
-                "money": true,
-                "sample": "Алкогольні та тютюнові вироби тільки для повнолітніх (18+) Так мені вже є 18 Ні я молодше -34% 2 Тільки самовивіз i Пивo 0,9 л Чepнігівськe Білe ПЕТ 47.00 грн /шт 71.50"
-              }
-            ]
+            "category": "399",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "320",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "621",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "623",
+            "cards": 6,
+            "newOffers": 0
+          },
+          {
+            "category": "311",
+            "cards": 5,
+            "newOffers": 0
+          },
+          {
+            "category": "296",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "446",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "422",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "371",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "629",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "364",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "615",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "617",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "589",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "336",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "286",
+            "cards": 9,
+            "newOffers": 0
+          },
+          {
+            "category": "316",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "627",
+            "cards": 6,
+            "newOffers": 0
+          },
+          {
+            "category": "437",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "406",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "409",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "421",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "607",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "344",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "431",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "414",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "619",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "579",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "334",
+            "cards": 8,
+            "newOffers": 0
+          },
+          {
+            "category": "307",
+            "cards": 5,
+            "newOffers": 0
+          },
+          {
+            "category": "625",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "631",
+            "cards": 7,
+            "newOffers": 0
+          },
+          {
+            "category": "413",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "455",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "559",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "310",
+            "cards": 13,
+            "newOffers": 0
+          },
+          {
+            "category": "374",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "314",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "440",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "305",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "593",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "441",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "423",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "402",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "439",
+            "cards": 4,
+            "newOffers": 0
+          },
+          {
+            "category": "433",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "317",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "613",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "329",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "573",
+            "cards": 8,
+            "newOffers": 0
+          },
+          {
+            "category": "324",
+            "cards": 8,
+            "newOffers": 0
+          },
+          {
+            "category": "377",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "365",
+            "cards": 5,
+            "newOffers": 0
+          },
+          {
+            "category": "392",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "291",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "288",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "321",
+            "cards": 2,
+            "newOffers": 0
           }
-        ]
+        ],
+        "discoveredCategories": 64,
+        "addedOffers": 0,
+        "stopReason": "category request cap reached",
+        "available": true,
+        "landingOffers": 36
       }
-    },
-    "atbEconomyCardProbe": {
-      "productAnchors": 72,
-      "discountMentions": 36,
-      "sampleProducts": [
-        {
-          "href": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
-          "name": "Купити Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ у АТБ Market",
-          "context": "-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90"
-        },
-        {
-          "href": "/product/sidp-095-l-somersby-z-sokom-copnici-46-ob-pet",
-          "name": "Сидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ",
-          "context": "-35%\nСидp 0,95 л Somersby з сoкoм чopниці 4,6% oб ПЕТ\n58.00 грн/шт\n89.90"
-        },
-        {
-          "href": "/product/pivo-044-l-seth-rileys-garage-hardcore-pomegranate-fizz-8-skpl",
-          "name": "Купити Пиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл у АТБ Market",
-          "context": "-34%\nПиво 0,44 л Seth & Riley's Garage Hardcore Pomegranate Fizz 8% ск/пл\n37.80 грн/шт\n57.40"
-        }
-      ]
-    },
-    "publicCatalogProbe": {
-      "mode": "anonymous-bounded-check",
-      "results": [
-        {
-          "source": "https://www.atbmarket.com/catalog/economy",
-          "reachable": false,
-          "httpStatus": 200,
-          "contentType": "text/html; charset=UTF-8",
-          "error": "Response exceeds limited diagnostic size"
-        },
-        {
-          "source": "https://www.atbmarket.com/promo/economy",
-          "reachable": false,
-          "httpStatus": 200,
-          "contentType": "text/html; charset=UTF-8",
-          "error": "Response exceeds limited diagnostic size"
-        }
-      ]
     }
   }
 }
