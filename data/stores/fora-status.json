@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-09T19:04:44.962035+00:00",
+  "checkedAt": "2026-12-10T20:59:39.645823+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 2791,
+  "count": 2788,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -13,32 +13,32 @@
         {
           "from": 1,
           "to": 30,
-          "cards": 896,
-          "newOffers": 896,
-          "recoveredBySmallerWindows": false,
-          "error": ""
-        },
-        {
-          "from": 31,
-          "to": 60,
-          "cards": 898,
-          "newOffers": 898,
-          "recoveredBySmallerWindows": false,
-          "error": ""
-        },
-        {
-          "from": 61,
-          "to": 90,
           "cards": 897,
           "newOffers": 897,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
+          "from": 31,
+          "to": 60,
+          "cards": 895,
+          "newOffers": 895,
+          "recoveredBySmallerWindows": false,
+          "error": ""
+        },
+        {
+          "from": 61,
+          "to": 90,
+          "cards": 899,
+          "newOffers": 899,
+          "recoveredBySmallerWindows": false,
+          "error": ""
+        },
+        {
           "from": 91,
           "to": 120,
-          "cards": 100,
-          "newOffers": 100,
+          "cards": 97,
+          "newOffers": 97,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -59,7 +59,7 @@
           "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n"
         }
       ],
-      "acceptedOffers": 2791,
+      "acceptedOffers": 2788,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,

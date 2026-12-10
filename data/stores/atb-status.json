@@ -1,8 +1,8 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-09T19:05:17.120543+00:00",
+  "checkedAt": "2026-12-10T20:59:33.228087+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 221,
+  "count": 218,
   "status": "partial_verified",
   "error": "",
   "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -11,54 +11,54 @@
       "pagesChecked": [
         {
           "page": 1,
-          "htmlLength": 811743,
+          "htmlLength": 811746,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 2,
-          "htmlLength": 811802,
+          "htmlLength": 811580,
           "cards": 35,
           "newOffers": 35
         },
         {
           "page": 3,
-          "htmlLength": 812558,
+          "htmlLength": 812308,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 4,
-          "htmlLength": 812567,
+          "htmlLength": 812329,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 5,
-          "htmlLength": 812304,
+          "htmlLength": 811943,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 6,
-          "htmlLength": 808488,
+          "htmlLength": 807920,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 7,
-          "htmlLength": 557149,
-          "cards": 6,
-          "newOffers": 6
+          "htmlLength": 531923,
+          "cards": 3,
+          "newOffers": 3
         },
         {
           "page": 8,
-          "htmlLength": 557149,
-          "cards": 6,
+          "htmlLength": 531923,
+          "cards": 3,
           "newOffers": 0
         }
       ],
-      "acceptedOffers": 221,
+      "acceptedOffers": 218,
       "stopReason": "Empty or repeated ATB page",
       "fullCatalog": false,
       "promoEconomy": {
@@ -136,7 +136,7 @@
           },
           {
             "category": "615",
-            "cards": 2,
+            "cards": 1,
             "newOffers": 0
           },
           {
@@ -156,7 +156,7 @@
           },
           {
             "category": "286",
-            "cards": 9,
+            "cards": 8,
             "newOffers": 0
           },
           {
@@ -316,7 +316,7 @@
           },
           {
             "category": "613",
-            "cards": 3,
+            "cards": 2,
             "newOffers": 0
           },
           {
