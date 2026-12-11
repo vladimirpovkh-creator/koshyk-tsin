@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-10T20:59:19.823852+00:00",
+  "checkedAt": "2026-12-11T22:05:29.388029+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1303,
+  "count": 1333,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,67 +10,75 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 200,
-      "productRowsRead": 3666,
-      "uniqueProducts": 3313,
-      "verifiedDiscounts": 1303,
-      "offersWithPack": 1303,
-      "offersWithNormalizedUnitPrice": 1303,
+      "requests": 201,
+      "productRowsRead": 3682,
+      "uniqueProducts": 3334,
+      "verifiedDiscounts": 1333,
+      "offersWithPack": 1333,
+      "offersWithNormalizedUnitPrice": 1333,
       "unitPriceBasisCounts": {
-        "кг": 741,
-        "л": 534,
+        "кг": 762,
+        "л": 543,
         "шт": 28
       },
       "ratioSamples": [
         [
           "100г",
-          573
+          572
         ],
         [
           "0,75л",
-          187
+          199
         ],
         [
           "0,5л",
-          159
+          156
         ],
         [
           "0,7л",
-          151
+          152
         ],
         [
           "300г",
-          126
+          124
         ],
         [
           "1л",
-          113
+          112
         ],
         [
           "500г",
-          89
+          87
         ],
         [
           "180г",
-          89
+          87
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1700,
+        "promo": 1742,
         "set": 80
       },
       "specialPriceStructureCounts": {
-        "list": 3420,
-        "nonempty-list": 246
+        "list": 3435,
+        "nonempty-list": 247
       },
-      "displayPriceDiffersFromRawCount": 404,
+      "displayPriceDiffersFromRawCount": 406,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 124,
+      "discountRowsWithDisplayPriceMismatch": 137,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 124
+        "10.0": 137
       },
       "potentialConditionsSamples": [
+        {
+          "name": "Цукерки Konti «Джек» з молоком і вершками",
+          "price": 299.0,
+          "displayPrice": 29.9,
+          "oldPrice": 369.0,
+          "displayOldPrice": 36.9,
+          "specialPriceKeys": []
+        },
         {
           "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
           "price": 839.0,
@@ -96,32 +104,24 @@
           "specialPriceKeys": []
         },
         {
+          "name": "Сир Garcia Baquero Reserva 45% з коров'ячого, козячого та овечого моло",
+          "price": 1449.0,
+          "displayPrice": 144.9,
+          "oldPrice": 1649.0,
+          "displayOldPrice": 164.9,
+          "specialPriceKeys": []
+        },
+        {
           "name": "Сир Auricchio «Рікота Салата» 56% з овечого молока",
           "price": 724.0,
           "displayPrice": 72.4,
           "oldPrice": 874.0,
           "displayOldPrice": 87.4,
           "specialPriceKeys": []
-        },
-        {
-          "name": "Цукерки Zhytomyr Lasoshchi «Пташине молоко»",
-          "price": 489.0,
-          "displayPrice": 48.9,
-          "oldPrice": 899.0,
-          "displayOldPrice": 89.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Крафтяр Сулугуні плетінка копчений",
-          "price": 399.0,
-          "displayPrice": 39.9,
-          "oldPrice": 769.0,
-          "displayOldPrice": 76.9,
-          "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 155,
-      "truncatedTerms": 10,
+      "paginatedTerms": 156,
+      "truncatedTerms": 11,
       "truncatedTermNames": [
         "вода",
         "йогурт",
@@ -132,16 +132,17 @@
         "сир",
         "сік",
         "цукерки",
-        "чай"
+        "чай",
+        "шоколад"
       ],
       "maxPagesPerTerm": 7,
       "rejectedSearchTerms": 0,
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1303,
-      "uniqueIds": 1303,
-      "comparableUnits": 1303,
+      "count": 1333,
+      "uniqueIds": 1333,
+      "comparableUnits": 1333,
       "errors": []
     }
   }
