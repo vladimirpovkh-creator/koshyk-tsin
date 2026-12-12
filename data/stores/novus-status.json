@@ -1,11 +1,11 @@
 {
   "store": "novus",
-  "checkedAt": "2026-11-11T18:07:59.966688+00:00",
+  "checkedAt": "2026-12-12T20:52:49.237814+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
-  "count": 3924,
-  "status": "partial_verified",
+  "count": 5398,
+  "status": "ok",
   "error": "",
-  "warning": "NOVUS promotion listing incomplete: three consecutive pages with only explicitly unavailable NOVUS offers",
+  "warning": "",
   "diagnostics": {
     "pagination": {
       "pagesChecked": [
@@ -99,8 +99,8 @@
         },
         {
           "page": 12,
-          "rows": 29,
-          "newOffers": 29,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -1051,80 +1051,427 @@
         },
         {
           "page": 131,
-          "rows": 27,
-          "newOffers": 27,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
-          "explicitlyUnavailable": 3,
+          "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
         {
           "page": 132,
-          "rows": 0,
-          "newOffers": 0,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
-          "explicitlyUnavailable": 30,
-          "allExplicitlyUnavailable": true
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
         },
         {
           "page": 133,
-          "rows": 0,
-          "newOffers": 0,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
-          "explicitlyUnavailable": 30,
-          "allExplicitlyUnavailable": true
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
         },
         {
           "page": 134,
-          "rows": 0,
-          "newOffers": 0,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
-          "explicitlyUnavailable": 30,
-          "allExplicitlyUnavailable": true
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 135,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 136,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 137,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 138,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 139,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 140,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 141,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 142,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 143,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 144,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 145,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 146,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 147,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 148,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 149,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 150,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 151,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 152,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 153,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 154,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 155,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 156,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 157,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 158,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 159,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 160,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 161,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 162,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 163,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 164,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 165,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 166,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 167,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 168,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 169,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 170,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 171,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 172,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 173,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 174,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 175,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 176,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 177,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 178,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 179,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
+        },
+        {
+          "page": 180,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
+          "explicitlyUnavailable": 0,
+          "allExplicitlyUnavailable": false
         }
       ],
-      "acceptedOffers": 3924,
-      "lastPageLimit": 172,
-      "stopReason": "three consecutive pages with only explicitly unavailable NOVUS offers",
-      "listingPagesComplete": false,
-      "consecutiveUnavailablePagesAtStop": 3,
+      "acceptedOffers": 5398,
+      "lastPageLimit": 180,
+      "stopReason": "last numbered page reached",
+      "listingPagesComplete": true,
+      "consecutiveUnavailablePagesAtStop": 0,
       "scope": "public promotions listing; not the retailer's whole inventory",
       "fullCatalog": false
     },
     "catalogQuality": {
       "source": "novus",
-      "count": 3924,
-      "uniqueIds": 3924,
-      "uniqueProductUrls": 3924,
-      "verifiedDiscounts": 3924,
+      "count": 5398,
+      "uniqueIds": 5398,
+      "uniqueProductUrls": 5398,
+      "verifiedDiscounts": 5398,
       "missingExpiry": 0,
       "extremeDiscountSamples": [
-        {
-          "id": "novus-9ad32dc11f6916041c",
-          "name": "Капці домашні чоловічі Greenwich р.41-45 в асортименті",
-          "discountPct": 93.31,
-          "price": 19.99,
-          "oldPrice": 299.0
-        },
-        {
-          "id": "novus-db853cf83c9f435099",
-          "name": "Парасолька Krago Мяу міні повний автомат світло-жовтий",
-          "discountPct": 98.75,
-          "price": 9.99,
-          "oldPrice": 799.0
-        },
         {
           "id": "novus-cc32f1db5e10958646",
           "name": "Резинка для занять спортом 360*78мм",
           "discountPct": 91.97,
           "price": 19.99,
           "oldPrice": 249.0
-        },
-        {
-          "id": "novus-e15f2b3f9ae10c6d42",
-          "name": "Набір міні-маркерів Koopman 75х34х14мм 4шт",
-          "discountPct": 96.68,
-          "price": 1.99,
-          "oldPrice": 59.99
         },
         {
           "id": "novus-fd3f70bc3b425e1d7e",
@@ -1134,13 +1481,6 @@
           "oldPrice": 39.99
         },
         {
-          "id": "novus-5c2f107ed2c729f680",
-          "name": "Книжка-розвивайка Твої улюблені герої з наліпками",
-          "discountPct": 98.46,
-          "price": 1.99,
-          "oldPrice": 129.0
-        },
-        {
           "id": "novus-66d74fa2678ad55e55",
           "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
           "discountPct": 91.61,
@@ -1148,20 +1488,41 @@
           "oldPrice": 119.0
         },
         {
-          "id": "novus-89a741c386ff29a592",
-          "name": "Іграшка-стрейч HTI Mr. Splat!",
-          "discountPct": 92.26,
+          "id": "novus-eb00929ef546828159",
+          "name": "Пістолет водяний Greenwich 44,5х25,5х22см",
+          "discountPct": 91.61,
           "price": 9.99,
-          "oldPrice": 129.0
+          "oldPrice": 119.0
+        },
+        {
+          "id": "novus-c810f33c3578b3a1c8",
+          "name": "Іграшка-антистрес Hy Toys Фрукти",
+          "discountPct": 94.57,
+          "price": 9.99,
+          "oldPrice": 184.0
+        },
+        {
+          "id": "novus-9f86f826082ff60e87",
+          "name": "Пістолет водяний Koopman 14см",
+          "discountPct": 90.01,
+          "price": 9.99,
+          "oldPrice": 99.99
+        },
+        {
+          "id": "novus-44be3913f92d9e04ce",
+          "name": "Трубка звукова Koopman з тваринами 4х4х43см",
+          "discountPct": 94.98,
+          "price": 9.99,
+          "oldPrice": 199.0
         }
       ],
       "dates": {
-        "2026-11-11": 3924
+        "2026-12-12": 5398
       },
       "errors": [],
       "errorCount": 0,
       "warnings": [
-        "8 sample(s) of discounts >=90%; review retailer prices"
+        "7 sample(s) of discounts >=90%; review retailer prices"
       ],
       "ok": true
     }

@@ -1,8 +1,8 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-11T22:05:18.767824+00:00",
+  "checkedAt": "2026-12-12T20:52:32.370751+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 217,
+  "count": 208,
   "status": "partial_verified",
   "error": "",
   "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -11,54 +11,48 @@
       "pagesChecked": [
         {
           "page": 1,
-          "htmlLength": 814432,
+          "htmlLength": 815141,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 2,
-          "htmlLength": 812781,
+          "htmlLength": 812524,
           "cards": 35,
           "newOffers": 35
         },
         {
           "page": 3,
-          "htmlLength": 814361,
+          "htmlLength": 814408,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 4,
-          "htmlLength": 812864,
+          "htmlLength": 814235,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 5,
-          "htmlLength": 813608,
+          "htmlLength": 811689,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 6,
-          "htmlLength": 809014,
-          "cards": 36,
-          "newOffers": 36
+          "htmlLength": 750961,
+          "cards": 29,
+          "newOffers": 29
         },
         {
           "page": 7,
-          "htmlLength": 524507,
-          "cards": 2,
-          "newOffers": 2
-        },
-        {
-          "page": 8,
-          "htmlLength": 524507,
-          "cards": 2,
+          "htmlLength": 750961,
+          "cards": 29,
           "newOffers": 0
         }
       ],
-      "acceptedOffers": 217,
+      "acceptedOffers": 208,
       "stopReason": "Empty or repeated ATB page",
       "fullCatalog": false,
       "promoEconomy": {
@@ -71,7 +65,7 @@
           },
           {
             "category": "356",
-            "cards": 5,
+            "cards": 4,
             "newOffers": 0
           },
           {
@@ -96,7 +90,7 @@
           },
           {
             "category": "623",
-            "cards": 6,
+            "cards": 5,
             "newOffers": 0
           },
           {
@@ -156,12 +150,7 @@
           },
           {
             "category": "286",
-            "cards": 8,
-            "newOffers": 0
-          },
-          {
-            "category": "316",
-            "cards": 1,
+            "cards": 7,
             "newOffers": 0
           },
           {
@@ -185,18 +174,13 @@
             "newOffers": 0
           },
           {
-            "category": "421",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
             "category": "607",
             "cards": 5,
             "newOffers": 0
           },
           {
             "category": "344",
-            "cards": 2,
+            "cards": 1,
             "newOffers": 0
           },
           {
@@ -226,7 +210,7 @@
           },
           {
             "category": "307",
-            "cards": 5,
+            "cards": 4,
             "newOffers": 0
           },
           {
@@ -236,7 +220,7 @@
           },
           {
             "category": "631",
-            "cards": 7,
+            "cards": 5,
             "newOffers": 0
           },
           {
@@ -306,7 +290,7 @@
           },
           {
             "category": "433",
-            "cards": 1,
+            "cards": 2,
             "newOffers": 0
           },
           {
@@ -363,9 +347,19 @@
             "category": "321",
             "cards": 2,
             "newOffers": 0
+          },
+          {
+            "category": "318",
+            "cards": 15,
+            "newOffers": 0
+          },
+          {
+            "category": "575",
+            "cards": 1,
+            "newOffers": 0
           }
         ],
-        "discoveredCategories": 64,
+        "discoveredCategories": 62,
         "addedOffers": 0,
         "stopReason": "category request cap reached",
         "available": true,
