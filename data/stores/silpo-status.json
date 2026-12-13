@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-12T20:52:21.671997+00:00",
+  "checkedAt": "2026-12-13T20:02:24.928098+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1297,
+  "count": 1309,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,20 +11,20 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 200,
-      "productRowsRead": 3642,
-      "uniqueProducts": 3299,
-      "verifiedDiscounts": 1297,
-      "offersWithPack": 1297,
-      "offersWithNormalizedUnitPrice": 1297,
+      "productRowsRead": 3640,
+      "uniqueProducts": 3297,
+      "verifiedDiscounts": 1309,
+      "offersWithPack": 1309,
+      "offersWithNormalizedUnitPrice": 1309,
       "unitPriceBasisCounts": {
-        "кг": 752,
-        "л": 517,
+        "кг": 756,
+        "л": 525,
         "шт": 28
       },
       "ratioSamples": [
         [
           "100г",
-          568
+          562
         ],
         [
           "0,75л",
@@ -32,43 +32,43 @@
         ],
         [
           "0,5л",
-          162
+          159
         ],
         [
           "0,7л",
-          152
+          153
         ],
         [
           "300г",
-          125
+          123
         ],
         [
           "1л",
-          111
+          112
+        ],
+        [
+          "500г",
+          90
         ],
         [
           "250г",
           90
-        ],
-        [
-          "500г",
-          89
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1701,
-        "set": 82
+        "promo": 1715,
+        "set": 84
       },
       "specialPriceStructureCounts": {
-        "list": 3393,
-        "nonempty-list": 249
+        "list": 3389,
+        "nonempty-list": 251
       },
-      "displayPriceDiffersFromRawCount": 407,
+      "displayPriceDiffersFromRawCount": 400,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 134,
+      "discountRowsWithDisplayPriceMismatch": 133,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 134
+        "10.0": 133
       },
       "potentialConditionsSamples": [
         {
@@ -112,11 +112,11 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Крафтяр Сулугуні плетінка копчений",
-          "price": 399.0,
-          "displayPrice": 39.9,
-          "oldPrice": 769.0,
-          "displayOldPrice": 76.9,
+          "name": "Цукерки Zhytomyr Lasoshchi «Пташине молоко»",
+          "price": 489.0,
+          "displayPrice": 48.9,
+          "oldPrice": 899.0,
+          "displayOldPrice": 89.9,
           "specialPriceKeys": []
         }
       ],
@@ -139,9 +139,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1297,
-      "uniqueIds": 1297,
-      "comparableUnits": 1297,
+      "count": 1309,
+      "uniqueIds": 1309,
+      "comparableUnits": 1309,
       "errors": []
     }
   }
