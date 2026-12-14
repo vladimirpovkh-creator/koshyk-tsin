@@ -1,18 +1,18 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-13T20:02:27.908730+00:00",
+  "checkedAt": "2026-12-14T22:53:17.982461+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
-  "count": 5367,
-  "status": "partial_verified",
+  "count": 5398,
+  "status": "ok",
   "error": "",
-  "warning": "NOVUS promotion listing incomplete: last numbered page reached",
+  "warning": "",
   "diagnostics": {
     "pagination": {
       "pagesChecked": [
         {
           "page": 1,
-          "rows": 28,
-          "newOffers": 28,
+          "rows": 29,
+          "newOffers": 29,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -1235,9 +1235,9 @@
         },
         {
           "page": 154,
-          "rows": 0,
-          "newOffers": 0,
-          "cardsWithPrice": 0,
+          "rows": 30,
+          "newOffers": 30,
+          "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
@@ -1450,20 +1450,20 @@
           "allExplicitlyUnavailable": false
         }
       ],
-      "acceptedOffers": 5367,
+      "acceptedOffers": 5398,
       "lastPageLimit": 180,
       "stopReason": "last numbered page reached",
-      "listingPagesComplete": false,
+      "listingPagesComplete": true,
       "consecutiveUnavailablePagesAtStop": 0,
       "scope": "public promotions listing; not the retailer's whole inventory",
       "fullCatalog": false
     },
     "catalogQuality": {
       "source": "novus",
-      "count": 5367,
-      "uniqueIds": 5367,
-      "uniqueProductUrls": 5367,
-      "verifiedDiscounts": 5367,
+      "count": 5398,
+      "uniqueIds": 5398,
+      "uniqueProductUrls": 5398,
+      "verifiedDiscounts": 5398,
       "missingExpiry": 0,
       "extremeDiscountSamples": [
         {
@@ -1472,6 +1472,13 @@
           "discountPct": 91.97,
           "price": 19.99,
           "oldPrice": 249.0
+        },
+        {
+          "id": "novus-66d74fa2678ad55e55",
+          "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
+          "discountPct": 91.61,
+          "price": 9.99,
+          "oldPrice": 119.0
         },
         {
           "id": "novus-fd3f70bc3b425e1d7e",
@@ -1488,27 +1495,6 @@
           "oldPrice": 184.0
         },
         {
-          "id": "novus-66d74fa2678ad55e55",
-          "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
-          "discountPct": 91.61,
-          "price": 9.99,
-          "oldPrice": 119.0
-        },
-        {
-          "id": "novus-eb00929ef546828159",
-          "name": "Пістолет водяний Greenwich 44,5х25,5х22см",
-          "discountPct": 91.61,
-          "price": 9.99,
-          "oldPrice": 119.0
-        },
-        {
-          "id": "novus-9f86f826082ff60e87",
-          "name": "Пістолет водяний Koopman 14см",
-          "discountPct": 90.01,
-          "price": 9.99,
-          "oldPrice": 99.99
-        },
-        {
           "id": "novus-44be3913f92d9e04ce",
           "name": "Трубка звукова Koopman з тваринами 4х4х43см",
           "discountPct": 94.98,
@@ -1517,12 +1503,12 @@
         }
       ],
       "dates": {
-        "2026-12-13": 5367
+        "2026-12-14": 5398
       },
       "errors": [],
       "errorCount": 0,
       "warnings": [
-        "7 sample(s) of discounts >=90%; review retailer prices"
+        "5 sample(s) of discounts >=90%; review retailer prices"
       ],
       "ok": true
     }
