@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-14T22:53:11.743422+00:00",
+  "checkedAt": "2026-12-16T01:20:11.075078+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1311,
+  "count": 1344,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,61 +11,61 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3662,
-      "uniqueProducts": 3314,
-      "verifiedDiscounts": 1311,
-      "offersWithPack": 1311,
-      "offersWithNormalizedUnitPrice": 1311,
+      "productRowsRead": 3692,
+      "uniqueProducts": 3354,
+      "verifiedDiscounts": 1344,
+      "offersWithPack": 1344,
+      "offersWithNormalizedUnitPrice": 1344,
       "unitPriceBasisCounts": {
-        "кг": 765,
-        "л": 518,
+        "кг": 768,
+        "л": 548,
         "шт": 28
       },
       "ratioSamples": [
         [
           "100г",
-          557
+          573
         ],
         [
           "0,75л",
-          182
+          214
         ],
         [
           "0,5л",
-          164
+          163
         ],
         [
           "0,7л",
-          152
+          154
         ],
         [
           "300г",
-          127
+          125
         ],
         [
           "1л",
-          110
+          113
         ],
         [
           "250г",
-          92
+          91
         ],
         [
           "500г",
-          89
+          90
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1746,
-        "set": 81
+        "promo": 1756,
+        "set": 85
       },
       "specialPriceStructureCounts": {
-        "list": 3415,
-        "nonempty-list": 247
+        "list": 3440,
+        "nonempty-list": 252
       },
-      "displayPriceDiffersFromRawCount": 391,
+      "displayPriceDiffersFromRawCount": 407,
       "discountRowsWithSpecialPrices": 0,
-      "rejectedSpecialPriceRows": 2,
+      "rejectedSpecialPriceRows": 0,
       "discountRowsWithDisplayPriceMismatch": 119,
       "discountRawToDisplayedPriceFactors": {
         "10.0": 119
@@ -121,8 +121,9 @@
         }
       ],
       "paginatedTerms": 156,
-      "truncatedTerms": 10,
+      "truncatedTerms": 11,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -139,9 +140,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1311,
-      "uniqueIds": 1311,
-      "comparableUnits": 1311,
+      "count": 1344,
+      "uniqueIds": 1344,
+      "comparableUnits": 1344,
       "errors": []
     }
   }

@@ -1,8 +1,8 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-14T22:53:17.982461+00:00",
+  "checkedAt": "2026-12-16T01:20:12.991886+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
-  "count": 5398,
+  "count": 5395,
   "status": "ok",
   "error": "",
   "warning": "",
@@ -11,8 +11,8 @@
       "pagesChecked": [
         {
           "page": 1,
-          "rows": 29,
-          "newOffers": 29,
+          "rows": 28,
+          "newOffers": 28,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -27,16 +27,16 @@
         },
         {
           "page": 3,
-          "rows": 30,
-          "newOffers": 30,
+          "rows": 29,
+          "newOffers": 29,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
         {
           "page": 4,
-          "rows": 30,
-          "newOffers": 30,
+          "rows": 29,
+          "newOffers": 29,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -1450,7 +1450,7 @@
           "allExplicitlyUnavailable": false
         }
       ],
-      "acceptedOffers": 5398,
+      "acceptedOffers": 5395,
       "lastPageLimit": 180,
       "stopReason": "last numbered page reached",
       "listingPagesComplete": true,
@@ -1460,10 +1460,10 @@
     },
     "catalogQuality": {
       "source": "novus",
-      "count": 5398,
-      "uniqueIds": 5398,
-      "uniqueProductUrls": 5398,
-      "verifiedDiscounts": 5398,
+      "count": 5395,
+      "uniqueIds": 5395,
+      "uniqueProductUrls": 5395,
+      "verifiedDiscounts": 5395,
       "missingExpiry": 0,
       "extremeDiscountSamples": [
         {
@@ -1474,18 +1474,18 @@
           "oldPrice": 249.0
         },
         {
-          "id": "novus-66d74fa2678ad55e55",
-          "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
-          "discountPct": 91.61,
-          "price": 9.99,
-          "oldPrice": 119.0
-        },
-        {
           "id": "novus-fd3f70bc3b425e1d7e",
           "name": "Фрізбі Greenwich 19см",
           "discountPct": 95.02,
           "price": 1.99,
           "oldPrice": 39.99
+        },
+        {
+          "id": "novus-66d74fa2678ad55e55",
+          "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
+          "discountPct": 91.61,
+          "price": 9.99,
+          "oldPrice": 119.0
         },
         {
           "id": "novus-c810f33c3578b3a1c8",
@@ -1503,7 +1503,7 @@
         }
       ],
       "dates": {
-        "2026-12-14": 5398
+        "2026-12-16": 5395
       },
       "errors": [],
       "errorCount": 0,
