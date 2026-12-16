@@ -1,8 +1,8 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-16T16:04:55.643522+00:00",
+  "checkedAt": "2026-12-16T23:27:44.423215+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
-  "count": 5395,
+  "count": 5400,
   "status": "ok",
   "error": "",
   "warning": "",
@@ -11,16 +11,16 @@
       "pagesChecked": [
         {
           "page": 1,
-          "rows": 28,
-          "newOffers": 28,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
         {
           "page": 2,
-          "rows": 28,
-          "newOffers": 28,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -35,8 +35,8 @@
         },
         {
           "page": 4,
-          "rows": 29,
-          "newOffers": 29,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -1450,7 +1450,7 @@
           "allExplicitlyUnavailable": false
         }
       ],
-      "acceptedOffers": 5395,
+      "acceptedOffers": 5400,
       "lastPageLimit": 180,
       "stopReason": "last numbered page reached",
       "listingPagesComplete": true,
@@ -1460,10 +1460,10 @@
     },
     "catalogQuality": {
       "source": "novus",
-      "count": 5395,
-      "uniqueIds": 5395,
-      "uniqueProductUrls": 5395,
-      "verifiedDiscounts": 5395,
+      "count": 5400,
+      "uniqueIds": 5400,
+      "uniqueProductUrls": 5400,
+      "verifiedDiscounts": 5400,
       "missingExpiry": 0,
       "extremeDiscountSamples": [
         {
@@ -1503,7 +1503,7 @@
         }
       ],
       "dates": {
-        "2026-12-16": 5395
+        "2026-12-16": 5400
       },
       "errors": [],
       "errorCount": 0,

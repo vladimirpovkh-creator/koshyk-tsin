@@ -1,8 +1,8 @@
 {
   "store": "metro",
-  "checkedAt": "2026-12-16T16:05:25.268464+00:00",
+  "checkedAt": "2026-12-16T23:27:48.215021+00:00",
   "source": "https://www.metro.ua/propositions",
-  "count": 1327,
+  "count": 1426,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -32,7 +32,7 @@
           "unvisitedPages": 37,
           "failedPages": 0,
           "failedPageSamples": [],
-          "verifiedOffers": 1327,
+          "verifiedOffers": 1426,
           "conflictingOfferIds": 0,
           "listingPagesComplete": false
         },
@@ -41,7 +41,7 @@
           "skipped": "shop.metro.ua returned verified promotions"
         }
       ],
-      "offersParsed": 1327,
+      "offersParsed": 1426,
       "conflictingPriceIds": 0,
       "fullCatalog": false,
       "scope": "Official Shop retail promotions only; bounded category coverage"

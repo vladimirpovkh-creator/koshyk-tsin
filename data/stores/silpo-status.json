@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-16T16:05:24.751811+00:00",
+  "checkedAt": "2026-12-16T23:27:46.634382+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1354,
+  "count": 1277,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,29 +10,29 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 202,
-      "productRowsRead": 3713,
-      "uniqueProducts": 3364,
-      "verifiedDiscounts": 1354,
-      "offersWithPack": 1354,
-      "offersWithNormalizedUnitPrice": 1354,
+      "requests": 201,
+      "productRowsRead": 3714,
+      "uniqueProducts": 3366,
+      "verifiedDiscounts": 1277,
+      "offersWithPack": 1277,
+      "offersWithNormalizedUnitPrice": 1277,
       "unitPriceBasisCounts": {
-        "кг": 773,
-        "л": 553,
-        "шт": 28
+        "кг": 728,
+        "л": 519,
+        "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          581
+          584
         ],
         [
           "0,75л",
-          214
+          213
         ],
         [
           "0,5л",
-          163
+          162
         ],
         [
           "0,7л",
@@ -40,15 +40,15 @@
         ],
         [
           "300г",
-          125
+          126
         ],
         [
           "1л",
-          113
+          114
         ],
         [
           "250г",
-          90
+          89
         ],
         [
           "500г",
@@ -56,37 +56,22 @@
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1773,
-        "set": 84
+        "promo": 1564,
+        "set": 82
       },
       "specialPriceStructureCounts": {
-        "list": 3459,
+        "list": 3460,
         "nonempty-list": 254
       },
-      "displayPriceDiffersFromRawCount": 415,
+      "displayPriceDiffersFromRawCount": 417,
       "discountRowsWithSpecialPrices": 0,
-      "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 121,
+      "rejectedSpecialPriceRows": 83,
+      "discountRowsWithDisplayPriceMismatch": 123,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 121
+        "10.0": 122,
+        "9.99": 1
       },
       "potentialConditionsSamples": [
-        {
-          "name": "Цукерки Konti «Джек» з молоком і вершками",
-          "price": 299.0,
-          "displayPrice": 29.9,
-          "oldPrice": 369.0,
-          "displayOldPrice": 36.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
-          "price": 839.0,
-          "displayPrice": 83.9,
-          "oldPrice": 1199.0,
-          "displayOldPrice": 119.9,
-          "specialPriceKeys": []
-        },
         {
           "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
           "price": 2099.0,
@@ -104,24 +89,40 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Цукерки Zhytomyr Lasoshchi «Пташине молоко»",
-          "price": 539.0,
-          "displayPrice": 53.9,
-          "oldPrice": 899.0,
-          "displayOldPrice": 89.9,
+          "name": "Сир Крафтяр Сулугуні плетінка копчений",
+          "price": 624.0,
+          "displayPrice": 62.4,
+          "oldPrice": 799.0,
+          "displayOldPrice": 79.9,
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Крафтяр Сулугуні плетінка копчений",
-          "price": 399.0,
-          "displayPrice": 39.9,
-          "oldPrice": 769.0,
-          "displayOldPrice": 76.9,
+          "name": "Сир Pastourelle «Камамбер» 50%",
+          "price": 674.0,
+          "displayPrice": 67.4,
+          "oldPrice": 849.0,
+          "displayOldPrice": 84.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Prego Чеддер Vikont 50% 7 місяців",
+          "price": 689.0,
+          "displayPrice": 68.9,
+          "oldPrice": 959.0,
+          "displayOldPrice": 95.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир «Премія»® «Радомер» 45%",
+          "price": 564.0,
+          "displayPrice": 56.4,
+          "oldPrice": 734.0,
+          "displayOldPrice": 73.4,
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 157,
-      "truncatedTerms": 11,
+      "paginatedTerms": 156,
+      "truncatedTerms": 12,
       "truncatedTermNames": [
         "вино",
         "вода",
@@ -133,16 +134,17 @@
         "сир",
         "сік",
         "цукерки",
-        "чай"
+        "чай",
+        "шоколад"
       ],
       "maxPagesPerTerm": 7,
       "rejectedSearchTerms": 0,
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1354,
-      "uniqueIds": 1354,
-      "comparableUnits": 1354,
+      "count": 1277,
+      "uniqueIds": 1277,
+      "comparableUnits": 1277,
       "errors": []
     }
   }
