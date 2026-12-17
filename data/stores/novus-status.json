@@ -1,6 +1,6 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-16T23:27:44.423215+00:00",
+  "checkedAt": "2026-12-17T11:45:38.573709+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
   "count": 5400,
   "status": "ok",
@@ -1503,7 +1503,7 @@
         }
       ],
       "dates": {
-        "2026-12-16": 5400
+        "2026-12-17": 5400
       },
       "errors": [],
       "errorCount": 0,
