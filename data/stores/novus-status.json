@@ -1,6 +1,6 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-17T21:18:42.636040+00:00",
+  "checkedAt": "2026-12-18T11:26:54.596455+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
   "count": 5397,
   "status": "ok",
@@ -11,16 +11,16 @@
       "pagesChecked": [
         {
           "page": 1,
-          "rows": 29,
-          "newOffers": 29,
+          "rows": 30,
+          "newOffers": 30,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
         {
           "page": 2,
-          "rows": 29,
-          "newOffers": 29,
+          "rows": 28,
+          "newOffers": 28,
           "cardsWithPrice": 30,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
@@ -1503,7 +1503,7 @@
         }
       ],
       "dates": {
-        "2026-12-17": 5397
+        "2026-12-18": 5397
       },
       "errors": [],
       "errorCount": 0,

@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-17T21:18:41.964448+00:00",
+  "checkedAt": "2026-12-18T11:27:04.279537+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 2154,
+  "count": 1793,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -13,16 +13,16 @@
         {
           "from": 1,
           "to": 30,
-          "cards": 897,
-          "newOffers": 897,
+          "cards": 894,
+          "newOffers": 894,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 31,
           "to": 60,
-          "cards": 898,
-          "newOffers": 647,
+          "cards": 896,
+          "newOffers": 631,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -30,15 +30,15 @@
           "from": 61,
           "to": 90,
           "cards": 897,
-          "newOffers": 251,
+          "newOffers": 268,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 91,
           "to": 120,
-          "cards": 359,
-          "newOffers": 359,
+          "cards": 379,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -49,17 +49,9 @@
           "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "cards": 0,
-          "newOffers": 0,
-          "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
         }
       ],
-      "acceptedOffers": 2154,
+      "acceptedOffers": 1793,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
@@ -67,11 +59,6 @@
         {
           "from": 121,
           "to": 150,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
           "error": "No verified product cards"
         }
       ],

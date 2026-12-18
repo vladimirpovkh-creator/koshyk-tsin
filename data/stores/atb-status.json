@@ -1,8 +1,8 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-17T21:18:41.339069+00:00",
+  "checkedAt": "2026-12-18T11:26:56.149775+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 492,
+  "count": 495,
   "status": "partial_verified",
   "error": "",
   "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -11,96 +11,96 @@
       "pagesChecked": [
         {
           "page": 1,
-          "htmlLength": 822065,
+          "htmlLength": 822757,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 2,
-          "htmlLength": 807409,
+          "htmlLength": 808815,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 3,
-          "htmlLength": 808085,
+          "htmlLength": 808814,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 4,
-          "htmlLength": 814536,
+          "htmlLength": 815399,
           "cards": 35,
           "newOffers": 35
         },
         {
           "page": 5,
-          "htmlLength": 810589,
+          "htmlLength": 811384,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 6,
-          "htmlLength": 806165,
+          "htmlLength": 807286,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 7,
-          "htmlLength": 810066,
+          "htmlLength": 809931,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 8,
-          "htmlLength": 811222,
+          "htmlLength": 812573,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 9,
-          "htmlLength": 812263,
+          "htmlLength": 812673,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 10,
-          "htmlLength": 817128,
+          "htmlLength": 817622,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 11,
-          "htmlLength": 816527,
+          "htmlLength": 816825,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 12,
-          "htmlLength": 810273,
+          "htmlLength": 811710,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 13,
-          "htmlLength": 807214,
+          "htmlLength": 808174,
           "cards": 36,
           "newOffers": 36
         },
         {
           "page": 14,
-          "htmlLength": 714814,
-          "cards": 25,
-          "newOffers": 25
+          "htmlLength": 740404,
+          "cards": 28,
+          "newOffers": 28
         },
         {
           "page": 15,
-          "htmlLength": 714814,
-          "cards": 25,
+          "htmlLength": 740404,
+          "cards": 28,
           "newOffers": 0
         }
       ],
-      "acceptedOffers": 492,
+      "acceptedOffers": 495,
       "stopReason": "Empty or repeated ATB page",
       "fullCatalog": false,
       "promoEconomy": {
@@ -313,7 +313,7 @@
           },
           {
             "category": "625",
-            "cards": 7,
+            "cards": 8,
             "newOffers": 0
           },
           {
@@ -383,7 +383,7 @@
           },
           {
             "category": "402",
-            "cards": 6,
+            "cards": 7,
             "newOffers": 0
           },
           {
