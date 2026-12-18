@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-18T11:27:16.461502+00:00",
+  "checkedAt": "2026-12-18T21:13:37.487906+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1415,
+  "count": 1423,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,40 +11,40 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 203,
-      "productRowsRead": 3712,
-      "uniqueProducts": 3354,
-      "verifiedDiscounts": 1415,
-      "offersWithPack": 1415,
-      "offersWithNormalizedUnitPrice": 1413,
+      "productRowsRead": 3713,
+      "uniqueProducts": 3358,
+      "verifiedDiscounts": 1423,
+      "offersWithPack": 1423,
+      "offersWithNormalizedUnitPrice": 1421,
       "unitPriceBasisCounts": {
         "кг": 836,
-        "л": 547,
+        "л": 555,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          586
+          584
         ],
         [
           "0,75л",
-          204
+          208
         ],
         [
           "0,5л",
-          158
+          159
         ],
         [
           "0,7л",
-          154
+          155
         ],
         [
           "300г",
-          128
+          125
         ],
         [
           "1л",
-          118
+          116
         ],
         [
           "500г",
@@ -56,19 +56,19 @@
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1762,
-        "set": 85
+        "promo": 1768,
+        "set": 88
       },
       "specialPriceStructureCounts": {
-        "list": 3562,
+        "list": 3563,
         "nonempty-list": 150
       },
       "displayPriceDiffersFromRawCount": 414,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 171,
+      "discountRowsWithDisplayPriceMismatch": 170,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 170,
+        "10.0": 169,
         "9.99": 1
       },
       "potentialConditionsSamples": [
@@ -140,9 +140,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1415,
-      "uniqueIds": 1415,
-      "comparableUnits": 1413,
+      "count": 1423,
+      "uniqueIds": 1423,
+      "comparableUnits": 1421,
       "errors": []
     }
   }
