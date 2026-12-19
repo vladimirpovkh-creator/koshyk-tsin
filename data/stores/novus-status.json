@@ -1,11 +1,11 @@
 {
   "store": "novus",
-  "checkedAt": "2026-12-19T15:56:47.995471+00:00",
+  "checkedAt": "2026-12-19T20:19:57.491909+00:00",
   "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
-  "count": 5397,
-  "status": "ok",
+  "count": 5367,
+  "status": "partial_verified",
   "error": "",
-  "warning": "",
+  "warning": "NOVUS promotion listing incomplete: last numbered page reached",
   "diagnostics": {
     "pagination": {
       "pagesChecked": [
@@ -883,9 +883,9 @@
         },
         {
           "page": 110,
-          "rows": 30,
-          "newOffers": 30,
-          "cardsWithPrice": 30,
+          "rows": 0,
+          "newOffers": 0,
+          "cardsWithPrice": 0,
           "explicitlyUnavailable": 0,
           "allExplicitlyUnavailable": false
         },
@@ -1450,20 +1450,20 @@
           "allExplicitlyUnavailable": false
         }
       ],
-      "acceptedOffers": 5397,
+      "acceptedOffers": 5367,
       "lastPageLimit": 180,
       "stopReason": "last numbered page reached",
-      "listingPagesComplete": true,
+      "listingPagesComplete": false,
       "consecutiveUnavailablePagesAtStop": 0,
       "scope": "public promotions listing; not the retailer's whole inventory",
       "fullCatalog": false
     },
     "catalogQuality": {
       "source": "novus",
-      "count": 5397,
-      "uniqueIds": 5397,
-      "uniqueProductUrls": 5397,
-      "verifiedDiscounts": 5397,
+      "count": 5367,
+      "uniqueIds": 5367,
+      "uniqueProductUrls": 5367,
+      "verifiedDiscounts": 5367,
       "missingExpiry": 0,
       "extremeDiscountSamples": [
         {
@@ -1503,7 +1503,7 @@
         }
       ],
       "dates": {
-        "2026-12-19": 5397
+        "2026-12-19": 5367
       },
       "errors": [],
       "errorCount": 0,

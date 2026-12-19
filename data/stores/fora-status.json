@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-19T15:57:07.270783+00:00",
+  "checkedAt": "2026-12-19T20:20:24.548081+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 2126,
+  "count": 1792,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -21,8 +21,8 @@
         {
           "from": 31,
           "to": 60,
-          "cards": 896,
-          "newOffers": 607,
+          "cards": 898,
+          "newOffers": 898,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -30,51 +30,24 @@
           "from": 61,
           "to": 90,
           "cards": 897,
-          "newOffers": 292,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 91,
           "to": 120,
-          "cards": 333,
-          "newOffers": 333,
+          "cards": 344,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
-        },
-        {
-          "from": 121,
-          "to": 150,
-          "cards": 0,
-          "newOffers": 0,
-          "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "cards": 0,
-          "newOffers": 0,
-          "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
         }
       ],
-      "acceptedOffers": 2126,
+      "acceptedOffers": 1792,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
-      "unresolvedWindows": [
-        {
-          "from": 121,
-          "to": 150,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "error": "No verified product cards"
-        }
-      ],
+      "unresolvedWindows": [],
       "listingPagesComplete": false,
       "scope": "bounded public offer listing; terminal windows may be unavailable",
       "fullCatalog": false
