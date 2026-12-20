@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-20T16:13:13.253335+00:00",
+  "checkedAt": "2026-12-20T20:36:40.045074+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1458,
+  "count": 1453,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,28 +11,28 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3703,
-      "uniqueProducts": 3355,
-      "verifiedDiscounts": 1458,
-      "offersWithPack": 1458,
-      "offersWithNormalizedUnitPrice": 1456,
+      "productRowsRead": 3697,
+      "uniqueProducts": 3350,
+      "verifiedDiscounts": 1453,
+      "offersWithPack": 1453,
+      "offersWithNormalizedUnitPrice": 1451,
       "unitPriceBasisCounts": {
-        "кг": 846,
+        "кг": 841,
         "л": 580,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          596
+          591
         ],
         [
           "0,75л",
-          218
+          219
         ],
         [
           "0,5л",
-          156
+          157
         ],
         [
           "0,7л",
@@ -44,7 +44,7 @@
         ],
         [
           "1л",
-          115
+          114
         ],
         [
           "500г",
@@ -52,18 +52,18 @@
         ],
         [
           "85г",
-          86
+          85
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1803,
+        "promo": 1804,
         "set": 87
       },
       "specialPriceStructureCounts": {
-        "list": 3557,
-        "nonempty-list": 146
+        "list": 3548,
+        "nonempty-list": 149
       },
-      "displayPriceDiffersFromRawCount": 427,
+      "displayPriceDiffersFromRawCount": 429,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
       "discountRowsWithDisplayPriceMismatch": 177,
@@ -141,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1458,
-      "uniqueIds": 1458,
-      "comparableUnits": 1456,
+      "count": 1453,
+      "uniqueIds": 1453,
+      "comparableUnits": 1451,
       "errors": []
     }
   }
