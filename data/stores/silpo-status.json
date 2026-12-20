@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-20T10:55:22.140012+00:00",
+  "checkedAt": "2026-12-20T16:13:13.253335+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1459,
+  "count": 1458,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,24 +11,24 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3708,
-      "uniqueProducts": 3361,
-      "verifiedDiscounts": 1459,
-      "offersWithPack": 1459,
-      "offersWithNormalizedUnitPrice": 1457,
+      "productRowsRead": 3703,
+      "uniqueProducts": 3355,
+      "verifiedDiscounts": 1458,
+      "offersWithPack": 1458,
+      "offersWithNormalizedUnitPrice": 1456,
       "unitPriceBasisCounts": {
-        "кг": 845,
-        "л": 582,
+        "кг": 846,
+        "л": 580,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          593
+          596
         ],
         [
           "0,75л",
-          217
+          218
         ],
         [
           "0,5л",
@@ -36,19 +36,19 @@
         ],
         [
           "0,7л",
-          153
+          152
         ],
         [
           "300г",
-          127
+          124
         ],
         [
           "1л",
-          116
+          115
         ],
         [
           "500г",
-          88
+          89
         ],
         [
           "85г",
@@ -56,19 +56,19 @@
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1802,
-        "set": 85
+        "promo": 1803,
+        "set": 87
       },
       "specialPriceStructureCounts": {
-        "list": 3562,
+        "list": 3557,
         "nonempty-list": 146
       },
-      "displayPriceDiffersFromRawCount": 424,
+      "displayPriceDiffersFromRawCount": 427,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 176,
+      "discountRowsWithDisplayPriceMismatch": 177,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 175,
+        "10.0": 176,
         "9.99": 1
       },
       "potentialConditionsSamples": [
@@ -141,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1459,
-      "uniqueIds": 1459,
-      "comparableUnits": 1457,
+      "count": 1458,
+      "uniqueIds": 1458,
+      "comparableUnits": 1456,
       "errors": []
     }
   }
