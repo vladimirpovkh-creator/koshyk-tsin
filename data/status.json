@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T13:24:47.092380+00:00",
-  "total": 10938,
+  "generatedAt": "2026-12-21T23:56:37.144684+00:00",
+  "total": 11822,
   "sources": {
     "metro": {
       "store": "metro",
-      "checkedAt": "2026-12-21T13:11:11.179122+00:00",
+      "checkedAt": "2026-12-21T23:40:46.433608+00:00",
       "source": "https://www.metro.ua/propositions",
-      "count": 1327,
+      "count": 1324,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -30,13 +30,19 @@
               "httpStatus": 200,
               "hasExpectedStore": true,
               "pagesVisited": 421,
-              "categoryPages": 395,
+              "categoryPages": 394,
               "listPages": 25,
               "discoveredPages": 457,
               "unvisitedPages": 37,
-              "failedPages": 0,
-              "failedPageSamples": [],
-              "verifiedOffers": 1327,
+              "failedPages": 1,
+              "failedPageSamples": [
+                {
+                  "url": "https://shop.metro.ua/shop/category/%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8/%D1%81%D0%BE%D1%83%D1%81%D0%B8-%D1%82%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D1%96%D1%97/%D0%BF%D1%80%D0%B8%D0%BF%D1%80%D0%B0%D0%B2%D0%B8-%D1%82%D0%B0-%D1%81%D0%BF%D0%B5%D1%86%D1%96%D1%97",
+                  "status": 200,
+                  "error": "store or public cards missing"
+                }
+              ],
+              "verifiedOffers": 1324,
               "conflictingOfferIds": 0,
               "listingPagesComplete": false
             },
@@ -45,7 +51,7 @@
               "skipped": "shop.metro.ua returned verified promotions"
             }
           ],
-          "offersParsed": 1327,
+          "offersParsed": 1324,
           "conflictingPriceIds": 0,
           "fullCatalog": false,
           "scope": "Official Shop retail promotions only; bounded category coverage"
@@ -54,1523 +60,26 @@
     },
     "novus": {
       "store": "novus",
-      "checkedAt": "2026-12-21T13:11:03.291280+00:00",
+      "checkedAt": "2026-12-21T23:39:03.676174+00:00",
       "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
       "count": 5399,
-      "status": "ok",
-      "error": "",
-      "warning": "",
+      "status": "cached_previous",
+      "error": "novus Zakaz first page had no verified offers",
+      "warning": "Last verified catalog retained; prices not freshly checked",
       "diagnostics": {
-        "pagination": {
-          "pagesChecked": [
-            {
-              "page": 1,
-              "rows": 29,
-              "newOffers": 29,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 2,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 3,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 4,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 5,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 6,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 7,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 8,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 9,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 10,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 11,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 12,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 13,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 14,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 15,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 16,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 17,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 18,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 19,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 20,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 21,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 22,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 23,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 24,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 25,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 26,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 27,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 28,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 29,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 30,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 31,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 32,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 33,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 34,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 35,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 36,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 37,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 38,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 39,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 40,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 41,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 42,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 43,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 44,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 45,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 46,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 47,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 48,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 49,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 50,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 51,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 52,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 53,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 54,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 55,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 56,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 57,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 58,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 59,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 60,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 61,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 62,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 63,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 64,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 65,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 66,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 67,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 68,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 69,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 70,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 71,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 72,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 73,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 74,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 75,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 76,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 77,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 78,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 79,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 80,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 81,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 82,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 83,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 84,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 85,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 86,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 87,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 88,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 89,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 90,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 91,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 92,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 93,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 94,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 95,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 96,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 97,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 98,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 99,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 100,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 101,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 102,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 103,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 104,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 105,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 106,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 107,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 108,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 109,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 110,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 111,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 112,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 113,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 114,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 115,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 116,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 117,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 118,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 119,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 120,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 121,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 122,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 123,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 124,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 125,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 126,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 127,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 128,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 129,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 130,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 131,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 132,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 133,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 134,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 135,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 136,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 137,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 138,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 139,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 140,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 141,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 142,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 143,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 144,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 145,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 146,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 147,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 148,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 149,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 150,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 151,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 152,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 153,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 154,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 155,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 156,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 157,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 158,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 159,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 160,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 161,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 162,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 163,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 164,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 165,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 166,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 167,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 168,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 169,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 170,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 171,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 172,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 173,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 174,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 175,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 176,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 177,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 178,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 179,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            },
-            {
-              "page": 180,
-              "rows": 30,
-              "newOffers": 30,
-              "cardsWithPrice": 30,
-              "explicitlyUnavailable": 0,
-              "allExplicitlyUnavailable": false
-            }
-          ],
-          "acceptedOffers": 5399,
-          "lastPageLimit": 180,
-          "stopReason": "last numbered page reached",
-          "listingPagesComplete": true,
-          "consecutiveUnavailablePagesAtStop": 0,
-          "scope": "public promotions listing; not the retailer's whole inventory",
-          "fullCatalog": false
-        },
-        "catalogQuality": {
-          "source": "novus",
-          "count": 5399,
-          "uniqueIds": 5399,
-          "uniqueProductUrls": 5399,
-          "verifiedDiscounts": 5399,
-          "missingExpiry": 0,
-          "extremeDiscountSamples": [
-            {
-              "id": "novus-cc32f1db5e10958646",
-              "name": "Резинка для занять спортом 360*78мм",
-              "discountPct": 91.97,
-              "price": 19.99,
-              "oldPrice": 249.0
-            },
-            {
-              "id": "novus-fd3f70bc3b425e1d7e",
-              "name": "Фрізбі Greenwich 19см",
-              "discountPct": 95.02,
-              "price": 1.99,
-              "oldPrice": 39.99
-            },
-            {
-              "id": "novus-66d74fa2678ad55e55",
-              "name": "Тарілки одноразові Ecocorn глибокі кукурудзяний полімер 500мл 6шт",
-              "discountPct": 91.61,
-              "price": 9.99,
-              "oldPrice": 119.0
-            },
-            {
-              "id": "novus-c810f33c3578b3a1c8",
-              "name": "Іграшка-антистрес Hy Toys Фрукти",
-              "discountPct": 94.57,
-              "price": 9.99,
-              "oldPrice": 184.0
-            },
-            {
-              "id": "novus-44be3913f92d9e04ce",
-              "name": "Трубка звукова Koopman з тваринами 4х4х43см",
-              "discountPct": 94.98,
-              "price": 9.99,
-              "oldPrice": 199.0
-            }
-          ],
-          "dates": {
-            "2026-12-21": 5399
-          },
-          "errors": [],
-          "errorCount": 0,
-          "warnings": [
-            "5 sample(s) of discounts >=90%; review retailer prices"
-          ],
-          "ok": true
-        }
-      }
+        "finalUrl": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
+        "title": "Трохи зачекайте…",
+        "bodyLength": 273,
+        "priceMentions": 0,
+        "productNodes": 0,
+        "sample": "novus.zakaz.ua\nТриває перевірка безпеки\n\nНа цьому вебсайті використовується сервіс безпеки для захисту від зловмисних ботів. Ця сторінка відображається, поки вебсайт перевіряє, що ви не бот.\n\nRay ID: a6dab9614d1d3c2f\nПродуктивність і безпека від Cloudflare\nКонфіденційність",
+        "pagination": {}
+      },
+      "lastCheckedAt": "2026-12-21T23:39:03.676174+00:00"
     },
     "novus_official": {
       "store": "novus_official",
-      "checkedAt": "2026-12-21T13:10:43.824263+00:00",
+      "checkedAt": "2026-12-21T23:38:44.091481+00:00",
       "source": "https://novus.ua/",
       "count": 70,
       "status": "partial_verified",
@@ -1580,9 +89,9 @@
     },
     "fora": {
       "store": "fora",
-      "checkedAt": "2026-12-21T13:11:04.023414+00:00",
+      "checkedAt": "2026-12-21T23:39:09.901162+00:00",
       "source": "https://fora.ua/all-offers",
-      "count": 2214,
+      "count": 3103,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -1593,15 +102,15 @@
             {
               "from": 1,
               "to": 30,
-              "cards": 894,
-              "newOffers": 894,
+              "cards": 899,
+              "newOffers": 899,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
             {
               "from": 31,
               "to": 60,
-              "cards": 898,
+              "cards": 896,
               "newOffers": 896,
               "recoveredBySmallerWindows": false,
               "error": ""
@@ -1610,15 +119,15 @@
               "from": 61,
               "to": 90,
               "cards": 896,
-              "newOffers": 2,
+              "newOffers": 896,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
             {
               "from": 91,
               "to": 120,
-              "cards": 422,
-              "newOffers": 422,
+              "cards": 412,
+              "newOffers": 412,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -1639,7 +148,7 @@
               "error": "No verified product cards"
             }
           ],
-          "acceptedOffers": 2214,
+          "acceptedOffers": 3103,
           "stopReason": "two consecutive empty or repeated page windows",
           "maxPageLimit": 300,
           "hasUnresolvedFailures": true,
@@ -1663,9 +172,9 @@
     },
     "silpo": {
       "store": "silpo",
-      "checkedAt": "2026-12-21T13:10:51.332534+00:00",
+      "checkedAt": "2026-12-21T23:38:45.040438+00:00",
       "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-      "count": 1457,
+      "count": 1465,
       "status": "partial_verified",
       "error": "",
       "warning": "Bounded search windows; full promotional catalog not established",
@@ -1673,25 +182,25 @@
         "catalogCoverage": {
           "termsChecked": 45,
           "termsWithResults": 45,
-          "requests": 202,
-          "productRowsRead": 3707,
-          "uniqueProducts": 3362,
-          "verifiedDiscounts": 1457,
-          "offersWithPack": 1457,
-          "offersWithNormalizedUnitPrice": 1455,
+          "requests": 203,
+          "productRowsRead": 3684,
+          "uniqueProducts": 3344,
+          "verifiedDiscounts": 1465,
+          "offersWithPack": 1465,
+          "offersWithNormalizedUnitPrice": 1463,
           "unitPriceBasisCounts": {
-            "кг": 843,
-            "л": 582,
-            "шт": 30
+            "кг": 846,
+            "л": 588,
+            "шт": 29
           },
           "ratioSamples": [
             [
               "100г",
-              580
+              578
             ],
             [
               "0,75л",
-              215
+              193
             ],
             [
               "0,5л",
@@ -1703,7 +212,7 @@
             ],
             [
               "300г",
-              123
+              122
             ],
             [
               "1л",
@@ -1711,7 +220,7 @@
             ],
             [
               "250г",
-              92
+              93
             ],
             [
               "500г",
@@ -1719,19 +228,19 @@
             ]
           ],
           "promotionTypeCounts": {
-            "promo": 1798,
-            "set": 83
+            "promo": 1779,
+            "set": 80
           },
           "specialPriceStructureCounts": {
-            "list": 3556,
-            "nonempty-list": 151
+            "list": 3534,
+            "nonempty-list": 150
           },
-          "displayPriceDiffersFromRawCount": 410,
+          "displayPriceDiffersFromRawCount": 408,
           "discountRowsWithSpecialPrices": 0,
           "rejectedSpecialPriceRows": 0,
-          "discountRowsWithDisplayPriceMismatch": 164,
+          "discountRowsWithDisplayPriceMismatch": 166,
           "discountRawToDisplayedPriceFactors": {
-            "10.0": 163,
+            "10.0": 165,
             "9.99": 1
           },
           "potentialConditionsSamples": [
@@ -1784,10 +293,9 @@
               "specialPriceKeys": []
             }
           ],
-          "paginatedTerms": 157,
-          "truncatedTerms": 11,
+          "paginatedTerms": 158,
+          "truncatedTerms": 10,
           "truncatedTermNames": [
-            "вино",
             "вода",
             "йогурт",
             "кава",
@@ -1804,18 +312,18 @@
           "coverage": "bounded search windows, NOT full catalog"
         },
         "catalogQuality": {
-          "count": 1457,
-          "uniqueIds": 1457,
-          "comparableUnits": 1455,
+          "count": 1465,
+          "uniqueIds": 1465,
+          "comparableUnits": 1463,
           "errors": []
         }
       }
     },
     "atb": {
       "store": "atb",
-      "checkedAt": "2026-12-21T13:10:52.632514+00:00",
+      "checkedAt": "2026-12-21T23:38:46.610269+00:00",
       "source": "https://www.atbmarket.com/catalog/economy",
-      "count": 471,
+      "count": 461,
       "status": "partial_verified",
       "error": "",
       "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -1824,96 +332,90 @@
           "pagesChecked": [
             {
               "page": 1,
-              "htmlLength": 822973,
+              "htmlLength": 823580,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 2,
-              "htmlLength": 810317,
+              "htmlLength": 810438,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 3,
-              "htmlLength": 809939,
+              "htmlLength": 809903,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 4,
-              "htmlLength": 814751,
+              "htmlLength": 815587,
               "cards": 35,
               "newOffers": 35
             },
             {
               "page": 5,
-              "htmlLength": 812260,
+              "htmlLength": 811094,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 6,
-              "htmlLength": 805654,
+              "htmlLength": 806926,
               "cards": 35,
               "newOffers": 35
             },
             {
               "page": 7,
-              "htmlLength": 812757,
+              "htmlLength": 812101,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 8,
-              "htmlLength": 813089,
+              "htmlLength": 815780,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 9,
-              "htmlLength": 811728,
+              "htmlLength": 810705,
               "cards": 35,
               "newOffers": 35
             },
             {
               "page": 10,
-              "htmlLength": 819023,
+              "htmlLength": 820702,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 11,
-              "htmlLength": 814284,
+              "htmlLength": 813637,
               "cards": 35,
               "newOffers": 35
             },
             {
               "page": 12,
-              "htmlLength": 811789,
+              "htmlLength": 810268,
               "cards": 36,
               "newOffers": 36
             },
             {
               "page": 13,
-              "htmlLength": 808072,
-              "cards": 36,
-              "newOffers": 36
+              "htmlLength": 782338,
+              "cards": 33,
+              "newOffers": 33
             },
             {
               "page": 14,
-              "htmlLength": 566795,
-              "cards": 7,
-              "newOffers": 7
-            },
-            {
-              "page": 15,
-              "htmlLength": 566795,
-              "cards": 7,
+              "htmlLength": 782338,
+              "cards": 33,
               "newOffers": 0
             }
           ],
-          "acceptedOffers": 471,
+          "acceptedOffers": 461,
           "stopReason": "Empty or repeated ATB page",
           "fullCatalog": false,
           "promoEconomy": {
@@ -1951,7 +453,7 @@
               },
               {
                 "category": "399",
-                "cards": 1,
+                "cards": 0,
                 "newOffers": 0
               },
               {
@@ -1981,7 +483,7 @@
               },
               {
                 "category": "335",
-                "cards": 4,
+                "cards": 5,
                 "newOffers": 0
               },
               {
@@ -1990,8 +492,8 @@
                 "newOffers": 0
               },
               {
-                "category": "460",
-                "cards": 1,
+                "category": "424",
+                "cards": 0,
                 "newOffers": 0
               },
               {
@@ -2035,11 +537,6 @@
                 "newOffers": 0
               },
               {
-                "category": "567",
-                "cards": 1,
-                "newOffers": 0
-              },
-              {
                 "category": "349",
                 "cards": 11,
                 "newOffers": 0
@@ -2051,7 +548,7 @@
               },
               {
                 "category": "627",
-                "cards": 14,
+                "cards": 13,
                 "newOffers": 0
               },
               {
@@ -2060,33 +557,18 @@
                 "newOffers": 0
               },
               {
-                "category": "337",
+                "category": "421",
                 "cards": 3,
                 "newOffers": 0
               },
               {
-                "category": "421",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
                 "category": "607",
-                "cards": 10,
-                "newOffers": 0
-              },
-              {
-                "category": "344",
-                "cards": 2,
+                "cards": 9,
                 "newOffers": 0
               },
               {
                 "category": "431",
-                "cards": 4,
-                "newOffers": 0
-              },
-              {
-                "category": "414",
-                "cards": 1,
+                "cards": 3,
                 "newOffers": 0
               },
               {
@@ -2121,22 +603,22 @@
               },
               {
                 "category": "307",
-                "cards": 18,
+                "cards": 19,
                 "newOffers": 0
               },
               {
                 "category": "625",
-                "cards": 8,
+                "cards": 6,
+                "newOffers": 0
+              },
+              {
+                "category": "451",
+                "cards": 0,
                 "newOffers": 0
               },
               {
                 "category": "631",
                 "cards": 11,
-                "newOffers": 0
-              },
-              {
-                "category": "452",
-                "cards": 1,
                 "newOffers": 0
               },
               {
@@ -2161,7 +643,7 @@
               },
               {
                 "category": "314",
-                "cards": 8,
+                "cards": 7,
                 "newOffers": 0
               },
               {
@@ -2211,16 +693,36 @@
               },
               {
                 "category": "329",
-                "cards": 1,
+                "cards": 0,
                 "newOffers": 0
               },
               {
                 "category": "573",
                 "cards": 6,
                 "newOffers": 0
+              },
+              {
+                "category": "324",
+                "cards": 16,
+                "newOffers": 0
+              },
+              {
+                "category": "377",
+                "cards": 3,
+                "newOffers": 0
+              },
+              {
+                "category": "365",
+                "cards": 21,
+                "newOffers": 0
+              },
+              {
+                "category": "430",
+                "cards": 3,
+                "newOffers": 0
               }
             ],
-            "discoveredCategories": 73,
+            "discoveredCategories": 69,
             "addedOffers": 0,
             "stopReason": "category request cap reached",
             "available": true,
