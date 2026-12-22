@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-22T12:49:01.455160+00:00",
+  "checkedAt": "2026-12-22T22:08:29.352886+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1477,
+  "count": 1479,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,32 +11,32 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3698,
-      "uniqueProducts": 3341,
-      "verifiedDiscounts": 1477,
-      "offersWithPack": 1477,
-      "offersWithNormalizedUnitPrice": 1475,
+      "productRowsRead": 3696,
+      "uniqueProducts": 3338,
+      "verifiedDiscounts": 1479,
+      "offersWithPack": 1479,
+      "offersWithNormalizedUnitPrice": 1477,
       "unitPriceBasisCounts": {
-        "кг": 853,
-        "л": 593,
-        "шт": 29
+        "кг": 833,
+        "л": 614,
+        "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          577
+          574
         ],
         [
           "0,75л",
-          206
+          208
         ],
         [
           "0,5л",
-          160
+          159
         ],
         [
           "0,7л",
-          151
+          150
         ],
         [
           "300г",
@@ -44,7 +44,7 @@
         ],
         [
           "1л",
-          110
+          111
         ],
         [
           "250г",
@@ -52,23 +52,23 @@
         ],
         [
           "500г",
-          88
+          89
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1825,
-        "set": 80
+        "promo": 1828,
+        "set": 81
       },
       "specialPriceStructureCounts": {
-        "list": 3548,
+        "list": 3546,
         "nonempty-list": 150
       },
-      "displayPriceDiffersFromRawCount": 410,
+      "displayPriceDiffersFromRawCount": 408,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 167,
+      "discountRowsWithDisplayPriceMismatch": 161,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 166,
+        "10.0": 160,
         "9.99": 1
       },
       "potentialConditionsSamples": [
@@ -97,6 +97,14 @@
           "specialPriceKeys": []
         },
         {
+          "name": "Сир Auricchio «Рікота Салата» 56% з овечого молока",
+          "price": 679.0,
+          "displayPrice": 67.9,
+          "oldPrice": 899.0,
+          "displayOldPrice": 89.9,
+          "specialPriceKeys": []
+        },
+        {
           "name": "Сир Auricchio «Проволоне Качоковалло» 46% з коров'ячого молока",
           "price": 1289.0,
           "displayPrice": 128.9,
@@ -105,25 +113,18 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир «Комо» «Голландія» 45% порційний",
-          "price": 449.0,
-          "displayPrice": 44.9,
-          "oldPrice": 729.0,
-          "displayOldPrice": 72.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир «Премія»® Маасдам 45%",
-          "price": 474.0,
-          "displayPrice": 47.4,
-          "oldPrice": 679.0,
-          "displayOldPrice": 67.9,
+          "name": "Сир Крафтяр Моцарела копчена міні",
+          "price": 429.0,
+          "displayPrice": 42.9,
+          "oldPrice": 799.0,
+          "displayOldPrice": 79.9,
           "specialPriceKeys": []
         }
       ],
       "paginatedTerms": 156,
-      "truncatedTerms": 10,
+      "truncatedTerms": 11,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -140,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1477,
-      "uniqueIds": 1477,
-      "comparableUnits": 1475,
+      "count": 1479,
+      "uniqueIds": 1479,
+      "comparableUnits": 1477,
       "errors": []
     }
   }
