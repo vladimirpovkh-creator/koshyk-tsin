@@ -1,55 +1,448 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-23T12:26:46.972402+00:00",
+  "checkedAt": "2026-12-23T21:59:17.002711+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 0,
-  "status": "error",
-  "error": "ATB Economy page yielded no verified current product cards",
-  "warning": "",
+  "count": 475,
+  "status": "partial_verified",
+  "error": "",
+  "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
   "diagnostics": {
-    "finalUrl": "https://www.atbmarket.com/catalog/economy",
-    "title": "Акція \"Економія\" в АТБкупити товари за найнижчими цінами ★ АТБ-маркет",
-    "bodyLength": 2664,
-    "priceMentions": 21,
-    "productNodes": 315,
-    "sample": "К основному содержимому\nПідтвердіть потрібний спосіб доставки\nКаталог товарів\nАкції\nГазета\nОбрати спосіб доставки\nМій кабінет\nГоловна\nЕкономія\nАкція \"Економія\" в АТБ\nПопулярні\n-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90\n-43%\nдо 05.01\nПиво 1,96 л Holsten Pilsener світлe ПЕТ\n64.50 грн/шт\n114.90\n-36%\nдо 29.",
-    "publicHtmlError": "The read operation timed out",
-    "publicHtmlStats": {},
-    "atbEconomyCardProbe": {
-      "productAnchors": 42,
-      "discountMentions": 21,
-      "sampleProducts": [
+    "publicHtmlStats": {
+      "pagesChecked": [
         {
-          "href": "/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46",
-          "name": "Купити Пивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 % у АТБ Market",
-          "context": "-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90"
+          "page": 1,
+          "htmlLength": 696791,
+          "cards": 21,
+          "newOffers": 21
         },
         {
-          "href": "/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46",
-          "name": "Пивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %",
-          "context": "-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90"
+          "page": 2,
+          "htmlLength": 705346,
+          "cards": 23,
+          "newOffers": 22
         },
         {
-          "href": "/product/pivo-196-l-holsten-pilsener-svitle-pet",
-          "name": "Купити Пиво 1,96 л Holsten Pilsener світлe ПЕТ у АТБ Market",
-          "context": "-43%\nдо 05.01\nПиво 1,96 л Holsten Pilsener світлe ПЕТ\n64.50 грн/шт\n114.90"
+          "page": 3,
+          "htmlLength": 683297,
+          "cards": 21,
+          "newOffers": 20
+        },
+        {
+          "page": 4,
+          "htmlLength": 687385,
+          "cards": 21,
+          "newOffers": 20
+        },
+        {
+          "page": 5,
+          "htmlLength": 694802,
+          "cards": 22,
+          "newOffers": 22
+        },
+        {
+          "page": 6,
+          "htmlLength": 704298,
+          "cards": 23,
+          "newOffers": 23
+        },
+        {
+          "page": 7,
+          "htmlLength": 706711,
+          "cards": 23,
+          "newOffers": 23
+        },
+        {
+          "page": 8,
+          "htmlLength": 679940,
+          "cards": 19,
+          "newOffers": 18
+        },
+        {
+          "page": 9,
+          "htmlLength": 703912,
+          "cards": 23,
+          "newOffers": 22
+        },
+        {
+          "page": 10,
+          "htmlLength": 704682,
+          "cards": 23,
+          "newOffers": 22
+        },
+        {
+          "page": 11,
+          "htmlLength": 691862,
+          "cards": 20,
+          "newOffers": 19
+        },
+        {
+          "page": 12,
+          "htmlLength": 669214,
+          "cards": 19,
+          "newOffers": 18
+        },
+        {
+          "page": 13,
+          "htmlLength": 662906,
+          "cards": 18,
+          "newOffers": 18
+        },
+        {
+          "page": 14,
+          "htmlLength": 679305,
+          "cards": 20,
+          "newOffers": 20
+        },
+        {
+          "page": 15,
+          "htmlLength": 682053,
+          "cards": 20,
+          "newOffers": 19
+        },
+        {
+          "page": 16,
+          "htmlLength": 670124,
+          "cards": 19,
+          "newOffers": 18
+        },
+        {
+          "page": 17,
+          "htmlLength": 695947,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 18,
+          "htmlLength": 676330,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 19,
+          "htmlLength": 682919,
+          "cards": 20,
+          "newOffers": 20
+        },
+        {
+          "page": 20,
+          "htmlLength": 695978,
+          "cards": 21,
+          "newOffers": 21
         }
-      ]
-    },
-    "publicCatalogProbe": {
-      "mode": "anonymous-bounded-check",
-      "results": [
-        {
-          "source": "https://www.atbmarket.com/catalog/economy",
-          "reachable": false,
-          "error": "Network timeout/unavailable"
-        },
-        {
-          "source": "https://www.atbmarket.com/promo/economy",
-          "reachable": false,
-          "error": "Network timeout/unavailable"
-        }
-      ]
+      ],
+      "acceptedOffers": 475,
+      "stopReason": "",
+      "fullCatalog": false,
+      "promoEconomy": {
+        "source": "https://www.atbmarket.com/promo/economy",
+        "categoriesChecked": [
+          {
+            "category": "327",
+            "cards": 11,
+            "newOffers": 0
+          },
+          {
+            "category": "601",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "350",
+            "cards": 7,
+            "newOffers": 3
+          },
+          {
+            "category": "356",
+            "cards": 4,
+            "newOffers": 1
+          },
+          {
+            "category": "338",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "611",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "399",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "320",
+            "cards": 15,
+            "newOffers": 2
+          },
+          {
+            "category": "621",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "311",
+            "cards": 7,
+            "newOffers": 0
+          },
+          {
+            "category": "296",
+            "cards": 8,
+            "newOffers": 1
+          },
+          {
+            "category": "446",
+            "cards": 6,
+            "newOffers": 1
+          },
+          {
+            "category": "335",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "508",
+            "cards": 9,
+            "newOffers": 4
+          },
+          {
+            "category": "460",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "387",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "364",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "302",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "313",
+            "cards": 2,
+            "newOffers": 2
+          },
+          {
+            "category": "615",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "571",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "617",
+            "cards": 13,
+            "newOffers": 0
+          },
+          {
+            "category": "589",
+            "cards": 3,
+            "newOffers": 1
+          },
+          {
+            "category": "336",
+            "cards": 8,
+            "newOffers": 0
+          },
+          {
+            "category": "567",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "349",
+            "cards": 11,
+            "newOffers": 3
+          },
+          {
+            "category": "286",
+            "cards": 18,
+            "newOffers": 3
+          },
+          {
+            "category": "627",
+            "cards": 18,
+            "newOffers": 1
+          },
+          {
+            "category": "437",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "406",
+            "cards": 4,
+            "newOffers": 1
+          },
+          {
+            "category": "337",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "421",
+            "cards": 6,
+            "newOffers": 0
+          },
+          {
+            "category": "607",
+            "cards": 10,
+            "newOffers": 4
+          },
+          {
+            "category": "344",
+            "cards": 2,
+            "newOffers": 0
+          },
+          {
+            "category": "431",
+            "cards": 6,
+            "newOffers": 3
+          },
+          {
+            "category": "414",
+            "cards": 1,
+            "newOffers": 1
+          },
+          {
+            "category": "619",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "579",
+            "cards": 12,
+            "newOffers": 0
+          },
+          {
+            "category": "398",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "595",
+            "cards": 6,
+            "newOffers": 2
+          },
+          {
+            "category": "334",
+            "cards": 10,
+            "newOffers": 1
+          },
+          {
+            "category": "457",
+            "cards": 2,
+            "newOffers": 1
+          },
+          {
+            "category": "307",
+            "cards": 19,
+            "newOffers": 13
+          },
+          {
+            "category": "625",
+            "cards": 6,
+            "newOffers": 0
+          },
+          {
+            "category": "631",
+            "cards": 14,
+            "newOffers": 1
+          },
+          {
+            "category": "452",
+            "cards": 1,
+            "newOffers": 1
+          },
+          {
+            "category": "559",
+            "cards": 9,
+            "newOffers": 0
+          },
+          {
+            "category": "310",
+            "cards": 21,
+            "newOffers": 0
+          },
+          {
+            "category": "476",
+            "cards": 2,
+            "newOffers": 1
+          },
+          {
+            "category": "314",
+            "cards": 4,
+            "newOffers": 1
+          },
+          {
+            "category": "305",
+            "cards": 9,
+            "newOffers": 2
+          },
+          {
+            "category": "593",
+            "cards": 3,
+            "newOffers": 2
+          },
+          {
+            "category": "441",
+            "cards": 2,
+            "newOffers": 2
+          },
+          {
+            "category": "450",
+            "cards": 1,
+            "newOffers": 0
+          },
+          {
+            "category": "423",
+            "cards": 3,
+            "newOffers": 0
+          },
+          {
+            "category": "379",
+            "cards": 6,
+            "newOffers": 0
+          },
+          {
+            "category": "402",
+            "cards": 6,
+            "newOffers": 3
+          },
+          {
+            "category": "439",
+            "cards": 15,
+            "newOffers": 6
+          },
+          {
+            "category": "433",
+            "cards": 7,
+            "newOffers": 2
+          },
+          {
+            "category": "613",
+            "cards": 1,
+            "newOffers": 0
+          }
+        ],
+        "discoveredCategories": 75,
+        "addedOffers": 69,
+        "stopReason": "category request cap reached",
+        "available": true,
+        "landingOffers": 21
+      }
     }
   }
 }
