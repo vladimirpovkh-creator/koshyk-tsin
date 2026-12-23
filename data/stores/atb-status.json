@@ -1,448 +1,55 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-22T22:08:07.584323+00:00",
+  "checkedAt": "2026-12-23T12:26:46.972402+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 377,
-  "status": "partial_verified",
-  "error": "",
-  "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
+  "count": 0,
+  "status": "error",
+  "error": "ATB Economy page yielded no verified current product cards",
+  "warning": "",
   "diagnostics": {
-    "publicHtmlStats": {
-      "pagesChecked": [
+    "finalUrl": "https://www.atbmarket.com/catalog/economy",
+    "title": "Акція \"Економія\" в АТБкупити товари за найнижчими цінами ★ АТБ-маркет",
+    "bodyLength": 2664,
+    "priceMentions": 21,
+    "productNodes": 315,
+    "sample": "К основному содержимому\nПідтвердіть потрібний спосіб доставки\nКаталог товарів\nАкції\nГазета\nОбрати спосіб доставки\nМій кабінет\nГоловна\nЕкономія\nАкція \"Економія\" в АТБ\nПопулярні\n-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90\n-43%\nдо 05.01\nПиво 1,96 л Holsten Pilsener світлe ПЕТ\n64.50 грн/шт\n114.90\n-36%\nдо 29.",
+    "publicHtmlError": "The read operation timed out",
+    "publicHtmlStats": {},
+    "atbEconomyCardProbe": {
+      "productAnchors": 42,
+      "discountMentions": 21,
+      "sampleProducts": [
         {
-          "page": 1,
-          "htmlLength": 694517,
-          "cards": 16,
-          "newOffers": 16
+          "href": "/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46",
+          "name": "Купити Пивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 % у АТБ Market",
+          "context": "-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90"
         },
         {
-          "page": 2,
-          "htmlLength": 711331,
-          "cards": 15,
-          "newOffers": 14
+          "href": "/product/pivo-09-l-seth-rileys-garage-zi-smakom-limona-46",
+          "name": "Пивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %",
+          "context": "-40%\nдо 05.01\nПивo 0,9 л Seth & Riley's GARAGE зі смaкoм лимoнa 4,6 %\n50.50 грн/шт\n84.90"
         },
         {
-          "page": 3,
-          "htmlLength": 683955,
-          "cards": 16,
-          "newOffers": 15
-        },
-        {
-          "page": 4,
-          "htmlLength": 677584,
-          "cards": 16,
-          "newOffers": 16
-        },
-        {
-          "page": 5,
-          "htmlLength": 706778,
-          "cards": 14,
-          "newOffers": 14
-        },
-        {
-          "page": 6,
-          "htmlLength": 712283,
-          "cards": 14,
-          "newOffers": 13
-        },
-        {
-          "page": 7,
-          "htmlLength": 706201,
-          "cards": 14,
-          "newOffers": 13
-        },
-        {
-          "page": 8,
-          "htmlLength": 660041,
-          "cards": 18,
-          "newOffers": 18
-        },
-        {
-          "page": 9,
-          "htmlLength": 688562,
-          "cards": 15,
-          "newOffers": 15
-        },
-        {
-          "page": 10,
-          "htmlLength": 710126,
-          "cards": 14,
-          "newOffers": 14
-        },
-        {
-          "page": 11,
-          "htmlLength": 681311,
-          "cards": 15,
-          "newOffers": 14
-        },
-        {
-          "page": 12,
-          "htmlLength": 658460,
-          "cards": 18,
-          "newOffers": 18
-        },
-        {
-          "page": 13,
-          "htmlLength": 670574,
-          "cards": 18,
-          "newOffers": 18
-        },
-        {
-          "page": 14,
-          "htmlLength": 677520,
-          "cards": 17,
-          "newOffers": 16
-        },
-        {
-          "page": 15,
-          "htmlLength": 670033,
-          "cards": 16,
-          "newOffers": 16
-        },
-        {
-          "page": 16,
-          "htmlLength": 671284,
-          "cards": 18,
-          "newOffers": 18
-        },
-        {
-          "page": 17,
-          "htmlLength": 695182,
-          "cards": 14,
-          "newOffers": 13
-        },
-        {
-          "page": 18,
-          "htmlLength": 671669,
-          "cards": 17,
-          "newOffers": 17
-        },
-        {
-          "page": 19,
-          "htmlLength": 685911,
-          "cards": 16,
-          "newOffers": 16
-        },
-        {
-          "page": 20,
-          "htmlLength": 681365,
-          "cards": 17,
-          "newOffers": 17
+          "href": "/product/pivo-196-l-holsten-pilsener-svitle-pet",
+          "name": "Купити Пиво 1,96 л Holsten Pilsener світлe ПЕТ у АТБ Market",
+          "context": "-43%\nдо 05.01\nПиво 1,96 л Holsten Pilsener світлe ПЕТ\n64.50 грн/шт\n114.90"
         }
-      ],
-      "acceptedOffers": 377,
-      "stopReason": "",
-      "fullCatalog": false,
-      "promoEconomy": {
-        "source": "https://www.atbmarket.com/promo/economy",
-        "categoriesChecked": [
-          {
-            "category": "327",
-            "cards": 10,
-            "newOffers": 0
-          },
-          {
-            "category": "601",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "350",
-            "cards": 7,
-            "newOffers": 3
-          },
-          {
-            "category": "356",
-            "cards": 4,
-            "newOffers": 1
-          },
-          {
-            "category": "338",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "611",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
-            "category": "399",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "320",
-            "cards": 13,
-            "newOffers": 2
-          },
-          {
-            "category": "621",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "623",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "296",
-            "cards": 5,
-            "newOffers": 0
-          },
-          {
-            "category": "446",
-            "cards": 6,
-            "newOffers": 1
-          },
-          {
-            "category": "335",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "508",
-            "cards": 9,
-            "newOffers": 4
-          },
-          {
-            "category": "460",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "629",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "364",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
-            "category": "302",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "313",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "615",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "617",
-            "cards": 12,
-            "newOffers": 0
-          },
-          {
-            "category": "589",
-            "cards": 2,
-            "newOffers": 1
-          },
-          {
-            "category": "336",
-            "cards": 7,
-            "newOffers": 0
-          },
-          {
-            "category": "567",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "349",
-            "cards": 11,
-            "newOffers": 6
-          },
-          {
-            "category": "286",
-            "cards": 18,
-            "newOffers": 4
-          },
-          {
-            "category": "627",
-            "cards": 12,
-            "newOffers": 1
-          },
-          {
-            "category": "406",
-            "cards": 3,
-            "newOffers": 2
-          },
-          {
-            "category": "337",
-            "cards": 3,
-            "newOffers": 0
-          },
-          {
-            "category": "421",
-            "cards": 4,
-            "newOffers": 0
-          },
-          {
-            "category": "607",
-            "cards": 9,
-            "newOffers": 5
-          },
-          {
-            "category": "344",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
-            "category": "431",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
-            "category": "414",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "619",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "579",
-            "cards": 12,
-            "newOffers": 0
-          },
-          {
-            "category": "398",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "595",
-            "cards": 4,
-            "newOffers": 1
-          },
-          {
-            "category": "334",
-            "cards": 10,
-            "newOffers": 1
-          },
-          {
-            "category": "457",
-            "cards": 2,
-            "newOffers": 1
-          },
-          {
-            "category": "307",
-            "cards": 18,
-            "newOffers": 13
-          },
-          {
-            "category": "625",
-            "cards": 6,
-            "newOffers": 0
-          },
-          {
-            "category": "631",
-            "cards": 11,
-            "newOffers": 1
-          },
-          {
-            "category": "452",
-            "cards": 1,
-            "newOffers": 1
-          },
-          {
-            "category": "559",
-            "cards": 9,
-            "newOffers": 0
-          },
-          {
-            "category": "310",
-            "cards": 13,
-            "newOffers": 0
-          },
-          {
-            "category": "374",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "476",
-            "cards": 2,
-            "newOffers": 1
-          },
-          {
-            "category": "314",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "305",
-            "cards": 5,
-            "newOffers": 2
-          },
-          {
-            "category": "593",
-            "cards": 0,
-            "newOffers": 0
-          },
-          {
-            "category": "441",
-            "cards": 2,
-            "newOffers": 2
-          },
-          {
-            "category": "423",
-            "cards": 2,
-            "newOffers": 0
-          },
-          {
-            "category": "379",
-            "cards": 6,
-            "newOffers": 0
-          },
-          {
-            "category": "402",
-            "cards": 6,
-            "newOffers": 3
-          },
-          {
-            "category": "439",
-            "cards": 12,
-            "newOffers": 6
-          },
-          {
-            "category": "433",
-            "cards": 3,
-            "newOffers": 3
-          },
-          {
-            "category": "613",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "329",
-            "cards": 1,
-            "newOffers": 0
-          },
-          {
-            "category": "573",
-            "cards": 2,
-            "newOffers": 1
-          }
-        ],
-        "discoveredCategories": 73,
-        "addedOffers": 66,
-        "stopReason": "category request cap reached",
-        "available": true,
-        "landingOffers": 16
-      }
+      ]
+    },
+    "publicCatalogProbe": {
+      "mode": "anonymous-bounded-check",
+      "results": [
+        {
+          "source": "https://www.atbmarket.com/catalog/economy",
+          "reachable": false,
+          "error": "Network timeout/unavailable"
+        },
+        {
+          "source": "https://www.atbmarket.com/promo/economy",
+          "reachable": false,
+          "error": "Network timeout/unavailable"
+        }
+      ]
     }
   }
 }

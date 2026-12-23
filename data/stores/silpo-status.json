@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-22T22:08:29.352886+00:00",
+  "checkedAt": "2026-12-23T12:26:47.273396+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1479,
+  "count": 1484,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,32 +11,32 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3696,
-      "uniqueProducts": 3338,
-      "verifiedDiscounts": 1479,
-      "offersWithPack": 1479,
-      "offersWithNormalizedUnitPrice": 1477,
+      "productRowsRead": 3706,
+      "uniqueProducts": 3346,
+      "verifiedDiscounts": 1484,
+      "offersWithPack": 1484,
+      "offersWithNormalizedUnitPrice": 1482,
       "unitPriceBasisCounts": {
-        "кг": 833,
+        "кг": 838,
         "л": 614,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          574
+          594
         ],
         [
           "0,75л",
-          208
+          206
         ],
         [
           "0,5л",
-          159
+          158
         ],
         [
           "0,7л",
-          150
+          152
         ],
         [
           "300г",
@@ -44,31 +44,31 @@
         ],
         [
           "1л",
-          111
-        ],
-        [
-          "250г",
-          93
+          109
         ],
         [
           "500г",
           89
+        ],
+        [
+          "85г",
+          87
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1828,
-        "set": 81
+        "promo": 1839,
+        "set": 83
       },
       "specialPriceStructureCounts": {
-        "list": 3546,
-        "nonempty-list": 150
+        "list": 3559,
+        "nonempty-list": 147
       },
-      "displayPriceDiffersFromRawCount": 408,
+      "displayPriceDiffersFromRawCount": 422,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 161,
+      "discountRowsWithDisplayPriceMismatch": 172,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 160,
+        "10.0": 171,
         "9.99": 1
       },
       "potentialConditionsSamples": [
@@ -78,6 +78,14 @@
           "displayPrice": 74.9,
           "oldPrice": 999.0,
           "displayOldPrice": 99.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Les Chateaux de France «Брі» 60% з коров'ячого молока",
+          "price": 844.0,
+          "displayPrice": 84.4,
+          "oldPrice": 1044.0,
+          "displayOldPrice": 104.4,
           "specialPriceKeys": []
         },
         {
@@ -97,34 +105,25 @@
           "specialPriceKeys": []
         },
         {
+          "name": "Сир Garcia Baquero Іберіко 45% з коров'ячого, козячого та овечого моло",
+          "price": 1149.0,
+          "displayPrice": 114.9,
+          "oldPrice": 1499.0,
+          "displayOldPrice": 149.9,
+          "specialPriceKeys": []
+        },
+        {
           "name": "Сир Auricchio «Рікота Салата» 56% з овечого молока",
           "price": 679.0,
           "displayPrice": 67.9,
           "oldPrice": 899.0,
           "displayOldPrice": 89.9,
           "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Auricchio «Проволоне Качоковалло» 46% з коров'ячого молока",
-          "price": 1289.0,
-          "displayPrice": 128.9,
-          "oldPrice": 1599.0,
-          "displayOldPrice": 159.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Крафтяр Моцарела копчена міні",
-          "price": 429.0,
-          "displayPrice": 42.9,
-          "oldPrice": 799.0,
-          "displayOldPrice": 79.9,
-          "specialPriceKeys": []
         }
       ],
       "paginatedTerms": 156,
-      "truncatedTerms": 11,
+      "truncatedTerms": 10,
       "truncatedTermNames": [
-        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -141,9 +140,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1479,
-      "uniqueIds": 1479,
-      "comparableUnits": 1477,
+      "count": 1484,
+      "uniqueIds": 1484,
+      "comparableUnits": 1482,
       "errors": []
     }
   }
