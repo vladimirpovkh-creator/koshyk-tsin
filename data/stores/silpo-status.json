@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-24T12:35:35.139636+00:00",
+  "checkedAt": "2026-12-24T22:01:49.501917+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1531,
+  "count": 1524,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -11,13 +11,13 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 202,
-      "productRowsRead": 3710,
-      "uniqueProducts": 3353,
-      "verifiedDiscounts": 1531,
-      "offersWithPack": 1531,
-      "offersWithNormalizedUnitPrice": 1530,
+      "productRowsRead": 3705,
+      "uniqueProducts": 3348,
+      "verifiedDiscounts": 1524,
+      "offersWithPack": 1524,
+      "offersWithNormalizedUnitPrice": 1523,
       "unitPriceBasisCounts": {
-        "кг": 870,
+        "кг": 863,
         "л": 630,
         "шт": 30
       },
@@ -28,11 +28,11 @@
         ],
         [
           "0,75л",
-          210
+          213
         ],
         [
           "0,5л",
-          159
+          161
         ],
         [
           "0,7л",
@@ -44,11 +44,11 @@
         ],
         [
           "1л",
-          111
+          107
         ],
         [
           "500г",
-          91
+          92
         ],
         [
           "85г",
@@ -56,14 +56,14 @@
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1848,
-        "set": 80
+        "promo": 1843,
+        "set": 78
       },
       "specialPriceStructureCounts": {
-        "list": 3599,
+        "list": 3594,
         "nonempty-list": 111
       },
-      "displayPriceDiffersFromRawCount": 435,
+      "displayPriceDiffersFromRawCount": 434,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
       "discountRowsWithDisplayPriceMismatch": 168,
@@ -141,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1531,
-      "uniqueIds": 1531,
-      "comparableUnits": 1530,
+      "count": 1524,
+      "uniqueIds": 1524,
+      "comparableUnits": 1523,
       "errors": []
     }
   }

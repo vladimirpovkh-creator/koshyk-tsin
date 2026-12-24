@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-24T12:35:39.268062+00:00",
+  "checkedAt": "2026-12-24T22:01:45.878124+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 3231,
+  "count": 1796,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -13,16 +13,16 @@
         {
           "from": 1,
           "to": 30,
-          "cards": 895,
-          "newOffers": 895,
+          "cards": 900,
+          "newOffers": 900,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 31,
           "to": 60,
-          "cards": 897,
-          "newOffers": 897,
+          "cards": 896,
+          "newOffers": 896,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -30,49 +30,28 @@
           "from": 61,
           "to": 90,
           "cards": 899,
-          "newOffers": 899,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 91,
           "to": 120,
-          "cards": 540,
-          "newOffers": 540,
-          "recoveredBySmallerWindows": false,
-          "error": ""
-        },
-        {
-          "from": 121,
-          "to": 150,
           "cards": 0,
           "newOffers": 0,
           "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "cards": 0,
-          "newOffers": 0,
-          "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
+          "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n    - waiting for\" https://fora.ua/all-offers?from"
         }
       ],
-      "acceptedOffers": 3231,
+      "acceptedOffers": 1796,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
       "unresolvedWindows": [
         {
-          "from": 121,
-          "to": 150,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "error": "No verified product cards"
+          "from": 91,
+          "to": 120,
+          "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n    - waiting for\" https://fora.ua/all-offers?from"
         }
       ],
       "listingPagesComplete": false,
