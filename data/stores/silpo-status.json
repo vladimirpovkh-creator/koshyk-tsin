@@ -1,44 +1,38 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-23T21:59:32.863898+00:00",
+  "checkedAt": "2026-12-24T12:35:35.139636+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 0,
-  "status": "error",
-  "error": "Silpo QA failed: row 0: stale, unverified or wrong store; row 1: stale, unverified or wrong store; row 2: stale, unverified or wrong store",
-  "warning": "",
+  "count": 1531,
+  "status": "partial_verified",
+  "error": "",
+  "warning": "Bounded search windows; full promotional catalog not established",
   "diagnostics": {
-    "finalUrl": "about:blank",
-    "title": "",
-    "bodyLength": 0,
-    "priceMentions": 0,
-    "productNodes": 0,
-    "sample": "",
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 203,
-      "productRowsRead": 3709,
-      "uniqueProducts": 3354,
-      "verifiedDiscounts": 1458,
-      "offersWithPack": 1458,
-      "offersWithNormalizedUnitPrice": 1456,
+      "requests": 202,
+      "productRowsRead": 3710,
+      "uniqueProducts": 3353,
+      "verifiedDiscounts": 1531,
+      "offersWithPack": 1531,
+      "offersWithNormalizedUnitPrice": 1530,
       "unitPriceBasisCounts": {
-        "кг": 852,
-        "л": 574,
+        "кг": 870,
+        "л": 630,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          599
+          601
         ],
         [
           "0,75л",
-          203
+          210
         ],
         [
           "0,5л",
-          158
+          159
         ],
         [
           "0,7л",
@@ -46,44 +40,51 @@
         ],
         [
           "300г",
-          122
+          121
         ],
         [
           "1л",
-          109
+          111
         ],
         [
           "500г",
-          89
+          91
         ],
         [
           "85г",
-          87
+          85
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1822,
-        "set": 83
+        "promo": 1848,
+        "set": 80
       },
       "specialPriceStructureCounts": {
-        "list": 3560,
-        "nonempty-list": 149
+        "list": 3599,
+        "nonempty-list": 111
       },
-      "displayPriceDiffersFromRawCount": 427,
+      "displayPriceDiffersFromRawCount": 435,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 176,
+      "discountRowsWithDisplayPriceMismatch": 168,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 175,
-        "9.99": 1
+        "10.0": 168
       },
       "potentialConditionsSamples": [
         {
+          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
+          "price": 699.0,
+          "displayPrice": 69.9,
+          "oldPrice": 1199.0,
+          "displayOldPrice": 119.9,
+          "specialPriceKeys": []
+        },
+        {
           "name": "Сир «Брі Діжон» 60% з коров'ячого молока",
-          "price": 749.0,
-          "displayPrice": 74.9,
-          "oldPrice": 999.0,
-          "displayOldPrice": 99.9,
+          "price": 719.0,
+          "displayPrice": 71.9,
+          "oldPrice": 899.0,
+          "displayOldPrice": 89.9,
           "specialPriceKeys": []
         },
         {
@@ -95,27 +96,11 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
-          "price": 899.0,
-          "displayPrice": 89.9,
-          "oldPrice": 1199.0,
-          "displayOldPrice": 119.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Garcia Baquero Reserva 45% з коров'ячого, козячого та овечого моло",
-          "price": 1199.0,
-          "displayPrice": 119.9,
-          "oldPrice": 1599.0,
-          "displayOldPrice": 159.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Garcia Baquero Іберіко 45% з коров'ячого, козячого та овечого моло",
-          "price": 1149.0,
-          "displayPrice": 114.9,
-          "oldPrice": 1499.0,
-          "displayOldPrice": 149.9,
+          "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
+          "price": 1949.0,
+          "displayPrice": 194.9,
+          "oldPrice": 2599.0,
+          "displayOldPrice": 259.9,
           "specialPriceKeys": []
         },
         {
@@ -125,11 +110,20 @@
           "oldPrice": 1389.0,
           "displayOldPrice": 138.9,
           "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Arrigoni Battista «Горгонзола Піканте» 51,8% DOP",
+          "price": 999.0,
+          "displayPrice": 99.9,
+          "oldPrice": 1599.0,
+          "displayOldPrice": 159.9,
+          "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 158,
-      "truncatedTerms": 10,
+      "paginatedTerms": 157,
+      "truncatedTerms": 12,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -139,114 +133,18 @@
         "сир",
         "сік",
         "цукерки",
-        "чай"
+        "чай",
+        "шоколад"
       ],
       "maxPagesPerTerm": 7,
       "rejectedSearchTerms": 0,
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1458,
-      "uniqueIds": 1458,
-      "comparableUnits": 1456,
-      "errors": [
-        "row 0: stale, unverified or wrong store",
-        "row 1: stale, unverified or wrong store",
-        "row 2: stale, unverified or wrong store",
-        "row 3: stale, unverified or wrong store",
-        "row 4: stale, unverified or wrong store",
-        "row 5: stale, unverified or wrong store",
-        "row 6: stale, unverified or wrong store",
-        "row 7: stale, unverified or wrong store",
-        "row 8: stale, unverified or wrong store",
-        "row 9: stale, unverified or wrong store",
-        "row 10: stale, unverified or wrong store",
-        "row 11: stale, unverified or wrong store"
-      ]
-    },
-    "appCatalogProbe": {
-      "mode": "anonymous-readonly-diagnostic",
-      "note": "Read-only test for the Silpo store at Sofiivska Borshchahivka, Kyivska St 36; prices not yet published",
-      "legacy": {
-        "reachable": false,
-        "error": "Network request unavailable: gaierror"
-      },
-      "modern": {
-        "reachable": true,
-        "httpStatus": 200,
-        "payloadType": "dict",
-        "topLevelKeys": [
-          "limit",
-          "offset",
-          "total",
-          "items"
-        ],
-        "candidateList": "items",
-        "candidateCount": 2,
-        "firstProductKeys": [
-          "id",
-          "title",
-          "icon",
-          "price",
-          "oldPrice",
-          "offerId",
-          "ratio",
-          "sectionSlug",
-          "companyId",
-          "branchId",
-          "deliveryType",
-          "externalProductId",
-          "promotions",
-          "specialPrices",
-          "createdAt",
-          "slug",
-          "addToBasketStep",
-          "stock",
-          "displayPrice",
-          "displayOldPrice",
-          "displayRatio",
-          "guestProductRating",
-          "guestProductRatingCount",
-          "classifierSapId",
-          "originType",
-          "brandId",
-          "brandTitle",
-          "weighted"
-        ],
-        "priceSamples": [
-          {
-            "title": "Молоко «Яготинське для дітей» 3,2%",
-            "price": 97.99,
-            "oldPrice": null,
-            "displayPrice": 97.99,
-            "displayOldPrice": null,
-            "slug": "moloko-yagotynske-dlia-ditei-3-2-916970",
-            "sectionSlug": "moloko-253",
-            "branchId": "1edb734d-0398-6a04-90b8-198a97b604e9",
-            "stock": 9,
-            "promotions": []
-          },
-          {
-            "title": "Молоко «Ферма» ультрапастеризоване 2,5%",
-            "price": 41.99,
-            "oldPrice": 78.49,
-            "displayPrice": 41.99,
-            "displayOldPrice": 78.49,
-            "slug": "moloko-ferma-ultrapasteryzovane-2-5-576829",
-            "sectionSlug": "moloko-253",
-            "branchId": "1edb734d-0398-6a04-90b8-198a97b604e9",
-            "stock": 615,
-            "promotions": [
-              [
-                "id",
-                "iconPath",
-                "type",
-                "classActivity"
-              ]
-            ]
-          }
-        ]
-      }
+      "count": 1531,
+      "uniqueIds": 1531,
+      "comparableUnits": 1530,
+      "errors": []
     }
   }
 }
