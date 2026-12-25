@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-24T22:01:49.501917+00:00",
+  "checkedAt": "2026-12-25T12:21:58.625569+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1524,
+  "count": 1503,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,25 +10,25 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 202,
-      "productRowsRead": 3705,
-      "uniqueProducts": 3348,
-      "verifiedDiscounts": 1524,
-      "offersWithPack": 1524,
-      "offersWithNormalizedUnitPrice": 1523,
+      "requests": 197,
+      "productRowsRead": 3581,
+      "uniqueProducts": 3337,
+      "verifiedDiscounts": 1503,
+      "offersWithPack": 1503,
+      "offersWithNormalizedUnitPrice": 1502,
       "unitPriceBasisCounts": {
-        "кг": 863,
-        "л": 630,
+        "кг": 857,
+        "л": 615,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          601
+          554
         ],
         [
           "0,75л",
-          213
+          206
         ],
         [
           "0,5л",
@@ -40,35 +40,35 @@
         ],
         [
           "300г",
-          121
+          113
         ],
         [
           "1л",
-          107
+          109
         ],
         [
           "500г",
-          92
+          89
         ],
         [
-          "85г",
-          85
+          "250г",
+          88
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1843,
-        "set": 78
+        "promo": 1744,
+        "set": 83
       },
       "specialPriceStructureCounts": {
-        "list": 3594,
-        "nonempty-list": 111
+        "list": 3476,
+        "nonempty-list": 105
       },
-      "displayPriceDiffersFromRawCount": 434,
+      "displayPriceDiffersFromRawCount": 390,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 168,
+      "discountRowsWithDisplayPriceMismatch": 135,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 168
+        "10.0": 135
       },
       "potentialConditionsSamples": [
         {
@@ -88,27 +88,19 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Les Chateaux de France «Брі» 60% з коров'ячого молока",
-          "price": 844.0,
-          "displayPrice": 84.4,
-          "oldPrice": 1044.0,
-          "displayOldPrice": 104.4,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
-          "price": 1949.0,
-          "displayPrice": 194.9,
-          "oldPrice": 2599.0,
-          "displayOldPrice": 259.9,
-          "specialPriceKeys": []
-        },
-        {
           "name": "Сир Gran Moravia 32% з коров'ячого молока",
           "price": 1189.0,
           "displayPrice": 118.9,
           "oldPrice": 1389.0,
           "displayOldPrice": 138.9,
+          "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Auricchio «Проволоне Качоковалло» 46% з коров'ячого молока",
+          "price": 1289.0,
+          "displayPrice": 128.9,
+          "oldPrice": 1599.0,
+          "displayOldPrice": 159.9,
           "specialPriceKeys": []
         },
         {
@@ -118,18 +110,24 @@
           "oldPrice": 1599.0,
           "displayOldPrice": 159.9,
           "specialPriceKeys": []
+        },
+        {
+          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
+          "price": 699.0,
+          "displayPrice": 69.9,
+          "oldPrice": 1199.0,
+          "displayOldPrice": 119.9,
+          "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 157,
-      "truncatedTerms": 12,
+      "paginatedTerms": 152,
+      "truncatedTerms": 10,
       "truncatedTermNames": [
-        "вино",
         "вода",
         "йогурт",
         "кава",
         "молоко",
         "пиво",
-        "сидр",
         "сир",
         "сік",
         "цукерки",
@@ -141,9 +139,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1524,
-      "uniqueIds": 1524,
-      "comparableUnits": 1523,
+      "count": 1503,
+      "uniqueIds": 1503,
+      "comparableUnits": 1502,
       "errors": []
     }
   }

@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-24T22:01:45.878124+00:00",
+  "checkedAt": "2026-12-25T12:21:42.179175+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 1796,
+  "count": 2408,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -13,16 +13,16 @@
         {
           "from": 1,
           "to": 30,
-          "cards": 900,
-          "newOffers": 900,
+          "cards": 895,
+          "newOffers": 895,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 31,
           "to": 60,
-          "cards": 896,
-          "newOffers": 896,
+          "cards": 897,
+          "newOffers": 773,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -30,28 +30,36 @@
           "from": 61,
           "to": 90,
           "cards": 899,
-          "newOffers": 0,
+          "newOffers": 740,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
         {
           "from": 91,
           "to": 120,
+          "cards": 614,
+          "newOffers": 0,
+          "recoveredBySmallerWindows": false,
+          "error": ""
+        },
+        {
+          "from": 121,
+          "to": 150,
           "cards": 0,
           "newOffers": 0,
           "recoveredBySmallerWindows": false,
-          "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n    - waiting for\" https://fora.ua/all-offers?from"
+          "error": "No verified product cards"
         }
       ],
-      "acceptedOffers": 1796,
+      "acceptedOffers": 2408,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
       "unresolvedWindows": [
         {
-          "from": 91,
-          "to": 120,
-          "error": "Locator.wait_for: Timeout 16000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"/product/\\\"]\").first\n    - waiting for\" https://fora.ua/all-offers?from"
+          "from": 121,
+          "to": 150,
+          "error": "No verified product cards"
         }
       ],
       "listingPagesComplete": false,
