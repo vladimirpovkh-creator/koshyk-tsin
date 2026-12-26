@@ -1,40 +1,34 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-25T21:59:14.668030+00:00",
+  "checkedAt": "2026-12-26T11:46:41.349444+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 0,
-  "status": "error",
-  "error": "Silpo QA failed: row 0: stale, unverified or wrong store; row 1: stale, unverified or wrong store; row 2: stale, unverified or wrong store",
-  "warning": "",
+  "count": 1519,
+  "status": "partial_verified",
+  "error": "",
+  "warning": "Bounded search windows; full promotional catalog not established",
   "diagnostics": {
-    "finalUrl": "about:blank",
-    "title": "",
-    "bodyLength": 0,
-    "priceMentions": 0,
-    "productNodes": 0,
-    "sample": "",
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 201,
-      "productRowsRead": 3677,
-      "uniqueProducts": 3325,
-      "verifiedDiscounts": 1496,
-      "offersWithPack": 1496,
-      "offersWithNormalizedUnitPrice": 1495,
+      "requests": 202,
+      "productRowsRead": 3693,
+      "uniqueProducts": 3337,
+      "verifiedDiscounts": 1519,
+      "offersWithPack": 1519,
+      "offersWithNormalizedUnitPrice": 1518,
       "unitPriceBasisCounts": {
-        "кг": 865,
-        "л": 600,
+        "кг": 861,
+        "л": 627,
         "шт": 30
       },
       "ratioSamples": [
         [
           "100г",
-          591
+          595
         ],
         [
           "0,75л",
-          185
+          209
         ],
         [
           "0,5л",
@@ -42,39 +36,39 @@
         ],
         [
           "0,7л",
-          152
+          153
         ],
         [
           "300г",
-          122
+          120
         ],
         [
           "1л",
-          110
-        ],
-        [
-          "250г",
-          92
+          119
         ],
         [
           "500г",
-          90
+          93
+        ],
+        [
+          "85г",
+          87
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1807,
-        "set": 81
+        "promo": 1842,
+        "set": 80
       },
       "specialPriceStructureCounts": {
-        "list": 3568,
-        "nonempty-list": 109
+        "list": 3585,
+        "nonempty-list": 108
       },
-      "displayPriceDiffersFromRawCount": 422,
+      "displayPriceDiffersFromRawCount": 424,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 159,
+      "discountRowsWithDisplayPriceMismatch": 156,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 159
+        "10.0": 156
       },
       "potentialConditionsSamples": [
         {
@@ -94,19 +88,19 @@
           "specialPriceKeys": []
         },
         {
+          "name": "Сир Les Chateaux de France «Брі» 60% з коров'ячого молока",
+          "price": 844.0,
+          "displayPrice": 84.4,
+          "oldPrice": 1044.0,
+          "displayOldPrice": 104.4,
+          "specialPriceKeys": []
+        },
+        {
           "name": "Сир Gran Moravia 32% з коров'ячого молока",
           "price": 1189.0,
           "displayPrice": 118.9,
           "oldPrice": 1389.0,
           "displayOldPrice": 138.9,
-          "specialPriceKeys": []
-        },
-        {
-          "name": "Сир Auricchio «Проволоне Качоковалло» 46% з коров'ячого молока",
-          "price": 1289.0,
-          "displayPrice": 128.9,
-          "oldPrice": 1599.0,
-          "displayOldPrice": 159.9,
           "specialPriceKeys": []
         },
         {
@@ -126,9 +120,10 @@
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 156,
-      "truncatedTerms": 10,
+      "paginatedTerms": 157,
+      "truncatedTerms": 12,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -138,121 +133,18 @@
         "сир",
         "сік",
         "цукерки",
-        "чай"
+        "чай",
+        "шоколад"
       ],
       "maxPagesPerTerm": 7,
       "rejectedSearchTerms": 0,
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1496,
-      "uniqueIds": 1496,
-      "comparableUnits": 1495,
-      "errors": [
-        "row 0: stale, unverified or wrong store",
-        "row 1: stale, unverified or wrong store",
-        "row 2: stale, unverified or wrong store",
-        "row 3: stale, unverified or wrong store",
-        "row 4: stale, unverified or wrong store",
-        "row 5: stale, unverified or wrong store",
-        "row 6: stale, unverified or wrong store",
-        "row 7: stale, unverified or wrong store",
-        "row 8: stale, unverified or wrong store",
-        "row 9: stale, unverified or wrong store",
-        "row 10: stale, unverified or wrong store",
-        "row 11: stale, unverified or wrong store"
-      ]
-    },
-    "appCatalogProbe": {
-      "mode": "anonymous-readonly-diagnostic",
-      "note": "Read-only test for the Silpo store at Sofiivska Borshchahivka, Kyivska St 36; prices not yet published",
-      "legacy": {
-        "reachable": false,
-        "error": "Network request unavailable: gaierror"
-      },
-      "modern": {
-        "reachable": true,
-        "httpStatus": 200,
-        "payloadType": "dict",
-        "topLevelKeys": [
-          "limit",
-          "offset",
-          "total",
-          "items"
-        ],
-        "candidateList": "items",
-        "candidateCount": 2,
-        "firstProductKeys": [
-          "id",
-          "title",
-          "icon",
-          "price",
-          "oldPrice",
-          "offerId",
-          "ratio",
-          "sectionSlug",
-          "companyId",
-          "branchId",
-          "deliveryType",
-          "externalProductId",
-          "promotions",
-          "specialPrices",
-          "createdAt",
-          "slug",
-          "addToBasketStep",
-          "stock",
-          "displayPrice",
-          "displayOldPrice",
-          "displayRatio",
-          "guestProductRating",
-          "guestProductRatingCount",
-          "classifierSapId",
-          "originType",
-          "brandId",
-          "brandTitle",
-          "weighted"
-        ],
-        "priceSamples": [
-          {
-            "title": "Сир Ghidetti Містер Мікс тертий 32% з коров'ячого молока",
-            "price": 56.9,
-            "oldPrice": 99,
-            "displayPrice": 56.9,
-            "displayOldPrice": 99,
-            "slug": "syr-ghidetti-mister-miks-tertyi-32-z-korov-iachogo-moloka-963080",
-            "sectionSlug": "vytrymani-parmezan-gauda-chedder-inshi-5011",
-            "branchId": "1edb734d-0398-6a04-90b8-198a97b604e9",
-            "stock": 121,
-            "promotions": [
-              [
-                "id",
-                "iconPath",
-                "type",
-                "classActivity"
-              ]
-            ]
-          },
-          {
-            "title": "Молоко «Ферма» ультрапастеризоване 2,5%",
-            "price": 54.9,
-            "oldPrice": 80.99,
-            "displayPrice": 54.9,
-            "displayOldPrice": 80.99,
-            "slug": "moloko-ferma-ultrapasteryzovane-2-5-576829",
-            "sectionSlug": "moloko-253",
-            "branchId": "1edb734d-0398-6a04-90b8-198a97b604e9",
-            "stock": 615,
-            "promotions": [
-              [
-                "id",
-                "iconPath",
-                "type",
-                "classActivity"
-              ]
-            ]
-          }
-        ]
-      }
+      "count": 1519,
+      "uniqueIds": 1519,
+      "comparableUnits": 1518,
+      "errors": []
     }
   }
 }
