@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T21:08:47.744790+00:00",
-  "total": 6694,
+  "generatedAt": "2026-12-27T12:04:02.380360+00:00",
+  "total": 5528,
   "sources": {
     "metro": {
       "store": "metro",
-      "checkedAt": "2026-12-26T20:57:57.263498+00:00",
+      "checkedAt": "2026-12-27T11:53:18.673529+00:00",
       "source": "https://www.metro.ua/propositions",
-      "count": 1431,
+      "count": 1244,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -32,11 +32,11 @@
               "pagesVisited": 421,
               "categoryPages": 394,
               "listPages": 26,
-              "discoveredPages": 457,
-              "unvisitedPages": 37,
+              "discoveredPages": 458,
+              "unvisitedPages": 38,
               "failedPages": 0,
               "failedPageSamples": [],
-              "verifiedOffers": 1431,
+              "verifiedOffers": 1244,
               "conflictingOfferIds": 0,
               "listingPagesComplete": false
             },
@@ -45,7 +45,7 @@
               "skipped": "shop.metro.ua returned verified promotions"
             }
           ],
-          "offersParsed": 1431,
+          "offersParsed": 1244,
           "conflictingPriceIds": 0,
           "fullCatalog": false,
           "scope": "Official Shop retail promotions only; bounded category coverage"
@@ -54,7 +54,7 @@
     },
     "novus": {
       "store": "novus",
-      "checkedAt": "2026-12-26T20:58:00.644155+00:00",
+      "checkedAt": "2026-12-27T11:53:21.366311+00:00",
       "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
       "count": 0,
       "status": "error",
@@ -66,13 +66,13 @@
         "bodyLength": 273,
         "priceMentions": 0,
         "productNodes": 0,
-        "sample": "novus.zakaz.ua\nТриває перевірка безпеки\n\nНа цьому вебсайті використовується сервіс безпеки для захисту від зловмисних ботів. Ця сторінка відображається, поки вебсайт перевіряє, що ви не бот.\n\nRay ID: a703004e4eb0a114\nПродуктивність і безпека від Cloudflare\nКонфіденційність",
+        "sample": "novus.zakaz.ua\nТриває перевірка безпеки\n\nНа цьому вебсайті використовується сервіс безпеки для захисту від зловмисних ботів. Ця сторінка відображається, поки вебсайт перевіряє, що ви не бот.\n\nRay ID: a7081fd9fa8b4cd8\nПродуктивність і безпека від Cloudflare\nКонфіденційність",
         "pagination": {}
       }
     },
     "novus_official": {
       "store": "novus_official",
-      "checkedAt": "2026-12-26T20:57:59.428633+00:00",
+      "checkedAt": "2026-12-27T11:53:40.902139+00:00",
       "source": "https://novus.ua/",
       "count": 63,
       "status": "partial_verified",
@@ -82,9 +82,9 @@
     },
     "fora": {
       "store": "fora",
-      "checkedAt": "2026-12-26T20:58:13.404655+00:00",
+      "checkedAt": "2026-12-27T11:53:30.654777+00:00",
       "source": "https://fora.ua/all-offers",
-      "count": 3283,
+      "count": 2690,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -95,16 +95,16 @@
             {
               "from": 1,
               "to": 30,
-              "cards": 899,
-              "newOffers": 899,
+              "cards": 898,
+              "newOffers": 898,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
             {
               "from": 31,
               "to": 60,
-              "cards": 897,
-              "newOffers": 897,
+              "cards": 898,
+              "newOffers": 898,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -119,8 +119,8 @@
             {
               "from": 91,
               "to": 120,
-              "cards": 593,
-              "newOffers": 593,
+              "cards": 590,
+              "newOffers": 0,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -131,17 +131,9 @@
               "newOffers": 0,
               "recoveredBySmallerWindows": false,
               "error": "No verified product cards"
-            },
-            {
-              "from": 151,
-              "to": 180,
-              "cards": 0,
-              "newOffers": 0,
-              "recoveredBySmallerWindows": false,
-              "error": "No verified product cards"
             }
           ],
-          "acceptedOffers": 3283,
+          "acceptedOffers": 2690,
           "stopReason": "two consecutive empty or repeated page windows",
           "maxPageLimit": 300,
           "hasUnresolvedFailures": true,
@@ -149,11 +141,6 @@
             {
               "from": 121,
               "to": 150,
-              "error": "No verified product cards"
-            },
-            {
-              "from": 151,
-              "to": 180,
               "error": "No verified product cards"
             }
           ],
@@ -165,9 +152,9 @@
     },
     "silpo": {
       "store": "silpo",
-      "checkedAt": "2026-12-26T20:58:16.644399+00:00",
+      "checkedAt": "2026-12-27T11:53:36.062691+00:00",
       "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-      "count": 1513,
+      "count": 1531,
       "status": "partial_verified",
       "error": "",
       "warning": "Bounded search windows; full promotional catalog not established",
@@ -176,28 +163,28 @@
           "termsChecked": 45,
           "termsWithResults": 45,
           "requests": 203,
-          "productRowsRead": 3698,
-          "uniqueProducts": 3339,
-          "verifiedDiscounts": 1513,
-          "offersWithPack": 1513,
-          "offersWithNormalizedUnitPrice": 1512,
+          "productRowsRead": 3713,
+          "uniqueProducts": 3347,
+          "verifiedDiscounts": 1531,
+          "offersWithPack": 1531,
+          "offersWithNormalizedUnitPrice": 1530,
           "unitPriceBasisCounts": {
-            "кг": 861,
-            "л": 621,
+            "кг": 883,
+            "л": 617,
             "шт": 30
           },
           "ratioSamples": [
             [
               "100г",
-              608
+              598
             ],
             [
               "0,75л",
-              214
+              213
             ],
             [
               "0,5л",
-              159
+              158
             ],
             [
               "0,7л",
@@ -205,35 +192,35 @@
             ],
             [
               "300г",
-              120
+              121
             ],
             [
               "1л",
-              117
+              111
             ],
             [
               "500г",
-              93
+              90
             ],
             [
-              "85г",
-              86
+              "250г",
+              87
             ]
           ],
           "promotionTypeCounts": {
-            "promo": 1844,
-            "set": 80
+            "promo": 1869,
+            "set": 81
           },
           "specialPriceStructureCounts": {
-            "list": 3589,
-            "nonempty-list": 109
+            "list": 3605,
+            "nonempty-list": 108
           },
-          "displayPriceDiffersFromRawCount": 436,
+          "displayPriceDiffersFromRawCount": 424,
           "discountRowsWithSpecialPrices": 0,
           "rejectedSpecialPriceRows": 0,
-          "discountRowsWithDisplayPriceMismatch": 164,
+          "discountRowsWithDisplayPriceMismatch": 163,
           "discountRawToDisplayedPriceFactors": {
-            "10.0": 164
+            "10.0": 163
           },
           "potentialConditionsSamples": [
             {
@@ -261,19 +248,19 @@
               "specialPriceKeys": []
             },
             {
-              "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
-              "price": 1949.0,
-              "displayPrice": 194.9,
-              "oldPrice": 2599.0,
-              "displayOldPrice": 259.9,
-              "specialPriceKeys": []
-            },
-            {
               "name": "Сир Gran Moravia 32% з коров'ячого молока",
               "price": 1189.0,
               "displayPrice": 118.9,
               "oldPrice": 1389.0,
               "displayOldPrice": 138.9,
+              "specialPriceKeys": []
+            },
+            {
+              "name": "Сир Auricchio «Проволоне Качоковалло» 46% з коров'ячого молока",
+              "price": 1289.0,
+              "displayPrice": 128.9,
+              "oldPrice": 1599.0,
+              "displayOldPrice": 159.9,
               "specialPriceKeys": []
             },
             {
@@ -306,163 +293,51 @@
           "coverage": "bounded search windows, NOT full catalog"
         },
         "catalogQuality": {
-          "count": 1513,
-          "uniqueIds": 1513,
-          "comparableUnits": 1512,
+          "count": 1531,
+          "uniqueIds": 1531,
+          "comparableUnits": 1530,
           "errors": []
         }
       }
     },
     "atb": {
       "store": "atb",
-      "checkedAt": "2026-12-26T20:58:14.658169+00:00",
+      "checkedAt": "2026-12-27T11:53:23.019320+00:00",
       "source": "https://www.atbmarket.com/catalog/economy",
-      "count": 404,
-      "status": "partial_verified",
-      "error": "",
-      "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
+      "count": 0,
+      "status": "error",
+      "error": "ATB Economy page yielded no verified current product cards",
+      "warning": "",
       "diagnostics": {
-        "publicHtmlStats": {
-          "pagesChecked": [
+        "finalUrl": "https://www.atbmarket.com/catalog/economy",
+        "title": "Інтернет магазин АТБ — доставка продуктів додому в Києві та по всій Україні",
+        "bodyLength": 103,
+        "priceMentions": 0,
+        "productNodes": 0,
+        "sample": "Зараз на сайті ведуться\nтехнічні роботи\n\nСпробуйте зайти пізніше.\nВибачаємось за тимчасові незручності.",
+        "publicHtmlError": "ATB public catalog access denied HTTP 503",
+        "publicHtmlStats": {},
+        "atbEconomyCardProbe": {
+          "productAnchors": 0,
+          "discountMentions": 0,
+          "sampleProducts": []
+        },
+        "publicCatalogProbe": {
+          "mode": "anonymous-bounded-check",
+          "results": [
             {
-              "page": 1,
-              "htmlLength": 700043,
-              "cards": 21,
-              "newOffers": 21
+              "source": "https://www.atbmarket.com/catalog/economy",
+              "reachable": false,
+              "httpStatus": 503,
+              "error": "HTTP access denied/unavailable"
             },
             {
-              "page": 2,
-              "htmlLength": 710685,
-              "cards": 23,
-              "newOffers": 22
-            },
-            {
-              "page": 3,
-              "htmlLength": 680114,
-              "cards": 20,
-              "newOffers": 19
-            },
-            {
-              "page": 4,
-              "htmlLength": 692432,
-              "cards": 21,
-              "newOffers": 21
-            },
-            {
-              "page": 5,
-              "htmlLength": 699948,
-              "cards": 22,
-              "newOffers": 21
-            },
-            {
-              "page": 6,
-              "htmlLength": 719390,
-              "cards": 24,
-              "newOffers": 23
-            },
-            {
-              "page": 7,
-              "htmlLength": 701183,
-              "cards": 22,
-              "newOffers": 22
-            },
-            {
-              "page": 8,
-              "htmlLength": 675161,
-              "cards": 19,
-              "newOffers": 18
-            },
-            {
-              "page": 9,
-              "htmlLength": 699927,
-              "cards": 22,
-              "newOffers": 22
-            },
-            {
-              "page": 10,
-              "htmlLength": 708939,
-              "cards": 23,
-              "newOffers": 22
-            },
-            {
-              "page": 11,
-              "htmlLength": 687898,
-              "cards": 20,
-              "newOffers": 19
-            },
-            {
-              "page": 12,
-              "htmlLength": 674716,
-              "cards": 19,
-              "newOffers": 19
-            },
-            {
-              "page": 13,
-              "htmlLength": 685891,
-              "cards": 20,
-              "newOffers": 19
-            },
-            {
-              "page": 14,
-              "htmlLength": 684422,
-              "cards": 20,
-              "newOffers": 19
-            },
-            {
-              "page": 15,
-              "htmlLength": 675697,
-              "cards": 19,
-              "newOffers": 19
-            },
-            {
-              "page": 16,
-              "htmlLength": 666418,
-              "cards": 18,
-              "newOffers": 18
-            },
-            {
-              "page": 17,
-              "htmlLength": 699816,
-              "cards": 21,
-              "newOffers": 21
-            },
-            {
-              "page": 18,
-              "htmlLength": 682056,
-              "cards": 19,
-              "newOffers": 19
-            },
-            {
-              "page": 19,
-              "htmlLength": 695474,
-              "cards": 21,
-              "newOffers": 20
-            },
-            {
-              "page": 20,
-              "htmlLength": 702225,
-              "cards": 21,
-              "newOffers": 20
+              "source": "https://www.atbmarket.com/promo/economy",
+              "reachable": false,
+              "httpStatus": 503,
+              "error": "HTTP access denied/unavailable"
             }
-          ],
-          "acceptedOffers": 404,
-          "stopReason": "",
-          "fullCatalog": false,
-          "promoEconomy": {
-            "source": "https://www.atbmarket.com/promo/economy",
-            "categoriesChecked": [
-              {
-                "category": "344",
-                "cards": 3,
-                "newOffers": 0
-              }
-            ],
-            "discoveredCategories": 1,
-            "addedOffers": 0,
-            "stopReason": "all discovered category links checked",
-            "available": true,
-            "landingOffers": 21
-          }
+          ]
         }
       }
     }

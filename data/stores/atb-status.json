@@ -1,153 +1,41 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-26T20:58:14.658169+00:00",
+  "checkedAt": "2026-12-27T11:53:23.019320+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 404,
-  "status": "partial_verified",
-  "error": "",
-  "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
+  "count": 0,
+  "status": "error",
+  "error": "ATB Economy page yielded no verified current product cards",
+  "warning": "",
   "diagnostics": {
-    "publicHtmlStats": {
-      "pagesChecked": [
+    "finalUrl": "https://www.atbmarket.com/catalog/economy",
+    "title": "Інтернет магазин АТБ — доставка продуктів додому в Києві та по всій Україні",
+    "bodyLength": 103,
+    "priceMentions": 0,
+    "productNodes": 0,
+    "sample": "Зараз на сайті ведуться\nтехнічні роботи\n\nСпробуйте зайти пізніше.\nВибачаємось за тимчасові незручності.",
+    "publicHtmlError": "ATB public catalog access denied HTTP 503",
+    "publicHtmlStats": {},
+    "atbEconomyCardProbe": {
+      "productAnchors": 0,
+      "discountMentions": 0,
+      "sampleProducts": []
+    },
+    "publicCatalogProbe": {
+      "mode": "anonymous-bounded-check",
+      "results": [
         {
-          "page": 1,
-          "htmlLength": 700043,
-          "cards": 21,
-          "newOffers": 21
+          "source": "https://www.atbmarket.com/catalog/economy",
+          "reachable": false,
+          "httpStatus": 503,
+          "error": "HTTP access denied/unavailable"
         },
         {
-          "page": 2,
-          "htmlLength": 710685,
-          "cards": 23,
-          "newOffers": 22
-        },
-        {
-          "page": 3,
-          "htmlLength": 680114,
-          "cards": 20,
-          "newOffers": 19
-        },
-        {
-          "page": 4,
-          "htmlLength": 692432,
-          "cards": 21,
-          "newOffers": 21
-        },
-        {
-          "page": 5,
-          "htmlLength": 699948,
-          "cards": 22,
-          "newOffers": 21
-        },
-        {
-          "page": 6,
-          "htmlLength": 719390,
-          "cards": 24,
-          "newOffers": 23
-        },
-        {
-          "page": 7,
-          "htmlLength": 701183,
-          "cards": 22,
-          "newOffers": 22
-        },
-        {
-          "page": 8,
-          "htmlLength": 675161,
-          "cards": 19,
-          "newOffers": 18
-        },
-        {
-          "page": 9,
-          "htmlLength": 699927,
-          "cards": 22,
-          "newOffers": 22
-        },
-        {
-          "page": 10,
-          "htmlLength": 708939,
-          "cards": 23,
-          "newOffers": 22
-        },
-        {
-          "page": 11,
-          "htmlLength": 687898,
-          "cards": 20,
-          "newOffers": 19
-        },
-        {
-          "page": 12,
-          "htmlLength": 674716,
-          "cards": 19,
-          "newOffers": 19
-        },
-        {
-          "page": 13,
-          "htmlLength": 685891,
-          "cards": 20,
-          "newOffers": 19
-        },
-        {
-          "page": 14,
-          "htmlLength": 684422,
-          "cards": 20,
-          "newOffers": 19
-        },
-        {
-          "page": 15,
-          "htmlLength": 675697,
-          "cards": 19,
-          "newOffers": 19
-        },
-        {
-          "page": 16,
-          "htmlLength": 666418,
-          "cards": 18,
-          "newOffers": 18
-        },
-        {
-          "page": 17,
-          "htmlLength": 699816,
-          "cards": 21,
-          "newOffers": 21
-        },
-        {
-          "page": 18,
-          "htmlLength": 682056,
-          "cards": 19,
-          "newOffers": 19
-        },
-        {
-          "page": 19,
-          "htmlLength": 695474,
-          "cards": 21,
-          "newOffers": 20
-        },
-        {
-          "page": 20,
-          "htmlLength": 702225,
-          "cards": 21,
-          "newOffers": 20
+          "source": "https://www.atbmarket.com/promo/economy",
+          "reachable": false,
+          "httpStatus": 503,
+          "error": "HTTP access denied/unavailable"
         }
-      ],
-      "acceptedOffers": 404,
-      "stopReason": "",
-      "fullCatalog": false,
-      "promoEconomy": {
-        "source": "https://www.atbmarket.com/promo/economy",
-        "categoriesChecked": [
-          {
-            "category": "344",
-            "cards": 3,
-            "newOffers": 0
-          }
-        ],
-        "discoveredCategories": 1,
-        "addedOffers": 0,
-        "stopReason": "all discovered category links checked",
-        "available": true,
-        "landingOffers": 21
-      }
+      ]
     }
   }
 }
