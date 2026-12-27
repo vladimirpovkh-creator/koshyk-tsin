@@ -1,41 +1,153 @@
 {
   "store": "atb",
-  "checkedAt": "2026-12-27T11:53:23.019320+00:00",
+  "checkedAt": "2026-12-27T21:29:08.482441+00:00",
   "source": "https://www.atbmarket.com/catalog/economy",
-  "count": 0,
-  "status": "error",
-  "error": "ATB Economy page yielded no verified current product cards",
-  "warning": "",
+  "count": 404,
+  "status": "partial_verified",
+  "error": "",
+  "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
   "diagnostics": {
-    "finalUrl": "https://www.atbmarket.com/catalog/economy",
-    "title": "Інтернет магазин АТБ — доставка продуктів додому в Києві та по всій Україні",
-    "bodyLength": 103,
-    "priceMentions": 0,
-    "productNodes": 0,
-    "sample": "Зараз на сайті ведуться\nтехнічні роботи\n\nСпробуйте зайти пізніше.\nВибачаємось за тимчасові незручності.",
-    "publicHtmlError": "ATB public catalog access denied HTTP 503",
-    "publicHtmlStats": {},
-    "atbEconomyCardProbe": {
-      "productAnchors": 0,
-      "discountMentions": 0,
-      "sampleProducts": []
-    },
-    "publicCatalogProbe": {
-      "mode": "anonymous-bounded-check",
-      "results": [
+    "publicHtmlStats": {
+      "pagesChecked": [
         {
-          "source": "https://www.atbmarket.com/catalog/economy",
-          "reachable": false,
-          "httpStatus": 503,
-          "error": "HTTP access denied/unavailable"
+          "page": 1,
+          "htmlLength": 707547,
+          "cards": 22,
+          "newOffers": 22
         },
         {
-          "source": "https://www.atbmarket.com/promo/economy",
-          "reachable": false,
-          "httpStatus": 503,
-          "error": "HTTP access denied/unavailable"
+          "page": 2,
+          "htmlLength": 693400,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 3,
+          "htmlLength": 679320,
+          "cards": 20,
+          "newOffers": 19
+        },
+        {
+          "page": 4,
+          "htmlLength": 693573,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 5,
+          "htmlLength": 683608,
+          "cards": 20,
+          "newOffers": 20
+        },
+        {
+          "page": 6,
+          "htmlLength": 721196,
+          "cards": 24,
+          "newOffers": 24
+        },
+        {
+          "page": 7,
+          "htmlLength": 690222,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 8,
+          "htmlLength": 676432,
+          "cards": 19,
+          "newOffers": 18
+        },
+        {
+          "page": 9,
+          "htmlLength": 710687,
+          "cards": 23,
+          "newOffers": 23
+        },
+        {
+          "page": 10,
+          "htmlLength": 689874,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 11,
+          "htmlLength": 679500,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 12,
+          "htmlLength": 677098,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 13,
+          "htmlLength": 676228,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 14,
+          "htmlLength": 683256,
+          "cards": 20,
+          "newOffers": 19
+        },
+        {
+          "page": 15,
+          "htmlLength": 675557,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 16,
+          "htmlLength": 673719,
+          "cards": 18,
+          "newOffers": 18
+        },
+        {
+          "page": 17,
+          "htmlLength": 692750,
+          "cards": 21,
+          "newOffers": 21
+        },
+        {
+          "page": 18,
+          "htmlLength": 690006,
+          "cards": 20,
+          "newOffers": 19
+        },
+        {
+          "page": 19,
+          "htmlLength": 678364,
+          "cards": 19,
+          "newOffers": 19
+        },
+        {
+          "page": 20,
+          "htmlLength": 700119,
+          "cards": 21,
+          "newOffers": 21
         }
-      ]
+      ],
+      "acceptedOffers": 404,
+      "stopReason": "",
+      "fullCatalog": false,
+      "promoEconomy": {
+        "source": "https://www.atbmarket.com/promo/economy",
+        "categoriesChecked": [
+          {
+            "category": "296",
+            "cards": 7,
+            "newOffers": 1
+          }
+        ],
+        "discoveredCategories": 1,
+        "addedOffers": 1,
+        "stopReason": "all discovered category links checked",
+        "available": true,
+        "landingOffers": 22
+      }
     }
   }
 }
