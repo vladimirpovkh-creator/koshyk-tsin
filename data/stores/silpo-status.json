@@ -1,6 +1,6 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-29T01:09:44.483781+00:00",
+  "checkedAt": "2026-12-29T13:40:33.225896+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
   "count": 1521,
   "status": "partial_verified",
@@ -11,32 +11,32 @@
       "termsChecked": 45,
       "termsWithResults": 45,
       "requests": 201,
-      "productRowsRead": 3679,
-      "uniqueProducts": 3330,
+      "productRowsRead": 3678,
+      "uniqueProducts": 3326,
       "verifiedDiscounts": 1521,
       "offersWithPack": 1521,
       "offersWithNormalizedUnitPrice": 1520,
       "unitPriceBasisCounts": {
-        "кг": 912,
-        "л": 574,
+        "кг": 921,
+        "л": 565,
         "шт": 34
       },
       "ratioSamples": [
         [
           "100г",
-          596
+          592
         ],
         [
           "0,75л",
-          214
+          199
         ],
         [
           "0,5л",
-          158
+          156
         ],
         [
           "0,7л",
-          149
+          150
         ],
         [
           "300г",
@@ -48,27 +48,27 @@
         ],
         [
           "500г",
-          91
+          92
         ],
         [
-          "180г",
-          85
+          "250г",
+          90
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1828,
-        "set": 82
+        "promo": 1852,
+        "set": 81
       },
       "specialPriceStructureCounts": {
-        "list": 3575,
-        "nonempty-list": 104
+        "list": 3568,
+        "nonempty-list": 110
       },
-      "displayPriceDiffersFromRawCount": 425,
+      "displayPriceDiffersFromRawCount": 420,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 173,
+      "discountRowsWithDisplayPriceMismatch": 169,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 173
+        "10.0": 169
       },
       "potentialConditionsSamples": [
         {
@@ -96,14 +96,6 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Auricchio «Пекоріно Романо» 54% з овечого молока 8-12 місяців витр",
-          "price": 1949.0,
-          "displayPrice": 194.9,
-          "oldPrice": 2599.0,
-          "displayOldPrice": 259.9,
-          "specialPriceKeys": []
-        },
-        {
           "name": "Сир Garcia Baquero Іберіко 45% з коров'ячого, козячого та овечого моло",
           "price": 1289.0,
           "displayPrice": 128.9,
@@ -118,12 +110,19 @@
           "oldPrice": 899.0,
           "displayOldPrice": 89.9,
           "specialPriceKeys": []
+        },
+        {
+          "name": "Сир Arrigoni Battista «Горгонзола Піканте» 51,8% DOP",
+          "price": 999.0,
+          "displayPrice": 99.9,
+          "oldPrice": 1599.0,
+          "displayOldPrice": 159.9,
+          "specialPriceKeys": []
         }
       ],
       "paginatedTerms": 156,
-      "truncatedTerms": 11,
+      "truncatedTerms": 10,
       "truncatedTermNames": [
-        "вино",
         "вода",
         "йогурт",
         "кава",
