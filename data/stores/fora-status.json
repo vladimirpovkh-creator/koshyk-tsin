@@ -1,8 +1,8 @@
 {
   "store": "fora",
-  "checkedAt": "2026-12-29T22:44:14.899463+00:00",
+  "checkedAt": "2026-12-30T12:56:39.668509+00:00",
   "source": "https://fora.ua/all-offers",
-  "count": 3257,
+  "count": 2688,
   "status": "partial_verified",
   "error": "",
   "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -37,8 +37,8 @@
         {
           "from": 91,
           "to": 120,
-          "cards": 569,
-          "newOffers": 569,
+          "cards": 543,
+          "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": ""
         },
@@ -49,17 +49,9 @@
           "newOffers": 0,
           "recoveredBySmallerWindows": false,
           "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
-          "cards": 0,
-          "newOffers": 0,
-          "recoveredBySmallerWindows": false,
-          "error": "No verified product cards"
         }
       ],
-      "acceptedOffers": 3257,
+      "acceptedOffers": 2688,
       "stopReason": "two consecutive empty or repeated page windows",
       "maxPageLimit": 300,
       "hasUnresolvedFailures": true,
@@ -67,11 +59,6 @@
         {
           "from": 121,
           "to": 150,
-          "error": "No verified product cards"
-        },
-        {
-          "from": 151,
-          "to": 180,
           "error": "No verified product cards"
         }
       ],

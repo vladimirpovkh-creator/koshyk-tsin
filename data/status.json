@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T22:55:54.453806+00:00",
-  "total": 6580,
+  "generatedAt": "2026-12-30T13:09:09.491244+00:00",
+  "total": 5981,
   "sources": {
     "metro": {
       "store": "metro",
-      "checkedAt": "2026-12-29T22:44:21.090005+00:00",
+      "checkedAt": "2026-12-30T12:56:33.613569+00:00",
       "source": "https://www.metro.ua/propositions",
-      "count": 1362,
+      "count": 1309,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified METRO Shop and official PDF offers only; full catalog and conditions not established",
@@ -31,18 +31,12 @@
               "hasExpectedStore": true,
               "pagesVisited": 421,
               "categoryPages": 394,
-              "listPages": 25,
+              "listPages": 26,
               "discoveredPages": 458,
               "unvisitedPages": 38,
-              "failedPages": 1,
-              "failedPageSamples": [
-                {
-                  "url": "https://shop.metro.ua/shop/storelist/9d3b29f3-66bd-4ba2-bfb4-4b0abbb8edd1",
-                  "status": 200,
-                  "error": "store or public cards missing"
-                }
-              ],
-              "verifiedOffers": 1362,
+              "failedPages": 0,
+              "failedPageSamples": [],
+              "verifiedOffers": 1309,
               "conflictingOfferIds": 0,
               "listingPagesComplete": false
             },
@@ -51,7 +45,7 @@
               "skipped": "shop.metro.ua returned verified promotions"
             }
           ],
-          "offersParsed": 1362,
+          "offersParsed": 1309,
           "conflictingPriceIds": 0,
           "fullCatalog": false,
           "scope": "Official Shop retail promotions only; bounded category coverage"
@@ -60,7 +54,7 @@
     },
     "novus": {
       "store": "novus",
-      "checkedAt": "2026-12-29T22:44:32.417408+00:00",
+      "checkedAt": "2026-12-30T12:56:25.316631+00:00",
       "source": "https://novus.zakaz.ua/uk/custom-categories/promotions/",
       "count": 0,
       "status": "error",
@@ -72,13 +66,13 @@
         "bodyLength": 273,
         "priceMentions": 0,
         "productNodes": 0,
-        "sample": "novus.zakaz.ua\nТриває перевірка безпеки\n\nНа цьому вебсайті використовується сервіс безпеки для захисту від зловмисних ботів. Ця сторінка відображається, поки вебсайт перевіряє, що ви не бот.\n\nRay ID: a71c54810eea9873\nПродуктивність і безпека від Cloudflare\nКонфіденційність",
+        "sample": "novus.zakaz.ua\nТриває перевірка безпеки\n\nНа цьому вебсайті використовується сервіс безпеки для захисту від зловмисних ботів. Ця сторінка відображається, поки вебсайт перевіряє, що ви не бот.\n\nRay ID: a721345a1d5c9c2b\nПродуктивність і безпека від Cloudflare\nКонфіденційність",
         "pagination": {}
       }
     },
     "novus_official": {
       "store": "novus_official",
-      "checkedAt": "2026-12-29T22:44:38.603622+00:00",
+      "checkedAt": "2026-12-30T12:56:31.344429+00:00",
       "source": "https://novus.ua/",
       "count": 78,
       "status": "partial_verified",
@@ -88,9 +82,9 @@
     },
     "fora": {
       "store": "fora",
-      "checkedAt": "2026-12-29T22:44:14.899463+00:00",
+      "checkedAt": "2026-12-30T12:56:39.668509+00:00",
       "source": "https://fora.ua/all-offers",
-      "count": 3257,
+      "count": 2688,
       "status": "partial_verified",
       "error": "",
       "warning": "Verified prices from accessible listing pages; full coverage not confirmed",
@@ -125,8 +119,8 @@
             {
               "from": 91,
               "to": 120,
-              "cards": 569,
-              "newOffers": 569,
+              "cards": 543,
+              "newOffers": 0,
               "recoveredBySmallerWindows": false,
               "error": ""
             },
@@ -137,17 +131,9 @@
               "newOffers": 0,
               "recoveredBySmallerWindows": false,
               "error": "No verified product cards"
-            },
-            {
-              "from": 151,
-              "to": 180,
-              "cards": 0,
-              "newOffers": 0,
-              "recoveredBySmallerWindows": false,
-              "error": "No verified product cards"
             }
           ],
-          "acceptedOffers": 3257,
+          "acceptedOffers": 2688,
           "stopReason": "two consecutive empty or repeated page windows",
           "maxPageLimit": 300,
           "hasUnresolvedFailures": true,
@@ -155,11 +141,6 @@
             {
               "from": 121,
               "to": 150,
-              "error": "No verified product cards"
-            },
-            {
-              "from": 151,
-              "to": 180,
               "error": "No verified product cards"
             }
           ],
@@ -171,9 +152,9 @@
     },
     "silpo": {
       "store": "silpo",
-      "checkedAt": "2026-12-29T22:44:43.287272+00:00",
+      "checkedAt": "2026-12-30T12:56:33.788690+00:00",
       "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-      "count": 1495,
+      "count": 1512,
       "status": "partial_verified",
       "error": "",
       "warning": "Bounded search windows; full promotional catalog not established",
@@ -181,41 +162,41 @@
         "catalogCoverage": {
           "termsChecked": 45,
           "termsWithResults": 45,
-          "requests": 200,
-          "productRowsRead": 3657,
-          "uniqueProducts": 3311,
-          "verifiedDiscounts": 1495,
-          "offersWithPack": 1495,
-          "offersWithNormalizedUnitPrice": 1494,
+          "requests": 201,
+          "productRowsRead": 3692,
+          "uniqueProducts": 3336,
+          "verifiedDiscounts": 1512,
+          "offersWithPack": 1512,
+          "offersWithNormalizedUnitPrice": 1511,
           "unitPriceBasisCounts": {
-            "кг": 901,
-            "л": 559,
+            "кг": 899,
+            "л": 578,
             "шт": 34
           },
           "ratioSamples": [
             [
               "100г",
-              591
+              590
             ],
             [
               "0,75л",
-              184
+              206
             ],
             [
               "0,5л",
-              158
+              156
             ],
             [
               "0,7л",
-              151
+              152
             ],
             [
               "300г",
-              124
+              121
             ],
             [
               "1л",
-              113
+              116
             ],
             [
               "500г",
@@ -223,18 +204,18 @@
             ],
             [
               "250г",
-              89
+              85
             ]
           ],
           "promotionTypeCounts": {
-            "promo": 1836,
-            "set": 81
+            "promo": 1847,
+            "set": 83
           },
           "specialPriceStructureCounts": {
-            "list": 3547,
-            "nonempty-list": 110
+            "list": 3583,
+            "nonempty-list": 109
           },
-          "displayPriceDiffersFromRawCount": 419,
+          "displayPriceDiffersFromRawCount": 422,
           "discountRowsWithSpecialPrices": 0,
           "rejectedSpecialPriceRows": 0,
           "discountRowsWithDisplayPriceMismatch": 160,
@@ -291,8 +272,8 @@
               "specialPriceKeys": []
             }
           ],
-          "paginatedTerms": 155,
-          "truncatedTerms": 10,
+          "paginatedTerms": 156,
+          "truncatedTerms": 11,
           "truncatedTermNames": [
             "вода",
             "йогурт",
@@ -303,25 +284,26 @@
             "сир",
             "сік",
             "цукерки",
-            "чай"
+            "чай",
+            "шоколад"
           ],
           "maxPagesPerTerm": 7,
           "rejectedSearchTerms": 0,
           "coverage": "bounded search windows, NOT full catalog"
         },
         "catalogQuality": {
-          "count": 1495,
-          "uniqueIds": 1495,
-          "comparableUnits": 1494,
+          "count": 1512,
+          "uniqueIds": 1512,
+          "comparableUnits": 1511,
           "errors": []
         }
       }
     },
     "atb": {
       "store": "atb",
-      "checkedAt": "2026-12-29T22:44:21.724834+00:00",
+      "checkedAt": "2026-12-30T12:56:33.067168+00:00",
       "source": "https://www.atbmarket.com/catalog/economy",
-      "count": 388,
+      "count": 394,
       "status": "partial_verified",
       "error": "",
       "warning": "Public Economy listing verified only in bounded pages; full catalog not established",
@@ -330,126 +312,126 @@
           "pagesChecked": [
             {
               "page": 1,
-              "htmlLength": 674302,
+              "htmlLength": 674664,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 2,
-              "htmlLength": 668551,
+              "htmlLength": 668912,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 3,
-              "htmlLength": 663726,
+              "htmlLength": 664086,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 4,
-              "htmlLength": 675075,
+              "htmlLength": 676535,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 5,
-              "htmlLength": 678949,
+              "htmlLength": 677625,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 6,
-              "htmlLength": 676964,
+              "htmlLength": 678356,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 7,
-              "htmlLength": 676488,
+              "htmlLength": 676684,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 8,
-              "htmlLength": 675102,
+              "htmlLength": 676423,
               "cards": 19,
               "newOffers": 19
             },
             {
               "page": 9,
-              "htmlLength": 674512,
+              "htmlLength": 674874,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 10,
-              "htmlLength": 673224,
+              "htmlLength": 671302,
               "cards": 18,
               "newOffers": 18
             },
             {
               "page": 11,
-              "htmlLength": 675873,
+              "htmlLength": 676436,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 12,
-              "htmlLength": 675275,
+              "htmlLength": 676161,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 13,
-              "htmlLength": 676776,
+              "htmlLength": 676126,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 14,
-              "htmlLength": 675300,
+              "htmlLength": 676876,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 15,
-              "htmlLength": 674134,
+              "htmlLength": 674571,
               "cards": 18,
               "newOffers": 17
             },
             {
               "page": 16,
-              "htmlLength": 682200,
+              "htmlLength": 681252,
               "cards": 19,
               "newOffers": 18
             },
             {
               "page": 17,
-              "htmlLength": 677506,
-              "cards": 19,
-              "newOffers": 18
+              "htmlLength": 686120,
+              "cards": 20,
+              "newOffers": 19
             },
             {
               "page": 18,
-              "htmlLength": 675258,
+              "htmlLength": 676912,
+              "cards": 18,
+              "newOffers": 17
+            },
+            {
+              "page": 19,
+              "htmlLength": 665787,
               "cards": 18,
               "newOffers": 18
             },
             {
-              "page": 19,
-              "htmlLength": 675356,
-              "cards": 19,
-              "newOffers": 18
-            },
-            {
               "page": 20,
-              "htmlLength": 675435,
-              "cards": 19,
+              "htmlLength": 668435,
+              "cards": 18,
               "newOffers": 18
             }
           ],
-          "acceptedOffers": 388,
+          "acceptedOffers": 394,
           "stopReason": "",
           "fullCatalog": false,
           "promoEconomy": {
@@ -463,7 +445,7 @@
               {
                 "category": "350",
                 "cards": 7,
-                "newOffers": 0
+                "newOffers": 1
               },
               {
                 "category": "356",
@@ -547,7 +529,7 @@
               },
               {
                 "category": "627",
-                "cards": 13,
+                "cards": 14,
                 "newOffers": 1
               },
               {
@@ -572,7 +554,7 @@
               },
               {
                 "category": "344",
-                "cards": 1,
+                "cards": 2,
                 "newOffers": 0
               },
               {
@@ -608,7 +590,7 @@
               {
                 "category": "307",
                 "cards": 18,
-                "newOffers": 0
+                "newOffers": 2
               },
               {
                 "category": "625",
@@ -617,7 +599,7 @@
               },
               {
                 "category": "631",
-                "cards": 11,
+                "cards": 12,
                 "newOffers": 0
               },
               {
@@ -639,6 +621,11 @@
                 "category": "476",
                 "cards": 1,
                 "newOffers": 0
+              },
+              {
+                "category": "440",
+                "cards": 1,
+                "newOffers": 1
               },
               {
                 "category": "305",
@@ -672,8 +659,8 @@
               },
               {
                 "category": "439",
-                "cards": 11,
-                "newOffers": 3
+                "cards": 14,
+                "newOffers": 5
               },
               {
                 "category": "433",
@@ -751,8 +738,8 @@
                 "newOffers": 0
               }
             ],
-            "discoveredCategories": 59,
-            "addedOffers": 28,
+            "discoveredCategories": 60,
+            "addedOffers": 34,
             "stopReason": "all discovered category links checked",
             "available": true,
             "landingOffers": 18
