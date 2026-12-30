@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-30T12:56:33.788690+00:00",
+  "checkedAt": "2026-12-30T22:48:25.427293+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1512,
+  "count": 1479,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,25 +10,25 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 201,
+      "requests": 202,
       "productRowsRead": 3692,
-      "uniqueProducts": 3336,
-      "verifiedDiscounts": 1512,
-      "offersWithPack": 1512,
-      "offersWithNormalizedUnitPrice": 1511,
+      "uniqueProducts": 3335,
+      "verifiedDiscounts": 1479,
+      "offersWithPack": 1479,
+      "offersWithNormalizedUnitPrice": 1478,
       "unitPriceBasisCounts": {
-        "кг": 899,
-        "л": 578,
+        "кг": 862,
+        "л": 582,
         "шт": 34
       },
       "ratioSamples": [
         [
           "100г",
-          590
+          599
         ],
         [
           "0,75л",
-          206
+          210
         ],
         [
           "0,5л",
@@ -56,19 +56,19 @@
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1847,
+        "promo": 1856,
         "set": 83
       },
       "specialPriceStructureCounts": {
         "list": 3583,
         "nonempty-list": 109
       },
-      "displayPriceDiffersFromRawCount": 422,
+      "displayPriceDiffersFromRawCount": 430,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 160,
+      "discountRowsWithDisplayPriceMismatch": 161,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 160
+        "10.0": 161
       },
       "potentialConditionsSamples": [
         {
@@ -81,8 +81,8 @@
         },
         {
           "name": "Сир «Брі Діжон» 60% з коров'ячого молока",
-          "price": 719.0,
-          "displayPrice": 71.9,
+          "price": 679.0,
+          "displayPrice": 67.9,
           "oldPrice": 899.0,
           "displayOldPrice": 89.9,
           "specialPriceKeys": []
@@ -112,17 +112,18 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир Arrigoni Battista «Горгонзола Піканте» 51,8% DOP",
-          "price": 999.0,
-          "displayPrice": 99.9,
-          "oldPrice": 1599.0,
-          "displayOldPrice": 159.9,
+          "name": "Сир Garcia Baquero Reserva 45% з коров'ячого, козячого та овечого моло",
+          "price": 1389.0,
+          "displayPrice": 138.9,
+          "oldPrice": 1689.0,
+          "displayOldPrice": 168.9,
           "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 156,
-      "truncatedTerms": 11,
+      "paginatedTerms": 157,
+      "truncatedTerms": 12,
       "truncatedTermNames": [
+        "вино",
         "вода",
         "йогурт",
         "кава",
@@ -140,9 +141,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1512,
-      "uniqueIds": 1512,
-      "comparableUnits": 1511,
+      "count": 1479,
+      "uniqueIds": 1479,
+      "comparableUnits": 1478,
       "errors": []
     }
   }
