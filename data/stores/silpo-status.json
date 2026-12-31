@@ -1,8 +1,8 @@
 {
   "store": "silpo",
-  "checkedAt": "2026-12-31T13:14:39.324695+00:00",
+  "checkedAt": "2026-12-31T22:42:33.149095+00:00",
   "source": "https://sf-ecom-api.silpo.ua/v1/uk/branches/1edb734d-0398-6a04-90b8-198a97b604e9/products",
-  "count": 1484,
+  "count": 1304,
   "status": "partial_verified",
   "error": "",
   "warning": "Bounded search windows; full promotional catalog not established",
@@ -10,25 +10,25 @@
     "catalogCoverage": {
       "termsChecked": 45,
       "termsWithResults": 45,
-      "requests": 201,
-      "productRowsRead": 3705,
-      "uniqueProducts": 3356,
-      "verifiedDiscounts": 1484,
-      "offersWithPack": 1484,
-      "offersWithNormalizedUnitPrice": 1483,
+      "requests": 200,
+      "productRowsRead": 3681,
+      "uniqueProducts": 3331,
+      "verifiedDiscounts": 1304,
+      "offersWithPack": 1304,
+      "offersWithNormalizedUnitPrice": 1303,
       "unitPriceBasisCounts": {
-        "кг": 870,
-        "л": 579,
-        "шт": 34
+        "кг": 750,
+        "л": 521,
+        "шт": 32
       },
       "ratioSamples": [
         [
           "100г",
-          606
+          603
         ],
         [
           "0,75л",
-          205
+          187
         ],
         [
           "0,5л",
@@ -47,42 +47,34 @@
           115
         ],
         [
-          "500г",
-          91
+          "250г",
+          90
         ],
         [
-          "250г",
-          89
+          "500г",
+          90
         ]
       ],
       "promotionTypeCounts": {
-        "promo": 1794,
-        "set": 83
+        "promo": 1782,
+        "set": 21
       },
       "specialPriceStructureCounts": {
-        "list": 3614,
-        "nonempty-list": 91
+        "list": 3589,
+        "nonempty-list": 92
       },
-      "displayPriceDiffersFromRawCount": 436,
+      "displayPriceDiffersFromRawCount": 434,
       "discountRowsWithSpecialPrices": 0,
       "rejectedSpecialPriceRows": 0,
-      "discountRowsWithDisplayPriceMismatch": 160,
+      "discountRowsWithDisplayPriceMismatch": 117,
       "discountRawToDisplayedPriceFactors": {
-        "10.0": 160
+        "10.0": 117
       },
       "potentialConditionsSamples": [
         {
-          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
-          "price": 699.0,
-          "displayPrice": 69.9,
-          "oldPrice": 1199.0,
-          "displayOldPrice": 119.9,
-          "specialPriceKeys": []
-        },
-        {
           "name": "Сир «Брі Діжон» 60% з коров'ячого молока",
-          "price": 679.0,
-          "displayPrice": 67.9,
+          "price": 719.0,
+          "displayPrice": 71.9,
           "oldPrice": 899.0,
           "displayOldPrice": 89.9,
           "specialPriceKeys": []
@@ -112,15 +104,23 @@
           "specialPriceKeys": []
         },
         {
-          "name": "Сир «Блю Д'Овернь» Laqueuille 52% з коров'ячого молока",
-          "price": 699.0,
-          "displayPrice": 69.9,
+          "name": "Сир Kaserei «Дор Блю Лайб» 55%",
+          "price": 799.0,
+          "displayPrice": 79.9,
           "oldPrice": 1199.0,
           "displayOldPrice": 119.9,
           "specialPriceKeys": []
+        },
+        {
+          "name": "Сир «Премія»® Маасдам 45%",
+          "price": 584.0,
+          "displayPrice": 58.4,
+          "oldPrice": 679.0,
+          "displayOldPrice": 67.9,
+          "specialPriceKeys": []
         }
       ],
-      "paginatedTerms": 156,
+      "paginatedTerms": 155,
       "truncatedTerms": 10,
       "truncatedTermNames": [
         "вода",
@@ -139,9 +139,9 @@
       "coverage": "bounded search windows, NOT full catalog"
     },
     "catalogQuality": {
-      "count": 1484,
-      "uniqueIds": 1484,
-      "comparableUnits": 1483,
+      "count": 1304,
+      "uniqueIds": 1304,
+      "comparableUnits": 1303,
       "errors": []
     }
   }
